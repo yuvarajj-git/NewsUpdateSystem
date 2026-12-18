@@ -3,20 +3,37 @@ from __future__ import annotations
 import logging
 import os
 import smtplib
+from datetime import datetime
 from email.message import EmailMessage
 from typing import Any
 
 import httpx
 
 from src.market import format_market_oneliner
-from src.models import Briefing
 
 logger = logging.getLogger(__name__)
 
 
-def build_ntfy_message(briefing_dict: dict[str, Any], base_url: str, max_bytes: int = 3400) -> tuple[str, str, str, str]:
+def _ascii_header(value: str) -> str:
+    return (
+        value.replace("\u2014", "-")
+        .replace("\u2013", "-")
+        .encode("ascii", errors="ignore")
+        .decode("ascii")
+        .strip()
+    )
+
+
+def build_ntfy_message(
+    briefing_dict: dict[str, Any], base_url: str, max_bytes: int = 3400
+) -> tuple[str, str, str, str]:
     date_ist = briefing_dict["date_ist"]
-    title = f"Daily Briefing — {date_ist}"
+    try:
+        pretty_date = datetime.strptime(date_ist, "%Y-%m-%d").strftime("%d %b %Y")
+    except ValueError:
+        pretty_date = date_ist
+
+    title = _ascii_header(f"Daily Briefing - {pretty_date}")
     top_5 = briefing_dict.get("top_5", [])
     has_p0 = any(t.get("priority") == "P0" for t in top_5)
     for stories in briefing_dict.get("sections", {}).values():
@@ -41,7 +58,7 @@ def build_ntfy_message(briefing_dict: dict[str, Any], base_url: str, max_bytes: 
         body = encoded[: max_bytes - 20].decode("utf-8", errors="ignore") + "\n...Read full link"
 
     priority = "4" if has_p0 else "3"
-    return title, body, priority, page_url
+    return title, body, priority, _ascii_header(page_url)
 
 
 def send_ntfy(
@@ -79,7 +96,7 @@ def send_ntfy(
             if s.get("priority") == "P0"
         ]
         for s in p0_stories[:2]:
-            p0_url = s["links"][0]["url"] if s.get("links") else page_url
+            p0_url = _ascii_header(s["links"][0]["url"] if s.get("links") else page_url)
             client.post(
                 url,
                 content=f"{s['headline']}\n{s['why_it_matters']}".encode("utf-8")[:1500],
@@ -87,7 +104,7 @@ def send_ntfy(
                     "Title": "CRITICAL P0 ALERT",
                     "Priority": "5",
                     "Tags": "rotating_light",
-                    "Click": p0_url,
+                    "Click": p0_url or page_url,
                 },
             )
     return True
