@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Daily News Briefing</title>
+  <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
+  <updated>2026-12-18T01:30:00Z</updated>
+  <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
+  <entry>
+    <title>[P1] Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia</title>
+    <link href="https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#B-1</id>
+    <updated>2026-12-18T01:30:00Z</updated>
+    <summary>Reported by The Guardian World (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-1</id>
+    <updated>2026-12-18T01:30:00Z</updated>
+    <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Government Stock - Full Auction Results</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-2</id>
+    <updated>2026-12-18T01:30:00Z</updated>
+    <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Money Market Operations as on December 17, 2026</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-3</id>
+    <updated>2026-12-18T01:30:00Z</updated>
+    <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Auction of State Government Securities</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-4</id>
+    <updated>2026-12-18T01:30:00Z</updated>
+    <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
+  </entry>
+</feed>

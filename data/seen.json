@@ -1,4 +1,280 @@
 {
-  "items": [],
+  "items": [
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "norm_title": "ukraine attacks kerch rail bridge linking annexed crimea to russia",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "norm_title": "ukraine strikes russian bridge to crimea moscow installed official says",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "norm_title": "eight people die as floods hit tanzania s main city",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "norm_title": "luigi mangione faces up to life in prison at friday sentencing",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "norm_title": "german states back commission to assess possible afd ban",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+      "norm_title": "why iran is demanding compensation from five arab countries over iran war",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "norm_title": "record rainfall in florida and snowfall in china after earthquake cause chaos",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "norm_title": "at least 14 migrants dead as dinghy hits rocks off italian island",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "norm_title": "we have never seen this many cyber attacks this is why they re happening",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "norm_title": "japan announces record defence spending as it tells citizens to prepare for conflict",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/2020-delhi-riots-umar-khalid-to-get-chair-electric-kettle-in-jail-at-court-order/article71831498.ece",
+      "norm_title": "2020 delhi riots umar khalid to get chair electric kettle in jail at court order",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/sipb-clears-19-projects-proposed-in-ap-with-total-investment-of-120826-crore/article71831275.ece",
+      "norm_title": "sipb clears 19 projects proposed in a p with total investment of 1 20 826 crore",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/rajya-sabha-member-m-nagaraj-urges-government-to-release-social-and-educational-survey-2025-report-on-obcs/article71830705.ece",
+      "norm_title": "rajya sabha member m nagaraj urges government to release social and educational survey 2025 report on obcs",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+      "norm_title": "modi new israel pm talk over phone both reaffirm further strengthening of ties",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece",
+      "norm_title": "china guarded on india s trade pacts with u s eu canada state media sees supply chain ambitions",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/business/madras-high-court-adjourns-lakshmi-venus-case-against-father-venu-srinivasan-to-january-7-2027/article71830849.ece",
+      "norm_title": "madras high court adjourns lakshmi venu s case against father venu srinivasan to january 7 2027",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/rahul-justifying-chhattisgarh-assembly-violence-by-citing-delimitation-using-triblals-as-shield-bjp/article71823095.ece",
+      "norm_title": "rahul justifying chhattisgarh assembly violence by citing delimitation using tribals as shield bjp",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/we-work-for-society-not-for-publicity-seekers-shivakumar/article71830662.ece",
+      "norm_title": "we work for society not for publicity seekers shivakumar",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/telangana/student-arrested-while-selling-mdma-at-bus-stop-contraband-worth-144-lakh-seized/article71830939.ece",
+      "norm_title": "student arrested while selling mdma at bus stop contraband worth 1 44 lakh seized",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh//article71830878.ece",
+      "norm_title": "ai will open new opportunities says jntua v c",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-has-shown-through-action-that-he-stands-by-secularism-thirumavalavan/article71827774.ece",
+      "norm_title": "cm vijay has shown through action that he stands by secularism thirumavalavan",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/puducherry/film-producer-ravindran-among-three-arrested-in-884-crore-puducherry-dental-college-cyber-fraud/article71829864.ece",
+      "norm_title": "film producer ravindhar among three arrested in 8 84 crore puducherry dental college cyber fraud",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-council-decisions-shall-be-subject-to-outcome-of-pending-cases-madras-high-court/article71830151.ece",
+      "norm_title": "aiadmk general council decisions will be subject to outcome of pending cases madras high court",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/cm-vijay-inaugurates-projects-distributes-welfare-assistance-during-maiden-official-visit-to-nilgiris/article71830796.ece",
+      "norm_title": "cm vijay inaugurates projects distributes welfare assistance during maiden official visit to nilgiris",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/kalingarayan-farmers-seek-survey-of-70000-acres-in-lbp-command-area/article71830351.ece",
+      "norm_title": "kalingarayan farmers seek survey of 70 000 acres in lbp command area",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijays-shopping-mall-application-appears-to-have-been-expedited-after-he-became-chief-minister-madras-high-court/article71821920.ece",
+      "norm_title": "vijay s shopping mall application appears to have been expedited after he became t n chief minister madras high court",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-congress-mla-new-official-car-meets-with-accident-a-day-after-being-handed-over-by-cm-vijay/article71829990.ece",
+      "norm_title": "tamil nadu mla s new official car meets with accident",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-mp-a-raja-alleges-noc-raised-tn-cm-vijays-porur-property-value-to-200-crore-demands-his-resignation/article71826372.ece",
+      "norm_title": "vijay s porur property row dmk leader a raja alleges noc raised tamil nadu cm s land value to 200 crore demands his resignation",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-questions-noc-given-for-construction-on-tamil-nadu-cm-vijay-property/article71821798.ece",
+      "norm_title": "dmk and tvk trade charges over noc for tamil nadu cm vijay s porur property",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.thehindu.com/entertainment/music/margazhi-magic-how-singer-madhu-iyer-is-bringing-andals-thiruppavai-to-children-through-animation/article71826728.ece",
+      "norm_title": "margazhi magic how singer madhu iyer is bringing andal s thiruppavai to children through animation",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+      "norm_title": "rbi to conduct 28 day variable rate repo vrr auction under laf on december 21 2026",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+      "norm_title": "government stock full auction results",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
+      "norm_title": "money market operations as on december 17 2026",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+      "norm_title": "auction of state government securities",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+      "norm_title": "auction of 91 day 182 day and 364 day treasury bills",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+      "norm_title": "reserve bank of india bulletin weekly statistical supplement extract",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "norm_title": "minutes of the monetary policy committee meeting december 2 to 4 2026",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+      "norm_title": "626 th meeting of central board of the reserve bank of india",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+      "norm_title": "result of underwriting auction conducted on december 18 2026",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
+      "norm_title": "gold silver prices today mcx gold falls 1 944 silver 3 125 is a strong dollar fed rate hike fears weighing",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "norm_title": "evidence stacks up nasa s webb details some of first stars to form",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+      "norm_title": "apod 2026 december 18 candidate grb lens pair",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "norm_title": "a gold view of the blue planet",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "norm_title": "perseverance update the martian graffiti artist",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567566.html?ex_cid=OTC-RSS",
+      "norm_title": "new zealand s matt fisher joins leicestershire for t20 blast",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
+      "norm_title": "sri lanka seek a slice of history in ahmedabad decider",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567575.html?ex_cid=OTC-RSS",
+      "norm_title": "rain spoils australia s party after litchfield voll cash in",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "norm_title": "meta loses legal challenge against ofcom s online safety act fines",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
+      "norm_title": "nathan smith and travis head leave adelaide test evenly poised",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
+      "norm_title": "pollard retires from mumbai indians franchises as a player",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
+      "norm_title": "pietersen jansen ipl speculation has affected his test performance",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
+      "norm_title": "baker bursts into contest as england leave south africa on the ropes",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "norm_title": "your voice may reveal how fast your brain and body are aging",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "norm_title": "one of earth s toughest creatures could survive on mars for over 1 000 years",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    },
+    {
+      "url": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS",
+      "norm_title": "maxwell fifty seals tense five wicket chase for melbourne stars",
+      "seen_at_ist": "2026-12-18T19:30:22.573738+05:30"
+    }
+  ],
   "notified_dates": []
 }
