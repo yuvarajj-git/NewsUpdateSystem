@@ -1,0 +1,54 @@
+# Verify free-tier model names & rate limits in provider dashboards before first run.
+providers:
+  primary:
+    type: gemini
+    # UNVERIFIED current free-tier limit: adjust model/delay if Google deprecates or throttles
+    model: "gemini-2.5-flash"
+    fallback_models:
+      - "gemini-2.0-flash"
+    api_base: "https://generativelanguage.googleapis.com/v1beta"
+    temperature: 0.15
+    max_output_tokens: 4096
+    request_delay_seconds: 6.0
+    timeout_seconds: 60
+
+  secondary:
+    type: openai_compatible
+    name: groq
+    env_key: GROQ_API_KEY
+    api_base: "https://api.groq.com/openai/v1"
+    # UNVERIFIED current Groq free-tier model availability
+    model: "llama-3.3-70b-versatile"
+    fallback_models:
+      - "llama-3.1-8b-instant"
+    temperature: 0.15
+    max_output_tokens: 4096
+    request_delay_seconds: 4.0
+    timeout_seconds: 60
+
+  tertiary:
+    type: openai_compatible
+    name: openrouter
+    env_key: OPENROUTER_API_KEY
+    api_base: "https://openrouter.ai/api/v1"
+    # UNVERIFIED current free model slug on OpenRouter
+    model: "meta-llama/llama-3.3-70b-instruct:free"
+    fallback_models:
+      - "google/gemma-2-9b-it:free"
+    temperature: 0.15
+    max_output_tokens: 4096
+    request_delay_seconds: 4.0
+    timeout_seconds: 60
+
+limits:
+  max_calls_per_run: 14
+  max_json_retries: 2
+  max_http_retries: 3
+  backoff_base_seconds: 5.0
+
+notifications:
+  ntfy_server: "https://ntfy.sh"
+  ntfy_max_bytes: 3400
+  email_backup_enabled: false
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587

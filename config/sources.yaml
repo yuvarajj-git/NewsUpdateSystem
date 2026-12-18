@@ -1,0 +1,268 @@
+# NOTE: Because this file was authored without live HTTP access, feeds are marked
+# UNVERIFIED. Run `python tools/check_feeds.py` locally to verify and prune dead feeds.
+# Dead feeds are automatically logged and skipped at runtime.
+
+settings:
+  user_agent: "NewsUpdateSystem/1.0 (+https://github.com/yuvarajj-git/NewsUpdateSystem)"
+  timeout_seconds: 15
+  max_items_per_feed: 25
+  max_candidates_total: 320
+  max_candidates_per_section: 45
+  fetch_article_text_top_n: 5   # per section, via trafilatura (short timeout)
+  article_fetch_timeout: 5
+  window_hours: 26              # 24h + small buffer for publish timezone lag
+  dedupe_lookback_days: 3
+
+official_domains:
+  - rbi.org.in
+  - sebi.gov.in
+  - pib.gov.in
+  - nseindia.com
+  - bseindia.com
+  - tn.gov.in
+  - imd.gov.in
+  - mausam.imd.gov.in
+  - isro.gov.in
+  - icmr.gov.in
+  - un.org
+  - who.int
+  - nasa.gov
+  - esa.int
+  # Wildcard suffixes handled in code: *.gov.in, *.nic.in
+
+research_journal_domains:
+  - nature.com
+  - science.org
+  - thelancet.com
+  - nejm.org
+  - arxiv.org
+  - nasa.gov
+  - esa.int
+  - isro.gov.in
+  - who.int
+  - icmr.gov.in
+  - nih.gov
+  - pubmed.ncbi.nlm.nih.gov
+
+feeds:
+  # ---------------- B. INTERNATIONAL ----------------
+  - name: "BBC World"
+    url: "https://feeds.bbci.co.uk/news/world/rss.xml" # UNVERIFIED
+    section: "B"
+    weight: 5
+    language: "en"
+    official: false
+
+  - name: "Al Jazeera"
+    url: "https://www.aljazeera.com/xml/rss/all.xml" # UNVERIFIED
+    section: "B"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "The Guardian World"
+    url: "https://www.theguardian.com/world/rss" # UNVERIFIED
+    section: "B"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "DW Top Stories"
+    url: "https://rss.dw.com/rdf/rss-en-all" # UNVERIFIED
+    section: "B"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "UN News"
+    url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml" # UNVERIFIED
+    section: "B"
+    weight: 5
+    language: "en"
+    official: true
+
+  # ---------------- C. INDIA NATIONAL ----------------
+  - name: "The Hindu National"
+    url: "https://www.thehindu.com/news/national/feeder/default.rss" # UNVERIFIED
+    section: "C"
+    weight: 5
+    language: "en"
+    official: false
+
+  - name: "Indian Express India"
+    url: "https://indianexpress.com/section/india/feed/" # UNVERIFIED
+    section: "C"
+    weight: 5
+    language: "en"
+    official: false
+
+  - name: "PIB Press Releases (English)"
+    url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3" # UNVERIFIED
+    section: "C"
+    weight: 5
+    language: "en"
+    official: true
+
+  - name: "Hindustan Times India"
+    url: "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml" # UNVERIFIED
+    section: "C"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "LiveLaw"
+    url: "https://www.livelaw.in/rss" # UNVERIFIED
+    section: "C"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "Scroll.in"
+    url: "https://feeds.feedburner.com/ScrollinArticles.rss" # UNVERIFIED
+    section: "C"
+    weight: 3
+    language: "en"
+    official: false
+
+  # ---------------- D. TAMIL NADU ----------------
+  - name: "The Hindu Tamil Nadu"
+    url: "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss" # UNVERIFIED
+    section: "D"
+    weight: 5
+    language: "en"
+    official: false
+
+  - name: "New Indian Express Tamil Nadu"
+    url: "https://www.newindianexpress.com/States/Tamil-Nadu/rss" # UNVERIFIED
+    section: "D"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "DT Next Tamil Nadu"
+    url: "https://www.dtnext.in/rss/tamilnadu" # UNVERIFIED
+    section: "D"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "Times of India Chennai"
+    url: "https://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms" # UNVERIFIED
+    section: "D"
+    weight: 3
+    language: "en"
+    official: false
+
+  - name: "Dinamani (Tamil)"
+    url: "https://www.dinamani.com/rss/tamilnadu" # UNVERIFIED
+    section: "D"
+    weight: 3
+    language: "ta"
+    official: false
+
+  # ---------------- E. FINANCIAL & BUSINESS ----------------
+  - name: "RBI Press Releases"
+    url: "https://rbi.org.in/pressreleases_rss.xml" # UNVERIFIED
+    section: "E"
+    weight: 5
+    language: "en"
+    official: true
+
+  - name: "SEBI Press Releases / Circulars"
+    url: "https://www.sebi.gov.in/sebirss.xml" # UNVERIFIED
+    section: "E"
+    weight: 5
+    language: "en"
+    official: true
+
+  - name: "Livemint Markets"
+    url: "https://www.livemint.com/rss/markets" # UNVERIFIED
+    section: "E"
+    weight: 5
+    language: "en"
+    official: false
+
+  - name: "Business Standard Markets"
+    url: "https://www.business-standard.com/rss/markets-106.rss" # UNVERIFIED
+    section: "E"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "Economic Times Markets"
+    url: "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms" # UNVERIFIED
+    section: "E"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "Financial Express Market"
+    url: "https://www.financialexpress.com/market/feed/" # UNVERIFIED
+    section: "E"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "Moneycontrol Latest"
+    url: "https://www.moneycontrol.com/rss/latestnews.xml" # UNVERIFIED
+    section: "E"
+    weight: 4
+    language: "en"
+    official: false
+
+  # ---------------- F. DISCOVERIES / TECH / SCIENCE / SPORTS / HEALTH ----------------
+  - name: "Nature News"
+    url: "https://www.nature.com/nature.rss" # UNVERIFIED
+    section: "F"
+    weight: 5
+    language: "en"
+    official: false
+
+  - name: "ScienceDaily Top Science"
+    url: "https://www.sciencedaily.com/rss/top/science.xml" # UNVERIFIED
+    section: "F"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "NASA Breaking News"
+    url: "https://www.nasa.gov/rss/dyn/breaking_news.rss" # UNVERIFIED
+    section: "F"
+    weight: 5
+    language: "en"
+    official: true
+
+  - name: "ESA Top News"
+    url: "https://www.esa.int/rssfeed/Our_Activities/Space_News" # UNVERIFIED
+    section: "F"
+    weight: 5
+    language: "en"
+    official: true
+
+  - name: "WHO News"
+    url: "https://www.who.int/rss-feeds/news-english.xml" # UNVERIFIED
+    section: "F"
+    weight: 5
+    language: "en"
+    official: true
+
+  - name: "BBC Science & Environment"
+    url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" # UNVERIFIED
+    section: "F"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "BBC Technology"
+    url: "https://feeds.bbci.co.uk/news/technology/rss.xml" # UNVERIFIED
+    section: "F"
+    weight: 4
+    language: "en"
+    official: false
+
+  - name: "ESPN Cricinfo"
+    url: "https://www.espncricinfo.com/rss/content/story/feeds/0.xml" # UNVERIFIED
+    section: "F"
+    weight: 4
+    language: "en"
+    official: false

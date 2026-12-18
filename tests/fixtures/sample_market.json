@@ -1,0 +1,11 @@
+{
+  "fetched_at_ist": "01 May 2026, 06:00 IST",
+  "note": "Sample fixture market data.",
+  "indicators": {
+    "nifty_50": {"label": "NIFTY 50", "price": 24350.5, "change_pct": 0.45, "as_of": "2026-04-30", "status": "ok"},
+    "sensex": {"label": "SENSEX", "price": 80120.25, "change_pct": 0.42, "as_of": "2026-04-30", "status": "ok"},
+    "usd_inr": {"label": "USD/INR", "price": 84.15, "change_pct": -0.1, "as_of": "2026-04-30", "status": "ok"},
+    "brent_crude": {"label": "Brent Crude (USD/bbl)", "price": 76.4, "change_pct": 1.1, "as_of": "2026-04-30", "status": "ok"},
+    "india_10y_yield": {"label": "India 10Y Yield (%)", "price": null, "change_pct": null, "as_of": null, "status": "unavailable"}
+  }
+}

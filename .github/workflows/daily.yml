@@ -1,0 +1,105 @@
+name: Daily News Briefing
+
+on:
+  schedule:
+    # 00:25 UTC = 05:55 AM IST (buffer for GitHub cron jitter before 07:00 AM IST)
+    - cron: "25 0 * * *"
+  workflow_dispatch:
+    inputs:
+      send_immediately:
+        description: "Send notification immediately without waiting for 07:00 IST"
+        required: false
+        default: "true"
+        type: choice
+        options: ["true", "false"]
+      no_llm:
+        description: "Use rules-based fallback only (no LLM API calls)"
+        required: false
+        default: "false"
+        type: choice
+        options: ["true", "false"]
+      force_notify:
+        description: "Send notification even if today was already notified"
+        required: false
+        default: "false"
+        type: choice
+        options: ["true", "false"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  build-and-deliver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate briefing (collect, LLM, validate, render)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PAGES_BASE_URL: "https://yuvarajj-git.github.io/NewsUpdateSystem"
+        run: |
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.no_llm }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --no-llm"
+          fi
+          python -m src.main --skip-notify $EXTRA_FLAGS
+
+      - name: Commit and push archive and GitHub Pages site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: briefing $(TZ=Asia/Kolkata date +%Y-%m-%d) [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
+
+      - name: Wait until 07:00 IST and send notification
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          PAGES_BASE_URL: "https://yuvarajj-git.github.io/NewsUpdateSystem"
+        run: |
+          FLAGS="--notify-only"
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "${{ github.event.inputs.send_immediately }}" = "false" ]; then
+            FLAGS="$FLAGS --wait-until-ist 07:00"
+          fi
+          if [ "${{ github.event.inputs.force_notify }}" = "true" ]; then
+            FLAGS="$FLAGS --force-notify"
+          fi
+          python -m src.main $FLAGS
+
+      - name: Record notification state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: mark notified $(TZ=Asia/Kolkata date +%Y-%m-%d) [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,9 @@
+# Maintain upcoming scheduled events here (YYYY-MM-DD).
+# Anything within the next 48 hours from today's IST date is included in Section G.
+events:
+  - date: "2026-06-05"
+    title: "RBI Monetary Policy Committee (MPC) decision (example — update with official dates)"
+    category: "Finance"
+  - date: "2026-07-01"
+    title: "Quarterly GST & manufacturing PMI release window (example)"
+    category: "Macro"
