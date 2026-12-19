@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-18T01:30:00Z</updated>
+  <updated>2026-12-19T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Union Home Minister Amit Shah meets NCP(SP) chief Sharad Pawar</title>
-    <link href="https://www.thehindu.com/news/national/maharashtra/union-home-minister-amit-shah-meets-ncpsp-chief-sharad-pawar/article71832516.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#C-1</id>
-    <updated>2026-12-18T01:30:00Z</updated>
+    <title>[P1] Gold set for second weekly fall as hawkish Fed keeps investors wary</title>
+    <link href="https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-19.html#E-6</id>
+    <updated>2026-12-19T01:30:00Z</updated>
+    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Nagaland expects Centre’s response on RIIN by mid-January: Minister Kenye</title>
+    <link href="https://www.thehindu.com/news/national/nagaland/nagaland-expects-centres-response-on-riin-by-mid-january-minister-kenye/article71833949.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-19.html#C-1</id>
+    <updated>2026-12-19T01:30:00Z</updated>
     <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Settlement order in the matter of Suumaya Industries Limited</title>
-    <link href="https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-1</id>
-    <updated>2026-12-18T01:30:00Z</updated>
-    <summary>Reported by SEBI Press Releases / Circulars (rules-ranked fallback).</summary>
+    <title>[P1] West Bengal mine explosion LIVE: 34 of 42 bodies recovered; rescue teams reach areas where more workers likely trapped</title>
+    <link href="https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-19.html#C-2</id>
+    <updated>2026-12-19T01:30:00Z</updated>
+    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM</title>
-    <link href="https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-2</id>
-    <updated>2026-12-18T01:30:00Z</updated>
-    <summary>Reported by SEBI Press Releases / Circulars (rules-ranked fallback).</summary>
+    <title>[P1] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
+    <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-19.html#B-1</id>
+    <updated>2026-12-19T01:30:00Z</updated>
+    <summary>Reported by BBC World (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Appeal No. 7200 &amp; 7201 of 2026 filed by Haribhajan Meena</title>
-    <link href="https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7200-and-7201-of-2026-filed-by-haribhajan-meena_106373.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-3</id>
-    <updated>2026-12-18T01:30:00Z</updated>
-    <summary>Reported by SEBI Press Releases / Circulars (rules-ranked fallback).</summary>
-  </entry>
-  <entry>
-    <title>[P1] Appeal No. 7199 of 2026 filed by MANOJ JAIN</title>
-    <link href="https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7199-of-2026-filed-by-manoj-jain_106372.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-18.html#E-4</id>
-    <updated>2026-12-18T01:30:00Z</updated>
-    <summary>Reported by SEBI Press Releases / Circulars (rules-ranked fallback).</summary>
+    <title>[P1] Chile firefighters and forestry workers get long jail terms for starting deadly blazes</title>
+    <link href="https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-19.html#B-6</id>
+    <updated>2026-12-19T01:30:00Z</updated>
+    <summary>Reported by BBC World (rules-ranked fallback).</summary>
   </entry>
 </feed>
