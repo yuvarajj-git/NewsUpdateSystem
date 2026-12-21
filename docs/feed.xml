@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-20T01:30:00Z</updated>
+  <updated>2026-12-21T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Anglo American copper mine in Chile ordered to suspend operations after spill</title>
-    <link href="https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-20.html#B-1</id>
-    <updated>2026-12-20T01:30:00Z</updated>
-    <summary>Reported by BBC World (rules-ranked fallback).</summary>
+    <title>[P1] Dollar off highs but supported as traders prepare to stand down for holidays</title>
+    <link href="https://www.livemint.com/market/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-11797814018744.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#E-3</id>
+    <updated>2026-12-21T01:30:00Z</updated>
+    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] 171 st Special SLBC Meeting for the State of Rajasthan</title>
-    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-20.html#E-1</id>
-    <updated>2026-12-20T01:30:00Z</updated>
+    <title>[P1] ‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says</title>
+    <link href="https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#B-1</id>
+    <updated>2026-12-21T01:30:00Z</updated>
+    <summary>Reported by The Guardian World (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] US Senate passes chip export controls amid Nvidia scandal</title>
+    <link href="https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#B-2</id>
+    <updated>2026-12-21T01:30:00Z</updated>
+    <summary>Reported by Al Jazeera (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#E-1</id>
+    <updated>2026-12-21T01:30:00Z</updated>
     <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Appeal No. 7194 &amp; 7195 of 2026 filed by Vinod Kumar Jain</title>
-    <link href="https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7194-and-7195-of-2026-filed-by-vinod-kumar-jain_106192.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-20.html#E-2</id>
-    <updated>2026-12-20T01:30:00Z</updated>
+    <title>[P1] Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021</title>
+    <link href="https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#E-2</id>
+    <updated>2026-12-21T01:30:00Z</updated>
     <summary>Reported by SEBI Press Releases / Circulars (rules-ranked fallback).</summary>
-  </entry>
-  <entry>
-    <title>[P2] Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global</title>
-    <link href="https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-20.html#E-3</id>
-    <updated>2026-12-20T01:30:00Z</updated>
-    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
-  </entry>
-  <entry>
-    <title>[P2] Alphabet stock to rally 82% in 2027? How Google&#x27;s AI chips can unlock new revenue stream beyond Search, Cloud and Gemini</title>
-    <link href="https://www.livemint.com/market/stock-market-news/alphabet-stock-to-rally-82-in-2027-how-googles-ai-chips-can-unlock-new-revenue-stream-beyond-search-cloud-and-gemini-11797738581543.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-20.html#E-4</id>
-    <updated>2026-12-20T01:30:00Z</updated>
-    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
   </entry>
 </feed>
