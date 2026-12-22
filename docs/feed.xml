@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-21T01:30:00Z</updated>
+  <updated>2026-12-22T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Dollar off highs but supported as traders prepare to stand down for holidays</title>
-    <link href="https://www.livemint.com/market/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-11797814018744.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#E-3</id>
-    <updated>2026-12-21T01:30:00Z</updated>
-    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
+    <title>[P1] Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’</title>
+    <link href="https://www.thehindu.com/news/national/asking-questions-in-parliament-a-crime-rahul-gandhi-says-two-of-his-posers-to-govt-blocked/article71844041.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-22.html#C-1</id>
+    <updated>2026-12-22T01:30:00Z</updated>
+    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] ‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says</title>
-    <link href="https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#B-1</id>
-    <updated>2026-12-21T01:30:00Z</updated>
-    <summary>Reported by The Guardian World (rules-ranked fallback).</summary>
+    <title>[P1] Congress submits Uttar Pradesh wishlist to SP, Akhilesh Yadav says seat-sharing deal likely soon</title>
+    <link href="https://www.hindustantimes.com/india-news/samajwadi-party-congress-seat-sharing-deal-final-akhilesh-yadav-up-elections-rahul-gandhi-priyanka-101797918482237.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-22.html#C-8</id>
+    <updated>2026-12-22T01:30:00Z</updated>
+    <summary>Reported by Hindustan Times India (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] US Senate passes chip export controls amid Nvidia scandal</title>
-    <link href="https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#B-2</id>
-    <updated>2026-12-21T01:30:00Z</updated>
-    <summary>Reported by Al Jazeera (rules-ranked fallback).</summary>
-  </entry>
-  <entry>
-    <title>[P1] Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026</title>
-    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#E-1</id>
-    <updated>2026-12-21T01:30:00Z</updated>
+    <title>[P1] Money Market Operations as on December 21, 2026</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-22.html#E-1</id>
+    <updated>2026-12-22T01:30:00Z</updated>
     <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021</title>
-    <link href="https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-21.html#E-2</id>
-    <updated>2026-12-21T01:30:00Z</updated>
+    <title>[P1] RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-22.html#E-2</id>
+    <updated>2026-12-22T01:30:00Z</updated>
+    <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.</title>
+    <link href="https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-22.html#E-3</id>
+    <updated>2026-12-22T01:30:00Z</updated>
     <summary>Reported by SEBI Press Releases / Circulars (rules-ranked fallback).</summary>
   </entry>
 </feed>
