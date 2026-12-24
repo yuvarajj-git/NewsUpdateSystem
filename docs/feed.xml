@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-23T01:30:00Z</updated>
+  <updated>2026-12-24T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire</title>
-    <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-23.html#B-1</id>
-    <updated>2026-12-23T01:30:00Z</updated>
+    <title>[P1] Indian shares may open lower as US inflation data reinforces Fed rate hike bets</title>
+    <link href="https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#E-1</id>
+    <updated>2026-12-24T01:30:00Z</updated>
+    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] US and China agree to extend trade truce by six months</title>
+    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#B-1</id>
+    <updated>2026-12-24T01:30:00Z</updated>
     <summary>Reported by BBC World (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Clint Eastwood, Oscar-winning Hollywood director, dies aged 96</title>
-    <link href="https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-23.html#B-2</id>
-    <updated>2026-12-23T01:30:00Z</updated>
+    <title>[P1] Musk&#x27;s SpaceX says it restricted Starlink in Ukraine over drone use</title>
+    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#B-2</id>
+    <updated>2026-12-24T01:30:00Z</updated>
+    <summary>Reported by BBC World (rules-ranked fallback).</summary>
+  </entry>
+  <entry>
+    <title>[P1] Catherine Pollard becomes first woman to lead UN on interim basis</title>
+    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#B-8</id>
+    <updated>2026-12-24T01:30:00Z</updated>
     <summary>Reported by Al Jazeera (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda</title>
-    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-23.html#B-4</id>
-    <updated>2026-12-23T01:30:00Z</updated>
-    <summary>Reported by BBC World (rules-ranked fallback).</summary>
-  </entry>
-  <entry>
-    <title>[P1] SpaceX makes historic double catch of Starship rocket</title>
-    <link href="https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-23.html#B-10</id>
-    <updated>2026-12-23T01:30:00Z</updated>
-    <summary>Reported by BBC World (rules-ranked fallback).</summary>
-  </entry>
-  <entry>
-    <title>[P1] RBI Issues Amendment Directions harmonising and consolidating Control Functions</title>
-    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-23.html#E-1</id>
-    <updated>2026-12-23T01:30:00Z</updated>
+    <title>[P1] Treasury Bills: Full Auction Result</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#E-2</id>
+    <updated>2026-12-24T01:30:00Z</updated>
     <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
   </entry>
 </feed>
