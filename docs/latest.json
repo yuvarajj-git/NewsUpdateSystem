@@ -1,67 +1,67 @@
 {
-  "date_ist": "2026-12-24",
-  "generated_at_ist": "24 Dec 2026, 11:53 IST",
-  "data_as_of_ist": "11:53 IST",
+  "date_ist": "2026-12-25",
+  "generated_at_ist": "25 Dec 2026, 11:57 IST",
+  "data_as_of_ist": "11:57 IST",
   "provider_used": "rules-fallback",
   "fallback_banner": "AI summaries unavailable today — showing rules-ranked headlines and publisher snippets.",
   "market_data": {
-    "fetched_at_ist": "24 Dec 2026, 11:53 IST",
+    "fetched_at_ist": "25 Dec 2026, 11:57 IST",
     "note": "Indian indices reflect previous market close; missing feeds remain unavailable (null).",
     "indicators": {
       "nifty_50": {
         "label": "NIFTY 50",
-        "price": 25330.95,
-        "change_pct": -0.76,
+        "price": 25280.4,
+        "change_pct": -0.96,
         "as_of": "2026-12-24",
         "status": "ok"
       },
       "sensex": {
         "label": "SENSEX",
-        "price": 82364.61,
-        "change_pct": -0.72,
+        "price": 82179.2,
+        "change_pct": -0.95,
         "as_of": "2026-12-24",
         "status": "ok"
       },
       "bank_nifty": {
         "label": "Bank Nifty",
-        "price": 62985.45,
-        "change_pct": -0.01,
+        "price": 62977.1,
+        "change_pct": -0.02,
         "as_of": "2026-12-24",
         "status": "ok"
       },
       "usd_inr": {
         "label": "USD/INR",
-        "price": 92.81,
-        "change_pct": 0.07,
-        "as_of": "2026-12-24",
+        "price": 92.93,
+        "change_pct": 0.09,
+        "as_of": "2026-12-25",
         "status": "ok"
       },
       "brent_crude": {
         "label": "Brent Crude (USD/bbl)",
-        "price": 87.49,
-        "change_pct": -3.49,
+        "price": 90.8,
+        "change_pct": 0.17,
         "as_of": "2026-12-24",
         "status": "ok"
       },
       "gold": {
         "label": "Gold (USD/oz)",
-        "price": 3667.7,
-        "change_pct": 1.36,
+        "price": 3646.7,
+        "change_pct": 0.78,
         "as_of": "2026-12-24",
         "status": "ok"
       },
       "sp_500": {
         "label": "S&P 500",
-        "price": 7378.44,
-        "change_pct": 0.82,
-        "as_of": "2026-12-23",
+        "price": 7430.93,
+        "change_pct": 0.71,
+        "as_of": "2026-12-24",
         "status": "ok"
       },
       "nasdaq": {
         "label": "Nasdaq Composite",
-        "price": 25028.96,
-        "change_pct": 1.14,
-        "as_of": "2026-12-23",
+        "price": 25187.15,
+        "change_pct": 0.63,
+        "as_of": "2026-12-24",
         "status": "ok"
       },
       "nikkei_225": {
@@ -81,8 +81,8 @@
       "us_10y_yield": {
         "label": "US 10Y Yield (%)",
         "price": 5.03,
-        "change_pct": 0.34,
-        "as_of": "2026-12-23",
+        "change_pct": 0.0,
+        "as_of": "2026-12-24",
         "status": "ok"
       },
       "india_10y_yield": {
@@ -96,43 +96,43 @@
   },
   "top_5": [
     {
-      "story_ref": "E-1",
+      "story_ref": "C-1",
       "priority": "P1",
-      "headline": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-      "why_it_matters": "Reported by Livemint Markets (rules-ranked fallback).",
-      "primary_url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html",
-      "source": "Livemint Markets"
+      "headline": "Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai",
+      "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
+      "primary_url": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece",
+      "source": "The Hindu National"
     },
     {
-      "story_ref": "B-1",
+      "story_ref": "C-2",
       "priority": "P1",
-      "headline": "US and China agree to extend trade truce by six months",
-      "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World"
+      "headline": "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
+      "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
+      "primary_url": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
+      "source": "The Hindu National"
     },
     {
-      "story_ref": "B-2",
+      "story_ref": "C-3",
       "priority": "P1",
-      "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World"
+      "headline": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
+      "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
+      "primary_url": "https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece",
+      "source": "The Hindu National"
     },
     {
       "story_ref": "B-8",
       "priority": "P1",
-      "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "headline": "Libya reopens Tripoli International Airport after 12 years of closure",
       "why_it_matters": "Reported by Al Jazeera (rules-ranked fallback).",
-      "primary_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "primary_url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
       "source": "Al Jazeera"
     },
     {
-      "story_ref": "E-2",
+      "story_ref": "E-1",
       "priority": "P1",
-      "headline": "Treasury Bills: Full Auction Result",
+      "headline": "Auction of State Government Securities",
       "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
-      "primary_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+      "primary_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
       "source": "RBI Press Releases"
     }
   ],
@@ -142,26 +142,22 @@
         "story_ref": "B-1",
         "section": "B",
         "candidate_ids": [
-          "c0002"
+          "c0001"
         ],
-        "priority": "P1",
+        "priority": "P2",
         "tags": [],
-        "headline": "US and China agree to extend trade truce by six months",
-        "what_happened": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. | [DW Top Stories] Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread. | [Al Jazeera] Washingt",
+        "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "what_happened": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
         "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:20 IST",
-        "published_ist": "24 Dec 2026, 10:20 IST",
-        "corroborated": true,
+        "event_time_ist": "25 Dec 2026, 11:26 IST",
+        "published_ist": "25 Dec 2026, 11:26 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -170,26 +166,22 @@
         "story_ref": "B-2",
         "section": "B",
         "candidate_ids": [
-          "c0003"
+          "c0024"
         ],
-        "priority": "P1",
+        "priority": "P2",
         "tags": [],
-        "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "what_happened": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. | [The Guardian World] At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access t",
-        "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
+        "headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+        "what_happened": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+        "why_it_matters": "Reported by Al Jazeera (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 05:24 IST",
-        "published_ist": "24 Dec 2026, 05:24 IST",
-        "corroborated": true,
+        "event_time_ist": "25 Dec 2026, 10:22 IST",
+        "published_ist": "25 Dec 2026, 10:22 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -198,22 +190,22 @@
         "story_ref": "B-3",
         "section": "B",
         "candidate_ids": [
-          "c0001"
+          "c0003"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-        "what_happened": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+        "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+        "what_happened": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
         "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:51 IST",
-        "published_ist": "24 Dec 2026, 10:51 IST",
+        "event_time_ist": "25 Dec 2026, 06:51 IST",
+        "published_ist": "25 Dec 2026, 06:51 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -222,22 +214,22 @@
         "story_ref": "B-4",
         "section": "B",
         "candidate_ids": [
-          "c0008"
+          "c0046"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Peru landslide death toll jumps as rescue efforts continue",
-        "what_happened": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
-        "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
+        "headline": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+        "what_happened": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to sci",
+        "why_it_matters": "Reported by The Guardian World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:08 IST",
-        "published_ist": "24 Dec 2026, 09:08 IST",
+        "event_time_ist": "25 Dec 2026, 10:30 IST",
+        "published_ist": "25 Dec 2026, 10:30 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
           }
         ],
         "validation_notes": []
@@ -246,22 +238,22 @@
         "story_ref": "B-5",
         "section": "B",
         "candidate_ids": [
-          "c0010"
+          "c0008"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Singapore bus driver shot dead by police after dramatic chase on expressways",
-        "what_happened": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+        "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "what_happened": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
         "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:36 IST",
-        "published_ist": "24 Dec 2026, 09:36 IST",
+        "event_time_ist": "25 Dec 2026, 05:52 IST",
+        "published_ist": "25 Dec 2026, 05:52 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -270,22 +262,22 @@
         "story_ref": "B-6",
         "section": "B",
         "candidate_ids": [
-          "c0004"
+          "c0048"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "what_happened": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-        "why_it_matters": "Reported by BBC World (rules-ranked fallback).",
+        "headline": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+        "what_happened": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings",
+        "why_it_matters": "Reported by The Guardian World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 07:16 IST",
-        "published_ist": "24 Dec 2026, 07:16 IST",
+        "event_time_ist": "25 Dec 2026, 09:45 IST",
+        "published_ist": "25 Dec 2026, 09:45 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather"
           }
         ],
         "validation_notes": []
@@ -294,22 +286,22 @@
         "story_ref": "B-7",
         "section": "B",
         "candidate_ids": [
-          "c0020"
+          "c0047"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-        "what_happened": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
-        "why_it_matters": "Reported by Al Jazeera (rules-ranked fallback).",
+        "headline": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+        "what_happened": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police stati",
+        "why_it_matters": "Reported by The Guardian World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:15 IST",
-        "published_ist": "24 Dec 2026, 11:15 IST",
+        "event_time_ist": "25 Dec 2026, 10:54 IST",
+        "published_ist": "25 Dec 2026, 10:54 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
           }
         ],
         "validation_notes": []
@@ -318,26 +310,26 @@
         "story_ref": "B-8",
         "section": "B",
         "candidate_ids": [
-          "c0029"
+          "c0035"
         ],
         "priority": "P1",
         "tags": [],
-        "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
-        "what_happened": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general. | [DW Top Stories] The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations.",
+        "headline": "Libya reopens Tripoli International Airport after 12 years of closure",
+        "what_happened": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal. | [DW Top Stories] The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
         "why_it_matters": "Reported by Al Jazeera (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 06:10 IST",
-        "published_ist": "24 Dec 2026, 06:10 IST",
+        "event_time_ist": "25 Dec 2026, 06:45 IST",
+        "published_ist": "25 Dec 2026, 06:45 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
           },
           {
             "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"
+            "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -346,22 +338,22 @@
         "story_ref": "B-9",
         "section": "B",
         "candidate_ids": [
-          "c0058"
+          "c0052"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-        "what_happened": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but brought warnings of a",
+        "headline": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+        "what_happened": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other o",
         "why_it_matters": "Reported by The Guardian World (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:26 IST",
-        "published_ist": "24 Dec 2026, 10:26 IST",
+        "event_time_ist": "25 Dec 2026, 08:29 IST",
+        "published_ist": "25 Dec 2026, 08:29 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Guardian World",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire"
+            "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
           }
         ],
         "validation_notes": []
@@ -370,22 +362,22 @@
         "story_ref": "B-10",
         "section": "B",
         "candidate_ids": [
-          "c0060"
+          "c0057"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Two Indigenous people die in custody on the same day in Western Australia",
-        "what_happened": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast Two Indigenous peo",
-        "why_it_matters": "Reported by The Guardian World (rules-ranked fallback).",
+        "headline": "Trump doesn't rule out US military action against Cuba",
+        "what_happened": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+        "why_it_matters": "Reported by DW Top Stories (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:13 IST",
-        "published_ist": "24 Dec 2026, 09:13 IST",
+        "event_time_ist": "25 Dec 2026, 09:59 IST",
+        "published_ist": "25 Dec 2026, 09:59 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb"
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -396,22 +388,26 @@
         "story_ref": "C-1",
         "section": "C",
         "candidate_ids": [
-          "c0089"
+          "c0078"
         ],
-        "priority": "P2",
+        "priority": "P1",
         "tags": [],
-        "headline": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha takes up Question Hour amid Opposition protest, sloganeering",
-        "what_happened": "Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve",
+        "headline": "Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai",
+        "what_happened": "Earlier, in November 2026, the CBI had brought back Sourabh Chandrakar, the promoter of the syndicate, from Oman | [Hindustan Times India] Anil Agrawal is an alleged co-owner/partner in the Mahadev Online Book betting syndicate, which is under investigation by the CBI, ED and Chhattisgarh EOW.",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:17 IST",
-        "published_ist": "24 Dec 2026, 11:17 IST",
-        "corroborated": false,
+        "event_time_ist": "25 Dec 2026, 11:13 IST",
+        "published_ist": "25 Dec 2026, 11:13 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
+            "url": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece"
+          },
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/cbi-brings-back-anil-agrawal-key-accused-in-mahadev-app-betting-case-from-dubai-101798174626303.html"
           }
         ],
         "validation_notes": []
@@ -420,22 +416,26 @@
         "story_ref": "C-2",
         "section": "C",
         "candidate_ids": [
-          "c0090"
+          "c0088"
         ],
-        "priority": "P2",
+        "priority": "P1",
         "tags": [],
-        "headline": "Faster trains in Keralam hinge on overcoming infra hurdles; Centre moots three pronged strategy",
-        "what_happened": "Railway Minister Ashwini Vaishnaw said the railway network in Keralam was designed with sharp curves and steep gradients, making train operations at higher speeds a major challenge",
+        "headline": "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
+        "what_happened": "The government observes his birth anniversary as Good Governance Day | [Hindustan Times India] President Murmu and PM Modi joined several BJP leaders and allies in paying floral tributes to Vajpayee at the Sadaiv Atal memorial in New Delhi.",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:15 IST",
-        "published_ist": "24 Dec 2026, 11:15 IST",
-        "corroborated": false,
+        "event_time_ist": "25 Dec 2026, 10:31 IST",
+        "published_ist": "25 Dec 2026, 10:31 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/kerala/faster-trains-in-keralam-hinge-on-overcoming-infra-hurdles-centre-moots-three-pronged-strategy/article71849623.ece"
+            "url": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece"
+          },
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/pm-modi-president-murmu-lead-tributes-on-atal-bihari-vajpayees-birth-anniversary-good-governance-day-indian-democracy-101798176525959.html"
           }
         ],
         "validation_notes": []
@@ -444,22 +444,26 @@
         "story_ref": "C-3",
         "section": "C",
         "candidate_ids": [
-          "c0091"
+          "c0084"
         ],
-        "priority": "P2",
+        "priority": "P1",
         "tags": [],
-        "headline": "Media & entertainment sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Government",
-        "what_happened": "From 2021 to 2025, digital media recorded the strongest growth from ₹439 billion to ₹1,110 billion",
+        "headline": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
+        "what_happened": "Priyanka says this is \"regressive behaviour\" which is against the nation and society | [Scroll.in] BJP workers sprinkled Ganga water on a road in West Bengal’s Paschim Bardhaman district that his convoy had travelled along on Wednesday.",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:15 IST",
-        "published_ist": "24 Dec 2026, 11:15 IST",
-        "corroborated": false,
+        "event_time_ist": "25 Dec 2026, 10:51 IST",
+        "published_ist": "25 Dec 2026, 10:51 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/media-entertainment-sector-projected-to-generate-295-lakh-direct-employment-opportunities-in-fy-2027-government/article71849458.ece"
+            "url": "https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece"
+          },
+          {
+            "source": "Scroll.in",
+            "url": "https://scroll.in/latest/1097968/proud-to-be-considered-dirty-by-bjp-rss-says-rahul-gandhi-after-asansol-purification-ritual"
           }
         ],
         "validation_notes": []
@@ -468,22 +472,22 @@
         "story_ref": "C-4",
         "section": "C",
         "candidate_ids": [
-          "c0093"
+          "c0091"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals",
-        "what_happened": "6,319 government healthcare facilities in the State have received the NQAS certification",
+        "headline": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+        "what_happened": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance...",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:13 IST",
-        "published_ist": "24 Dec 2026, 11:13 IST",
+        "event_time_ist": "25 Dec 2026, 10:23 IST",
+        "published_ist": "25 Dec 2026, 10:23 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-ranks-second-in-india-in-implementing-nqas-at-government-hospitals/article71849567.ece"
+            "url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece"
           }
         ],
         "validation_notes": []
@@ -492,22 +496,22 @@
         "story_ref": "C-5",
         "section": "C",
         "candidate_ids": [
-          "c0095"
+          "c0071"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
-        "what_happened": "Summary unavailable; read full publisher report via source link.",
+        "headline": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+        "what_happened": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:04 IST",
-        "published_ist": "24 Dec 2026, 11:04 IST",
+        "event_time_ist": "25 Dec 2026, 11:46 IST",
+        "published_ist": "25 Dec 2026, 11:46 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece"
+            "url": "https://www.thehindu.com/news/national/haryana/haryana-congress-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71853507.ece"
           }
         ],
         "validation_notes": []
@@ -516,22 +520,22 @@
         "story_ref": "C-6",
         "section": "C",
         "candidate_ids": [
-          "c0098"
+          "c0081"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Five members of family from Chincholi killed in road accident during trip to Ayodhya",
-        "what_happened": "The family members were on a religious tour of northern India",
+        "headline": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
+        "what_happened": "Those heading to India Gate and Central Vista have been advised to factor in extra travel time, park only in designated parking lots and avoid stopping vehicles on the approach roads",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:56 IST",
-        "published_ist": "24 Dec 2026, 10:56 IST",
+        "event_time_ist": "25 Dec 2026, 10:58 IST",
+        "published_ist": "25 Dec 2026, 10:58 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/karnataka/five-members-of-family-from-chincholi-karnataka-killed-in-road-accident-during-trip-to-ayodhya-in-uttar-pradesh/article71851564.ece"
+            "url": "https://www.thehindu.com/news/cities/Delhi/christmas-rush-traffic-curbs-in-central-delhi-diversions-around-churches/article71855673.ece"
           }
         ],
         "validation_notes": []
@@ -540,22 +544,22 @@
         "story_ref": "C-7",
         "section": "C",
         "candidate_ids": [
-          "c0099"
+          "c0085"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
-        "what_happened": "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine",
+        "headline": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+        "what_happened": "While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:54 IST",
-        "published_ist": "24 Dec 2026, 10:54 IST",
+        "event_time_ist": "25 Dec 2026, 10:46 IST",
+        "published_ist": "25 Dec 2026, 10:46 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/hijab-row-cases-from-karnataka-and-prayagraj-in-the-supreme-court-explained/article71851531.ece"
+            "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece"
           }
         ],
         "validation_notes": []
@@ -564,22 +568,22 @@
         "story_ref": "C-8",
         "section": "C",
         "candidate_ids": [
-          "c0106"
+          "c0092"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "ABVP’s 72nd national conference to begin today",
-        "what_happened": "Union Defence Minister Rajnath Singh will formally inaugurate the national conference on December 25",
+        "headline": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
+        "what_happened": "He says Delhi recorded only 63 days of good or satisfactory air quality this year; other MPs seek ₹30,221 crore for drought-hit Maharashtra and sign language telecast of parliamentary debates",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:08 IST",
-        "published_ist": "24 Dec 2026, 10:08 IST",
+        "event_time_ist": "25 Dec 2026, 10:17 IST",
+        "published_ist": "25 Dec 2026, 10:17 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/telangana/abvps-72nd-national-conference-to-begin-today/article71849413.ece"
+            "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece"
           }
         ],
         "validation_notes": []
@@ -588,22 +592,22 @@
         "story_ref": "C-9",
         "section": "C",
         "candidate_ids": [
-          "c0108"
+          "c0072"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Centre clears use of MP funds to purchase buses for State transport corporations",
-        "what_happened": "Approval follows intervention by Thiruvananthapuram MP Shashi Tharoor and the relaxation is applicable not only to Keralam but also to public transport corporations in all States",
+        "headline": "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
+        "what_happened": "Union Budget should announce revised wages, say leaders",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:47 IST",
-        "published_ist": "24 Dec 2026, 09:47 IST",
+        "event_time_ist": "25 Dec 2026, 11:42 IST",
+        "published_ist": "25 Dec 2026, 11:42 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/kerala/centre-clears-use-of-mp-funds-to-purchase-buses-for-state-transport-corporations/article71850317.ece"
+            "url": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece"
           }
         ],
         "validation_notes": []
@@ -612,22 +616,22 @@
         "story_ref": "C-10",
         "section": "C",
         "candidate_ids": [
-          "c0109"
+          "c0073"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Dense fog blankets Delhi, orange alert issued; flight operations disrupted, office goers struggle",
-        "what_happened": "IMD warning for all 11 districts remains in force until 9 a.m.; poor visibility disrupts flight operations, with Air India, IndiGo and Delhi Airport issuing passenger advisories",
+        "headline": "Rajya Sabha member seeks rehabilitation and protection to pastoralists",
+        "what_happened": "M. Nagaraj gave examples of some incidents where shepherds had died in accidents or were struck by lightening",
         "why_it_matters": "Reported by The Hindu National (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:42 IST",
-        "published_ist": "24 Dec 2026, 09:42 IST",
+        "event_time_ist": "25 Dec 2026, 11:35 IST",
+        "published_ist": "25 Dec 2026, 11:35 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece"
+            "url": "https://www.thehindu.com/news/national/karnataka/rajya-sabha-member-seeks-rehabilitation-and-protection-to-pastoralists/article71853218.ece"
           }
         ],
         "validation_notes": []
@@ -638,22 +642,22 @@
         "story_ref": "D-1",
         "section": "D",
         "candidate_ids": [
-          "c0161"
+          "c0146"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Chennai is no stranger to water scarcity and harsh summer",
-        "what_happened": "At least on five occasions in the last 20-odd years, the situation was precarious around the New Year Day. A case in point is 2005, when the city was covered under the system of supply on alternate days, as is being done",
+        "headline": "Stalin questions CM Vijay’s ‘silence’ on issues concerning rights of Tamil Nadu",
+        "what_happened": "The DMK president said the party would continue to fight and only his party would continue to set the agenda for Tamil Nadu politics, whether or not it was in power",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 00:52 IST",
-        "published_ist": "24 Dec 2026, 00:52 IST",
+        "event_time_ist": "25 Dec 2026, 09:11 IST",
+        "published_ist": "25 Dec 2026, 09:11 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-is-no-stranger-to-water-scarcity-and-harsh-summer/article71848957.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece"
           }
         ],
         "validation_notes": []
@@ -662,22 +666,22 @@
         "story_ref": "D-2",
         "section": "D",
         "candidate_ids": [
-          "c0162"
+          "c0147"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Tamil Nadu’s transgender sports event to be postponed; community seeks wider consultation",
-        "what_happened": "The State and Zonal level sports tournaments for transgender persons in Tamil Nadu is set to be postponed amid concerns from across communities including welfare board members on lack of consultation.",
+        "headline": "Chief Minister Vijay’s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board but how? | Explained",
+        "what_happened": "The issue had kicked up a political storm in Tamil Nadu with accusations of Chief Minister C. Joseph Vijay’s 2017 application having been expedited by the Tamil Nadu Housing Board only after he assumed the constitutional office. However, now, the board has told Madras High Court that the property does not require its N",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 00:50 IST",
-        "published_ist": "24 Dec 2026, 00:50 IST",
+        "event_time_ist": "25 Dec 2026, 07:13 IST",
+        "published_ist": "25 Dec 2026, 07:13 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-transgender-sports-event-to-be-postponed-community-seeks-wider-consultation/article71848922.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijays-porur-land-does-not-require-noc-at-all-asserts-tamil-nadu-housing-board-but-how-explained/article71852694.ece"
           }
         ],
         "validation_notes": []
@@ -686,22 +690,22 @@
         "story_ref": "D-3",
         "section": "D",
         "candidate_ids": [
-          "c0160"
+          "c0148"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "‘Margazhi Matram’ begins in city",
+        "headline": "Christmas Eve brings families together at Madurai churches",
         "what_happened": "Summary unavailable; read full publisher report via source link.",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 00:55 IST",
-        "published_ist": "24 Dec 2026, 00:55 IST",
+        "event_time_ist": "25 Dec 2026, 01:02 IST",
+        "published_ist": "25 Dec 2026, 01:02 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/chennai/margazhi-matram-begins-in-city/article71850153.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece"
           }
         ],
         "validation_notes": []
@@ -710,22 +714,22 @@
         "story_ref": "D-4",
         "section": "D",
         "candidate_ids": [
-          "c0164"
+          "c0149"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "T.N. govt. prepares action plans to augment drinking water supply by 1,008 MLD ahead of summer",
-        "what_happened": "Summary unavailable; read full publisher report via source link.",
+        "headline": "A tiger’s escape offers lessons in preparedness",
+        "what_happened": "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 23:44 IST",
-        "published_ist": "23 Dec 2026, 23:44 IST",
+        "event_time_ist": "25 Dec 2026, 00:38 IST",
+        "published_ist": "25 Dec 2026, 00:38 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-prepares-action-plans-to-augment-drinking-water-supply-by-1008-mld-ahead-of-summer/article71848782.ece"
+            "url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece"
           }
         ],
         "validation_notes": []
@@ -734,22 +738,22 @@
         "story_ref": "D-5",
         "section": "D",
         "candidate_ids": [
-          "c0168"
+          "c0150"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Tamil Nadu Medical Services Corporation floats tender for 25-year master plan for healthcare infrastructure",
-        "what_happened": "The healthcare infrastructure master plan covers 139 government healthcare institutions across the State",
+        "headline": "T.N. govt. reshuffles IAS officers",
+        "what_happened": "Summary unavailable; read full publisher report via source link.",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 22:13 IST",
-        "published_ist": "23 Dec 2026, 22:13 IST",
+        "event_time_ist": "25 Dec 2026, 00:18 IST",
+        "published_ist": "25 Dec 2026, 00:18 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-medical-services-corporation-floats-tender-for-25-year-master-plan-for-healthcare-infrastructure/article71849597.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece"
           }
         ],
         "validation_notes": []
@@ -758,22 +762,22 @@
         "story_ref": "D-6",
         "section": "D",
         "candidate_ids": [
-          "c0165"
+          "c0151"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Leopard enters factory in Hosur, walks into cage set by Forest Department after 18 hours",
-        "what_happened": "The six workers who were inside noticed the animal and moved to safety before locking all the factory doors. They also informed the Forest, Police, and Fire and Rescue Services departments.",
+        "headline": "Sugarcane growers warned against diverting cane meant for crushing in co-op mill",
+        "what_happened": "The Collector said that the administration has received complaints of registered and unregistered sugarcane being illegally cut, and diverted through middlemen to private sugar mills outside the mill’s jurisdiction.",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 23:28 IST",
-        "published_ist": "23 Dec 2026, 23:28 IST",
+        "event_time_ist": "24 Dec 2026, 23:21 IST",
+        "published_ist": "24 Dec 2026, 23:21 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/leopard-enters-hosur-factory-forest-dept-begins-operation-to-capture-it/article71848349.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/cane-growers-warned-against-diverting-cane-registered-for-cooperative-sugar-mill-in-sethiyathope/article71848628.ece"
           }
         ],
         "validation_notes": []
@@ -782,22 +786,22 @@
         "story_ref": "D-7",
         "section": "D",
         "candidate_ids": [
-          "c0166"
+          "c0152"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Udhayanidhi Stalin expresses regret over double-entendre remark against CM Vijay, MLA Tharahai Cuthbert",
-        "what_happened": "Mr. Udhayanidhi, referring to CM Vijay driving an official car with Ms. Cuthbert in the front seat recently, made a suggestive remark that drew widespread criticism",
+        "headline": "Food street at Puducherry’s Gandhi Thidal to be modernised at ₹6.17 cr.",
+        "what_happened": "The modernised food street aims to bring hygiene of shops up to international standards, with Food Safety and Standards Authority of India (FSSAI) certification to be introduced",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 23:12 IST",
-        "published_ist": "23 Dec 2026, 23:12 IST",
+        "event_time_ist": "24 Dec 2026, 23:21 IST",
+        "published_ist": "24 Dec 2026, 23:21 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/udhayanidhi-stalin-expresses-regret-over-double-entendre-remark-against-cm-vijay-mla-tharahai-cuthbert/article71848235.ece"
+            "url": "https://www.thehindu.com/news/cities/puducherry/food-street-at-gandhi-thidal-to-get-a-swanky-makeover-at-617-cr/article71851966.ece"
           }
         ],
         "validation_notes": []
@@ -806,22 +810,22 @@
         "story_ref": "D-8",
         "section": "D",
         "candidate_ids": [
-          "c0167"
+          "c0153"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Anbumani chairs meeting of OBC MPs urging Centre to implement OBC reservations in private sector, judiciary",
-        "what_happened": "Speaking at the meeting, the PMK leader says OBCs are affected the most and they have been discriminated for centuries and the communities have not got their due",
+        "headline": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+        "what_happened": "Summary unavailable; read full publisher report via source link.",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 22:32 IST",
-        "published_ist": "23 Dec 2026, 22:32 IST",
+        "event_time_ist": "24 Dec 2026, 23:15 IST",
+        "published_ist": "24 Dec 2026, 23:15 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-chairs-meeting-of-obc-mps-urging-centre-to-implement-obc-reservations-in-private-sector-judiciary/article71849924.ece"
+            "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece"
           }
         ],
         "validation_notes": []
@@ -830,22 +834,22 @@
         "story_ref": "D-9",
         "section": "D",
         "candidate_ids": [
-          "c0169"
+          "c0156"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Rice millers seek review of stock limit order",
-        "what_happened": "Summary unavailable; read full publisher report via source link.",
+        "headline": "Decapitated body of young woman found near graveyard in Coimbatore; city police launch a search for estranged boyfriend",
+        "what_happened": "A partially cut cake, two knives, and a helmet were found close to the spot of crime. The police suspect that the accused had brought the woman to the secluded spot with the intent of committing the crime",
         "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 21:46 IST",
-        "published_ist": "23 Dec 2026, 21:46 IST",
+        "event_time_ist": "24 Dec 2026, 21:54 IST",
+        "published_ist": "24 Dec 2026, 21:54 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/Coimbatore/rice-millers-seek-review-of-stock-limit-order/article71850014.ece"
+            "url": "https://www.thehindu.com/news/cities/Coimbatore/decapitated-body-of-young-woman-found-near-graveyard-in-coimbatore-city-police-launch-a-search-for-estranged-boyfriend/article71853803.ece"
           }
         ],
         "validation_notes": []
@@ -854,22 +858,22 @@
         "story_ref": "D-10",
         "section": "D",
         "candidate_ids": [
-          "c0196"
+          "c0154"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Quthbullapur dethrones Serilingampally as T’s biggest seat",
-        "what_happened": "After SIR, No Assembly Seat Has 5L Voters, 3 Hyd Seats Among State’s Smallest",
-        "why_it_matters": "Reported by Times of India Chennai (rules-ranked fallback).",
+        "headline": "Madras High Court orders forensic audit of seven T.N. temples",
+        "what_happened": "Each temple will have a separate three-member scrutiny committee, which includes a retired official and a chartered accountant identified by the HR&CE Department",
+        "why_it_matters": "Reported by The Hindu Tamil Nadu (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 05:51 IST",
-        "published_ist": "24 Dec 2026, 05:51 IST",
+        "event_time_ist": "24 Dec 2026, 22:50 IST",
+        "published_ist": "24 Dec 2026, 22:50 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "Times of India Chennai",
-            "url": "https://timesofindia.indiatimes.com/city/hyderabad/quthbullapur-dethrones-serilingampally-as-ts-biggest-seat/articleshow/136994703.cms"
+            "source": "The Hindu Tamil Nadu",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-orders-forensic-audit-of-seven-tn-temples/article71854279.ece"
           }
         ],
         "validation_notes": []
@@ -880,28 +884,25 @@
         "story_ref": "E-1",
         "section": "E",
         "candidate_ids": [
-          "c0255"
+          "c0191"
         ],
         "priority": "P1",
         "tags": [
+          "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-        "what_happened": "The GIFT Nifty futures traded at 25,472.5 points at 7:51&nbsp;a.m. IST, indicating a negative start for the benchmark Nifty 50, which closed at 25,526 on Wednesday. | [Economic Times Markets] Gold edged lower as persistent inflation strengthened expectations that the Federal Reserve may raise interest rates again next",
-        "why_it_matters": "Reported by Livemint Markets (rules-ranked fallback).",
-        "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 08:20 IST",
-        "published_ist": "24 Dec 2026, 08:20 IST",
-        "corroborated": true,
+        "headline": "Auction of State Government Securities",
+        "what_happened": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹24,800 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Additional Borrowing (Greenshoe) Option (₹ Crore) Tenor (Year) Type of Auction 1. Delhi 500 - Re-issue of 7.95% Delhi SGS 2035, issued on Dece",
+        "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
+        "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
-          },
-          {
-            "source": "Economic Times Markets",
-            "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms"
+            "source": "RBI Press Releases",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255"
           }
         ],
         "validation_notes": []
@@ -910,25 +911,25 @@
         "story_ref": "E-2",
         "section": "E",
         "candidate_ids": [
-          "c0207"
+          "c0192"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Treasury Bills: Full Auction Result",
-        "what_happened": "(Amount in ₹ crore) Auction Results 91-Day* 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 140 120 119 (ii) Amount 53,366.550 27,247.590 22,149.000 III. Cut-off price (₹) / Yield 98.5001 - - (YTM: 6.1077%) - - IV. Competitive Bids Accepted (i) Number 8 - - (ii) Amount 3,22",
+        "headline": "RBI Bulletin – December 2026",
+        "what_happened": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-FIT Regimes; III. Go",
         "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "RBI Press Releases",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246"
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254"
           }
         ],
         "validation_notes": []
@@ -937,25 +938,25 @@
         "story_ref": "E-3",
         "section": "E",
         "candidate_ids": [
-          "c0208"
+          "c0196"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-        "what_happened": "T-Bill 91-Day* 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5001 (YTM: 6.1077%) NA NA III. Total Face Value Accepted ₹3,625 Crore NIL NIL * Partial amount of ₹3,625 crore has been accepted Ajit Prasad Deputy General Mana",
+        "headline": "Government Stock - Full Auction Results",
+        "what_happened": "(Amount in ₹ Crore) Auction Results 6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount 9,000 12,000 9,000 3,000 II. Competitive Bids Received (i) Number 78 163 235 68 (ii) Amount 14,298.000 22,276.000 22,500.000 7,916.605 III. Cut-off price (₹) / Yield 98.23 96.59 98.86 97.69 (YTM: 6.9419",
         "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "RBI Press Releases",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245"
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250"
           }
         ],
         "validation_notes": []
@@ -964,25 +965,25 @@
         "story_ref": "E-4",
         "section": "E",
         "candidate_ids": [
-          "c0215"
+          "c0193"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Exemption Order in the matter of Naga Dhunseri Group Limited",
-        "what_happened": "Exemption Order in the matter of Naga Dhunseri Group Limited",
-        "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
+        "headline": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+        "what_happened": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 30, 2026 (Wednesday) December 31, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000 Total 23,000 The sale wil",
+        "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "SEBI Press Releases / Circulars",
-            "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html"
+            "source": "RBI Press Releases",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253"
           }
         ],
         "validation_notes": []
@@ -991,25 +992,25 @@
         "story_ref": "E-5",
         "section": "E",
         "candidate_ids": [
-          "c0223"
+          "c0194"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
-        "what_happened": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
-        "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
+        "headline": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+        "what_happened": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774",
+        "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "SEBI Press Releases / Circulars",
-            "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html"
+            "source": "RBI Press Releases",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252"
           }
         ],
         "validation_notes": []
@@ -1018,25 +1019,25 @@
         "story_ref": "E-6",
         "section": "E",
         "candidate_ids": [
-          "c0225"
+          "c0195"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-        "what_happened": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-        "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
+        "headline": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+        "what_happened": "Reserve Bank of India had invited entries under the captioned scheme vide Press Release dated August 04, 2026 . On evaluation of the entries received, it has been decided to award the book ‘लोक वित्त (सिद्धांत, व्यवहार और समकालीन परिप्रेक्ष्य)’, co-authored by Dr. Sagar Sanwariya, Dr. Kanhaiya Lal and Dr. Priyanka Chau",
+        "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "SEBI Press Releases / Circulars",
-            "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html"
+            "source": "RBI Press Releases",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251"
           }
         ],
         "validation_notes": []
@@ -1045,25 +1046,25 @@
         "story_ref": "E-7",
         "section": "E",
         "candidate_ids": [
-          "c0205"
+          "c0201"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Result of Underwriting Auction conducted on December 24, 2026",
-        "what_happened": "In the underwriting auction conducted on December 24, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Nomenclature of the Security Notified Amount (₹ cro",
-        "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
+        "headline": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+        "what_happened": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+        "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "RBI Press Releases",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+            "source": "SEBI Press Releases / Circulars",
+            "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html"
           }
         ],
         "validation_notes": []
@@ -1072,25 +1073,25 @@
         "story_ref": "E-8",
         "section": "E",
         "candidate_ids": [
-          "c0209"
+          "c0202"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-        "what_happened": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Releas",
-        "why_it_matters": "Reported by RBI Press Releases (rules-ranked fallback).",
+        "headline": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+        "what_happened": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation S",
+        "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "RBI Press Releases",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244"
+            "source": "SEBI Press Releases / Circulars",
+            "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html"
           }
         ],
         "validation_notes": []
@@ -1099,25 +1100,25 @@
         "story_ref": "E-9",
         "section": "E",
         "candidate_ids": [
-          "c0216"
+          "c0203"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Framework for deployment of funds by Clearing Corporations",
-        "what_happened": "Framework for deployment of funds by Clearing Corporations",
+        "headline": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+        "what_happened": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
         "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "SEBI Press Releases / Circulars",
-            "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html"
+            "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html"
           }
         ],
         "validation_notes": []
@@ -1126,25 +1127,25 @@
         "story_ref": "E-10",
         "section": "E",
         "candidate_ids": [
-          "c0217"
+          "c0204"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL",
           "MARKET-MOVING"
         ],
-        "headline": "Order in the matter of certain Investment Advisers and Research Analysts",
-        "what_happened": "Order in the matter of certain Investment Advisers and Research Analysts",
+        "headline": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+        "what_happened": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
         "why_it_matters": "Reported by SEBI Press Releases / Circulars (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 11:53 IST",
-        "published_ist": "24 Dec 2026, 11:53 IST",
+        "event_time_ist": "25 Dec 2026, 11:57 IST",
+        "published_ist": "25 Dec 2026, 11:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "SEBI Press Releases / Circulars",
-            "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html"
+            "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html"
           }
         ],
         "validation_notes": []
@@ -1155,24 +1156,24 @@
         "story_ref": "F-1",
         "section": "F",
         "candidate_ids": [
-          "c0291"
+          "c0280"
         ],
         "priority": "P1",
         "tags": [
           "OFFICIAL"
         ],
-        "headline": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-        "what_happened": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professiona",
+        "headline": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+        "what_happened": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
         "why_it_matters": "Reported by NASA Breaking News (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 10:35 IST",
-        "published_ist": "24 Dec 2026, 10:35 IST",
+        "event_time_ist": "25 Dec 2026, 10:35 IST",
+        "published_ist": "25 Dec 2026, 10:35 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "NASA Breaking News",
-            "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays"
+            "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel"
           }
         ],
         "validation_notes": []
@@ -1181,24 +1182,22 @@
         "story_ref": "F-2",
         "section": "F",
         "candidate_ids": [
-          "c0292"
+          "c0304"
         ],
-        "priority": "P1",
-        "tags": [
-          "OFFICIAL"
-        ],
-        "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-        "what_happened": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. [",
-        "why_it_matters": "Reported by NASA Breaking News (rules-ranked fallback).",
-        "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "24 Dec 2026, 04:12 IST",
-        "published_ist": "24 Dec 2026, 04:12 IST",
+        "priority": "P2",
+        "tags": [],
+        "headline": "Kishan's 82 leads India to yet another series win",
+        "what_happened": "Sri Lanka never recovered from falling to 27 for 4, as India completed seven years without a T20I series loss at home",
+        "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
+        "impact": "Confirmed details only; open source link for full context.",
+        "event_time_ist": "25 Dec 2026, 08:51 IST",
+        "published_ist": "25 Dec 2026, 08:51 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "NASA Breaking News",
-            "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1207,22 +1206,22 @@
         "story_ref": "F-3",
         "section": "F",
         "candidate_ids": [
-          "c0303"
+          "c0301"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Beavers return to valley after 500-year absence",
-        "what_happened": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-        "why_it_matters": "Reported by BBC Science & Environment (rules-ranked fallback).",
+        "headline": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
+        "what_happened": "\"To be sitting here now on the verge of 100 games is obviously really special and something I'm extremely proud of,\" he says",
+        "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 11:47 IST",
-        "published_ist": "24 Dec 2026, 11:47 IST",
+        "event_time_ist": "25 Dec 2026, 10:04 IST",
+        "published_ist": "25 Dec 2026, 10:04 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1231,22 +1230,22 @@
         "story_ref": "F-4",
         "section": "F",
         "candidate_ids": [
-          "c0324"
+          "c0303"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
-        "what_happened": "Jake Fraser-McGurk shaved seven balls off the BBL record, and also became fourth in the list of fastest century-makers in all T20 cricket",
+        "headline": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
+        "what_happened": "Jake Weatherald will also replace the injured Matt Renshaw as the home side make four changes for a must-win Test",
         "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:23 IST",
-        "published_ist": "24 Dec 2026, 09:23 IST",
+        "event_time_ist": "25 Dec 2026, 08:56 IST",
+        "published_ist": "25 Dec 2026, 08:56 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568269.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1255,22 +1254,22 @@
         "story_ref": "F-5",
         "section": "F",
         "candidate_ids": [
-          "c0312"
+          "c0286"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Renshaw unlikely for Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
-        "what_happened": "Renshaw did not train two days out due to his hamstring and Weatherald looks set to replace him; Carey is fit to play and keep while Cummins and Hazlewood are set to be available",
-        "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
+        "headline": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+        "what_happened": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+        "why_it_matters": "Reported by BBC Science & Environment (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:17 IST",
-        "published_ist": "24 Dec 2026, 09:17 IST",
+        "event_time_ist": "25 Dec 2026, 03:04 IST",
+        "published_ist": "25 Dec 2026, 03:04 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS"
+            "source": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -1279,22 +1278,22 @@
         "story_ref": "F-6",
         "section": "F",
         "candidate_ids": [
-          "c0313"
+          "c0302"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Robinson savours 'surreal' No.1 ranking after triumphant Test return",
-        "what_happened": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
+        "headline": "MCG could be a defining Test for New Zealand, and Australia",
+        "what_happened": "The visitors are a win away from just their second series win in Australia but the home side welcome back Pat Cummins and Josh Hazlewood among four changes",
         "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 10:05 IST",
-        "published_ist": "24 Dec 2026, 10:05 IST",
+        "event_time_ist": "25 Dec 2026, 07:46 IST",
+        "published_ist": "25 Dec 2026, 07:46 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1303,24 +1302,22 @@
         "story_ref": "F-7",
         "section": "F",
         "candidate_ids": [
-          "c0295"
+          "c0284"
         ],
-        "priority": "P1",
-        "tags": [
-          "OFFICIAL"
-        ],
-        "headline": "Christmas in Low Earth Orbit",
-        "what_happened": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minut",
-        "why_it_matters": "Reported by NASA Breaking News (rules-ranked fallback).",
-        "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "23 Dec 2026, 21:23 IST",
-        "published_ist": "23 Dec 2026, 21:23 IST",
+        "priority": "P2",
+        "tags": [],
+        "headline": "DR Congo floods kill at least 115 in Kinshasa",
+        "what_happened": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+        "why_it_matters": "Reported by BBC Science & Environment (rules-ranked fallback).",
+        "impact": "Confirmed details only; open source link for full context.",
+        "event_time_ist": "25 Dec 2026, 04:44 IST",
+        "published_ist": "25 Dec 2026, 04:44 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "NASA Breaking News",
-            "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit"
+            "source": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -1329,24 +1326,22 @@
         "story_ref": "F-8",
         "section": "F",
         "candidate_ids": [
-          "c0293"
+          "c0285"
         ],
-        "priority": "P1",
-        "tags": [
-          "OFFICIAL"
-        ],
-        "headline": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-        "what_happened": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base",
-        "why_it_matters": "Reported by NASA Breaking News (rules-ranked fallback).",
-        "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "23 Dec 2026, 22:30 IST",
-        "published_ist": "23 Dec 2026, 22:30 IST",
+        "priority": "P2",
+        "tags": [],
+        "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+        "what_happened": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+        "why_it_matters": "Reported by BBC Science & Environment (rules-ranked fallback).",
+        "impact": "Confirmed details only; open source link for full context.",
+        "event_time_ist": "25 Dec 2026, 03:32 IST",
+        "published_ist": "25 Dec 2026, 03:32 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "NASA Breaking News",
-            "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+            "source": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -1355,22 +1350,22 @@
         "story_ref": "F-9",
         "section": "F",
         "candidate_ids": [
-          "c0311"
+          "c0288"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Pay disparity between overseas and local players - PSL under scrutiny",
-        "what_happened": "\"It looks like we're under-rating our own players,\" Mohammad Hafeez says after PSL franchises shell out massive amounts to bring on board big-ticket overseas stars",
-        "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
+        "headline": "Couple told to move caravan parked outside their flood-wrecked home",
+        "what_happened": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+        "why_it_matters": "Reported by BBC Science & Environment (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 09:47 IST",
-        "published_ist": "24 Dec 2026, 09:47 IST",
+        "event_time_ist": "25 Dec 2026, 00:03 IST",
+        "published_ist": "25 Dec 2026, 00:03 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568195.html?ex_cid=OTC-RSS"
+            "source": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -1379,24 +1374,22 @@
         "story_ref": "F-10",
         "section": "F",
         "candidate_ids": [
-          "c0294"
+          "c0305"
         ],
-        "priority": "P1",
-        "tags": [
-          "OFFICIAL"
-        ],
-        "headline": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-        "what_happened": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [",
-        "why_it_matters": "Reported by NASA Breaking News (rules-ranked fallback).",
-        "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
-        "event_time_ist": "23 Dec 2026, 21:32 IST",
-        "published_ist": "23 Dec 2026, 21:32 IST",
+        "priority": "P2",
+        "tags": [],
+        "headline": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+        "what_happened": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
+        "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
+        "impact": "Confirmed details only; open source link for full context.",
+        "event_time_ist": "24 Dec 2026, 23:26 IST",
+        "published_ist": "24 Dec 2026, 23:26 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "NASA Breaking News",
-            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1405,22 +1398,22 @@
         "story_ref": "F-11",
         "section": "F",
         "candidate_ids": [
-          "c0297"
+          "c0278"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Final and biggest supermoon of 2026 brightens night sky around the world",
-        "what_happened": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-        "why_it_matters": "Reported by BBC Science & Environment (rules-ranked fallback).",
+        "headline": "UNESCO warns that a Mediterranean tsunami is inevitable",
+        "what_happened": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepa",
+        "why_it_matters": "Reported by ScienceDaily Top Science (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "24 Dec 2026, 07:54 IST",
-        "published_ist": "24 Dec 2026, 07:54 IST",
+        "event_time_ist": "24 Dec 2026, 23:10 IST",
+        "published_ist": "24 Dec 2026, 23:10 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
+            "source": "ScienceDaily Top Science",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
           }
         ],
         "validation_notes": []
@@ -1429,22 +1422,24 @@
         "story_ref": "F-12",
         "section": "F",
         "candidate_ids": [
-          "c0290"
+          "c0281"
         ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-        "what_happened": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-        "why_it_matters": "Reported by ScienceDaily Top Science (rules-ranked fallback).",
-        "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 22:57 IST",
-        "published_ist": "23 Dec 2026, 22:57 IST",
+        "priority": "P1",
+        "tags": [
+          "OFFICIAL"
+        ],
+        "headline": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+        "what_happened": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+        "why_it_matters": "Reported by NASA Breaking News (rules-ranked fallback).",
+        "impact": "Confirmed details only; open source link for full context. [Single source / unverified]",
+        "event_time_ist": "24 Dec 2026, 15:30 IST",
+        "published_ist": "24 Dec 2026, 15:30 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ScienceDaily Top Science",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+            "source": "NASA Breaking News",
+            "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
           }
         ],
         "validation_notes": []
@@ -1453,22 +1448,22 @@
         "story_ref": "F-13",
         "section": "F",
         "candidate_ids": [
-          "c0314"
+          "c0306"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "India look for more of the same in Cuttack, Sri Lanka need much more",
-        "what_happened": "Sri Lanka might look at bringing in a quick bowler to replace Maheesh Theekshana while India don't need to tinker with their XI after strolling to a win in the first T20I",
+        "headline": "Asa Tribe a doubt for Centurion Test",
+        "what_happened": "He missed England's Christmas eve training session because of illness",
         "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 18:51 IST",
-        "published_ist": "23 Dec 2026, 18:51 IST",
+        "event_time_ist": "24 Dec 2026, 20:00 IST",
+        "published_ist": "24 Dec 2026, 20:00 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1477,22 +1472,22 @@
         "story_ref": "F-14",
         "section": "F",
         "candidate_ids": [
-          "c0315"
+          "c0307"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Carse issued with reprimand following Derby nightclub incident",
-        "what_happened": "Cricket Regulator confirms bowler would have received fine and suspension had he not been stood down from selection",
+        "headline": "Sri Lanka bowl, make three changes against unchanged India",
+        "what_happened": "Jayawardena, Chameera, and Viyaskanth came in for Nissanka, Theekshana, and Wickramasinghe",
         "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 18:37 IST",
-        "published_ist": "23 Dec 2026, 18:37 IST",
+        "event_time_ist": "24 Dec 2026, 19:00 IST",
+        "published_ist": "24 Dec 2026, 19:00 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568233.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1501,22 +1496,22 @@
         "story_ref": "F-15",
         "section": "F",
         "candidate_ids": [
-          "c0325"
+          "c0308"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
-        "what_happened": "India bowlers came back well to restrict Sri Lanka to 168 for 8, following which Abhishek and Kishan made the chase look easy",
+        "headline": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
+        "what_happened": "He made 159 off 82 balls and is now the batter with the most sixes in an innings in the Vijay Hazare Trophy",
         "why_it_matters": "Reported by ESPN Cricinfo (rules-ranked fallback).",
         "impact": "Confirmed details only; open source link for full context.",
-        "event_time_ist": "23 Dec 2026, 17:56 IST",
-        "published_ist": "23 Dec 2026, 17:56 IST",
+        "event_time_ist": "24 Dec 2026, 17:11 IST",
+        "published_ist": "24 Dec 2026, 17:11 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1525,12 +1520,12 @@
   },
   "what_to_watch": {
     "developments": [
-      "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-      "US and China agree to extend trade truce by six months",
-      "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+      "Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai",
+      "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
+      "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual"
     ],
     "scheduled_events": [],
-    "market_watch": "NIFTY 25330.95 (-0.76%) | SENSEX 82364.61 (-0.72%) | USD/INR 92.81 (+0.07%) | Brent 87.49 (-3.49%)",
+    "market_watch": "NIFTY 25280.4 (-0.96%) | SENSEX 82179.2 (-0.95%) | USD/INR 92.93 (+0.09%) | Brent 90.8 (+0.17%)",
     "uncertainties": [
       "AI synthesis was unavailable; stories ranked deterministically by source weight and recency."
     ]
@@ -1547,11 +1542,11 @@
       },
       {
         "name": "The Guardian World",
-        "items": 22
+        "items": 12
       },
       {
         "name": "DW Top Stories",
-        "items": 20
+        "items": 14
       },
       {
         "name": "The Hindu National",
@@ -1563,7 +1558,7 @@
       },
       {
         "name": "Scroll.in",
-        "items": 23
+        "items": 25
       },
       {
         "name": "The Hindu Tamil Nadu",
@@ -1599,11 +1594,11 @@
       },
       {
         "name": "ScienceDaily Top Science",
-        "items": 1
+        "items": 4
       },
       {
         "name": "NASA Breaking News",
-        "items": 6
+        "items": 3
       },
       {
         "name": "WHO News",
@@ -1611,15 +1606,15 @@
       },
       {
         "name": "BBC Science & Environment",
-        "items": 11
+        "items": 16
       },
       {
         "name": "BBC Technology",
-        "items": 3
+        "items": 2
       },
       {
         "name": "ESPN Cricinfo",
-        "items": 15
+        "items": 11
       }
     ],
     "failed": []

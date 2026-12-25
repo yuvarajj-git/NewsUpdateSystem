@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-24T01:30:00Z</updated>
+  <updated>2026-12-25T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Indian shares may open lower as US inflation data reinforces Fed rate hike bets</title>
-    <link href="https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#E-1</id>
-    <updated>2026-12-24T01:30:00Z</updated>
-    <summary>Reported by Livemint Markets (rules-ranked fallback).</summary>
+    <title>[P1] Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai</title>
+    <link href="https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-25.html#C-1</id>
+    <updated>2026-12-25T01:30:00Z</updated>
+    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] US and China agree to extend trade truce by six months</title>
-    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#B-1</id>
-    <updated>2026-12-24T01:30:00Z</updated>
-    <summary>Reported by BBC World (rules-ranked fallback).</summary>
+    <title>[P1] President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary</title>
+    <link href="https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-25.html#C-2</id>
+    <updated>2026-12-25T01:30:00Z</updated>
+    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Musk&#x27;s SpaceX says it restricted Starlink in Ukraine over drone use</title>
-    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#B-2</id>
-    <updated>2026-12-24T01:30:00Z</updated>
-    <summary>Reported by BBC World (rules-ranked fallback).</summary>
+    <title>[P1] Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual</title>
+    <link href="https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-25.html#C-3</id>
+    <updated>2026-12-25T01:30:00Z</updated>
+    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Catherine Pollard becomes first woman to lead UN on interim basis</title>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#B-8</id>
-    <updated>2026-12-24T01:30:00Z</updated>
+    <title>[P1] Libya reopens Tripoli International Airport after 12 years of closure</title>
+    <link href="https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-25.html#B-8</id>
+    <updated>2026-12-25T01:30:00Z</updated>
     <summary>Reported by Al Jazeera (rules-ranked fallback).</summary>
   </entry>
   <entry>
-    <title>[P1] Treasury Bills: Full Auction Result</title>
-    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-24.html#E-2</id>
-    <updated>2026-12-24T01:30:00Z</updated>
+    <title>[P1] Auction of State Government Securities</title>
+    <link href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-25.html#E-1</id>
+    <updated>2026-12-25T01:30:00Z</updated>
     <summary>Reported by RBI Press Releases (rules-ranked fallback).</summary>
   </entry>
 </feed>
