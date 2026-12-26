@@ -3,9 +3,9 @@ providers:
   primary:
     type: gemini
     # UNVERIFIED current free-tier limit: adjust model/delay if Google deprecates or throttles
-    model: "gemini-2.5-flash"
+    model: "gemini-3.5-flash-lite"
     fallback_models:
-      - "gemini-2.0-flash"
+      - "gemini-3.5-flash"
     api_base: "https://generativelanguage.googleapis.com/v1beta"
     temperature: 0.15
     max_output_tokens: 4096
@@ -18,9 +18,9 @@ providers:
     env_key: GROQ_API_KEY
     api_base: "https://api.groq.com/openai/v1"
     # UNVERIFIED current Groq free-tier model availability
-    model: "llama-3.3-70b-versatile"
+    model: "openai/gpt-oss-20b"
     fallback_models:
-      - "llama-3.1-8b-instant"
+      - "openai/gpt-oss-120b"
     temperature: 0.15
     max_output_tokens: 4096
     request_delay_seconds: 4.0
