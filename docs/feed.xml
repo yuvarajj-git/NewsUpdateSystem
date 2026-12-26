@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-26T01:30:00Z</updated>
+  <updated>2026-12-27T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway</title>
-    <link href="https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-26.html#C-1</id>
-    <updated>2026-12-26T01:30:00Z</updated>
-    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
+    <title>[P1] Dalal Street Closes Truncated Week Lower as Nifty Breaches Consolidation Range</title>
+    <link href="https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#E-3</id>
+    <updated>2026-12-27T01:30:00Z</updated>
+    <summary>Persistent resistance near record highs limited market gains, and breaking below crucial consolidation bands raises short-term downside risks towards the 25,000 support level.</summary>
   </entry>
   <entry>
-    <title>[P1] Eight Assam workers killed in explosion at illegal Meghalaya coal mine</title>
-    <link href="https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-26.html#C-2</id>
-    <updated>2026-12-26T01:30:00Z</updated>
-    <summary>Reported by The Hindu National (rules-ranked fallback).</summary>
+    <title>[P1] Rajasthan Government Portals Face Prolonged Outages Amid Ransomware Threat</title>
+    <link href="https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#C-1</id>
+    <updated>2026-12-27T01:30:00Z</updated>
+    <summary>The incident highlights critical vulnerabilities in state-level digital infrastructure and cybersecurity preparedness. The prolonged downtime of core governance portals severely hampers public service delivery, affecting sectors like cooperative banking for farmers and land administration.</summary>
   </entry>
   <entry>
-    <title>[P1] At least 14 elderly killed in retirement home fire in southern Brazil</title>
-    <link href="https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-26.html#B-1</id>
-    <updated>2026-12-26T01:30:00Z</updated>
-    <summary>Reported by BBC World (rules-ranked fallback).</summary>
+    <title>[P1] Machine learning stool test detects 90 percent of colorectal cancer cases</title>
+    <link href="https://www.sciencedaily.com/releases/2026/12/261220230524.htm"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#F-2</id>
+    <updated>2026-12-27T01:30:00Z</updated>
+    <summary>Colorectal cancer is a major global health burden, and early detection drastically improves survival rates. Invasive procedures like colonoscopies often deter patients, making accessible stool tests a vital screening tool.</summary>
   </entry>
   <entry>
-    <title>[P1] Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor</title>
-    <link href="https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-26.html#B-2</id>
-    <updated>2026-12-26T01:30:00Z</updated>
-    <summary>Reported by The Guardian World (rules-ranked fallback).</summary>
+    <title>[P1] AI assists in producing a claimed proof for the generalized Riemann hypothesis</title>
+    <link href="https://www.sciencedaily.com/releases/2026/12/261220235615.htm"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#F-1</id>
+    <updated>2026-12-27T01:30:00Z</updated>
+    <summary>The Riemann hypothesis is one of the most famous unsolved problems in mathematics. Using AI to generate complex proofs represents a monumental shift in how advanced mathematical research may be conducted in the future.</summary>
   </entry>
   <entry>
-    <title>[P1] 17 dead in Ecuador after El Nino-linked floods and landslides</title>
-    <link href="https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-26.html#B-4</id>
-    <updated>2026-12-26T01:30:00Z</updated>
-    <summary>Reported by Al Jazeera (rules-ranked fallback).</summary>
+    <title>[P1] India&#x27;s Forex Reserves Decline as Gold Holdings Drop</title>
+    <link href="https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#E-1</id>
+    <updated>2026-12-27T01:30:00Z</updated>
+    <summary>Changes in foreign exchange reserves and gold valuations reflect shifts in RBI reserve management and global bullion prices, influencing domestic monetary stability and foreign exchange dynamics.</summary>
   </entry>
 </feed>
