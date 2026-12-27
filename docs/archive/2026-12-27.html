@@ -1,517 +1,259 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daily News Briefing — 2026-12-27</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
 <style>
-  :root { color-scheme: light dark; --bg:#ffffff; --fg:#18181b; --muted:#52525b; --card:#f4f4f5; --border:#d4d4d8; --link:#1d4ed8; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#09090b; --fg:#f4f4f5; --muted:#a1a1aa; --card:#18181b; --border:#27272a; --link:#60a5fa; }
-  }
-  body { font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--fg); margin:0; padding:1rem; line-height:1.55; max-width:900px; margin-inline:auto; }
-  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
-  header { border-bottom:1px solid var(--border); padding-bottom:.75rem; margin-bottom:1rem; }
-  h1 { font-size:1.45rem; margin:0 0 .25rem; }
-  .sub { font-size:.88rem; color:var(--muted); margin:0; }
-  nav.jump { display:flex; flex-wrap:wrap; gap:.4rem; margin:.75rem 0 1rem; }
-  nav.jump a { background:var(--card); border:1px solid var(--border); padding:.25rem .6rem; border-radius:999px; font-size:.82rem; }
-  .banner { background:#fef3c7; color:#78350f; border:1px solid #f59e0b; padding:.75rem; border-radius:.5rem; margin-bottom:1rem; font-weight:600; }
-  .badge { display:inline-block; font-size:.74rem; font-weight:700; padding:.12rem .45rem; border-radius:.3rem; color:#fff; margin-right:.25rem; }
-  .p0 { background:#dc2626; } .p1 { background:#ea580c; } .p2 { background:#2563eb; } .p3 { background:#52525b; }
-  .tag { display:inline-block; font-size:.72rem; border:1px solid var(--border); padding:.08rem .4rem; border-radius:.3rem; margin-right:.25rem; color:var(--muted); }
-  .corr { border-color:#16a34a; color:#16a34a; } .ev { border-color:#9333ea; color:#9333ea; }
-  details { border:1px solid var(--border); border-radius:.6rem; margin-bottom:1rem; padding:.5rem .8rem; }
-  summary { font-weight:700; font-size:1.08rem; cursor:pointer; padding:.25rem 0; }
-  .card { background:var(--card); border-radius:.5rem; padding:.85rem; margin:.7rem 0; }
-  .card h3 { margin:.35rem 0 .45rem; font-size:1.05rem; }
-  .card p { margin:.3rem 0; font-size:.94rem; }
-  .times, .sources, .notes { font-size:.82rem; color:var(--muted); }
-  .notes { color:#d97706; }
-  table { width:100%; border-collapse:collapse; font-size:.88rem; margin:.5rem 0; }
-  th, td { text-align:left; border-bottom:1px solid var(--border); padding:.35rem .4rem; }
-  ol.top5 { padding-left:1.1rem; }
-  .top-item { margin-bottom:.65rem; }
+:root{color-scheme:dark;--bg:#151a1c;--fg:#e6e9e6;--mut:#a3ada8;--glass:rgba(255,255,255,.05);--line:rgba(255,255,255,.09);--pill:#c5d3c6;--ink:#18211c;--sage:#a9c2ae;--up:#9ccfac;--dn:#dfa3a3;--dock:rgba(30,36,38,.9)}
+:root[data-theme=light]{color-scheme:light;--bg:#eef0ec;--fg:#26302b;--mut:#58655e;--glass:rgba(255,255,255,.7);--line:rgba(38,48,43,.09);--pill:#3f5949;--ink:#fff;--sage:#44654f;--up:#2f6b46;--dn:#a04650;--dock:rgba(255,255,255,.92)}
+*{box-sizing:border-box}html{scroll-padding-block:20px 110px}
+body{margin:0;min-height:100vh;color:var(--fg);font:15px/1.6 Manrope,system-ui,sans-serif;overflow-wrap:anywhere;background:radial-gradient(50vmax 50vmax at 5% 0,rgba(120,150,130,.16),transparent 70%),radial-gradient(50vmax 50vmax at 100% 100%,rgba(110,135,155,.14),transparent 70%),var(--bg) fixed}
+a{color:inherit;text-decoration:none}p a,li a{color:var(--sage);text-decoration:underline}:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-right))}
+.glass,.card,.mk,.round,.chips a,.dock{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 18px 40px rgba(0,0,0,.18)}
+header{display:flex;align-items:center;gap:12px;padding-block:calc(20px + env(safe-area-inset-top)) 8px}header div{margin-right:auto}header b{font-size:1.3rem;display:block;line-height:1.2}header small,.small{color:var(--mut);font-size:.8rem}
+.round{width:44px;height:44px;border-radius:50%;color:var(--fg);cursor:pointer;font-size:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding-block:14px 22px}
+.chips a{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:46px;padding:8px 18px;border-radius:14px;font-weight:600;transition:background .2s}.chips a:hover,.dock a:hover{border-color:var(--sage)}
+.chips a[aria-current],.dock a[aria-current]{background:var(--pill);color:var(--ink)}
+.js .view{display:none}.js .view.on{display:block;animation:in .25s}@keyframes in{from{opacity:0}}
+h1,h2,h3{line-height:1.2;text-wrap:balance;letter-spacing:-.02em}h2{font-size:1.3rem;margin:32px 0 16px}h3{font-size:1.12rem;margin:12px 0 8px}
+.hero{position:relative;overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;border-radius:28px;border:1px solid var(--line);color:#eef1ee;background:radial-gradient(ellipse at 80% 15%,#8d9a8a,transparent 55%),radial-gradient(ellipse at 10% 25%,#566f62,transparent 60%),radial-gradient(ellipse at 90% 90%,#47606a,transparent 60%),#2a3531}
+.hero:before{content:"";position:absolute;width:520px;height:520px;right:-150px;top:-220px;border-radius:50%;border:44px solid rgba(255,255,255,.04)}
+.hero>.glass{position:relative;border-radius:22px;padding:clamp(18px,4vw,34px);background:rgba(12,20,16,.48)}.hero h1{font-size:clamp(1.7rem,4.5vw,3rem);margin:10px 0}.hero p{margin:8px 0;max-width:70ch}.hero a.go{display:inline-block;background:#dbe5da;color:#14201a;border-radius:99px;padding:10px 22px;font-weight:800;margin-top:8px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));align-items:start}
+.card,.mk{border-radius:24px;padding:18px}.card p{margin:8px 0}
+.num{display:grid;grid-template-columns:52px 1fr;gap:14px}.num>b{width:52px;height:52px;border-radius:18px;background:var(--pill);color:var(--ink);display:grid;place-items:center;font-size:1.3rem}.num h3{margin:4px 0}
+.badge,.tag{display:inline-block;font-size:.72rem;font-weight:600;border-radius:99px;padding:2px 10px;margin:0 4px 4px 0;background:var(--glass);border:1px solid var(--line)}
+.p0{background:#8f4f57;color:#fff}.p1{background:#85673f;color:#fff}.p2{background:#4a6580;color:#fff}.p3{background:#5a6268;color:#fff}
+summary{cursor:pointer;font-weight:800;color:var(--sage);padding:6px 0}
+.mkts{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.mk b{display:block;font-size:1.7rem;font-weight:600;letter-spacing:-.03em;margin:8px 0 2px;font-variant-numeric:tabular-nums}.up{color:var(--up)}.dn{color:var(--dn)}
+.banner{background:#fef3c7;color:#78350f;border-radius:16px;padding:14px;margin-bottom:14px;font-weight:600}
+footer{padding-block:40px calc(32px + env(safe-area-inset-bottom))}
+.dock{display:none;position:fixed;z-index:5;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));border-radius:99px;padding:6px;background:var(--dock)}
+.dock a{flex:1;min-height:52px;text-align:center;border-radius:99px;padding:6px 2px;font-size:.72rem;font-weight:600}.dock i{display:block;font-style:normal;font-size:1.15rem}
+@media(max-width:760px){.dock{display:flex}footer{padding-bottom:calc(120px + env(safe-area-inset-bottom))}.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}.chips a:first-child{grid-column:1/-1}.mkts.strip{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.js .view.on{animation:none}}
 </style>
 </head>
 <body>
-<header>
-  <h1>Daily News Briefing — 2026-12-27</h1>
-  <p class="sub">Data as of 11:30 IST · Generated: 27 Dec 2026, 11:30 IST · Engine: gemini · <a href="feed.xml">Atom Feed</a></p>
-  <nav class="jump">
-    <a href="#sec-A">A. Top 5</a>
-    <a href="#sec-B">B. World</a>
-    <a href="#sec-C">C. India</a>
-    <a href="#sec-D">D. Tamil Nadu</a>
-    <a href="#sec-E">E. Finance</a>
-    <a href="#sec-F">F. Science/Tech/Sports</a>
-    <a href="#sec-G">G. Watch Today</a>
-    <a href="#markets">Markets</a>
-  </nav>
-</header>
-
-<details open id="sec-A">
-  <summary>A. Top 5 — Must Know</summary>
-  <ol class="top5"><li class="top-item">
-              <span class="badge p0">P0</span>
-              <strong>#1. <a href="#B-1">Targeted Israeli strike kills Hezbollah&#x27;s chief of staff near Beirut</a></strong>
-              <p>The high-profile assassination directly challenges a fragile truce between Israel and Hezbollah, risking a severe escalation in military hostilities across the region.
-              <a class="ext" href="https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss" target="_blank" rel="noopener noreferrer">[Al Jazeera]</a></p>
-            </li><li class="top-item">
-              <span class="badge p1">P1</span>
-              <strong>#2. <a href="#B-2">Beirut airport suspends flights as Hezbollah stages prolonged sit-in</a></strong>
-              <p>The severe disruption highlights the deep political showdown between Hezbollah and the Lebanese government, paralyzing crucial civilian infrastructure.
-              <a class="ext" href="https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">[BBC World]</a></p>
-            </li><li class="top-item">
-              <span class="badge p1">P1</span>
-              <strong>#3. <a href="#C-1">Jailed MP Amritpal Singh granted parole to attend Parliament session</a></strong>
-              <p>This marks a notable constitutional and security milestone where an incarcerated parliamentarian is allowed to participate in parliamentary proceedings under heavy restrictions.
-              <a class="ext" href="https://scroll.in/latest/1098011/jailed-mp-amritpal-singh-gets-parole-to-attend-parliament-for-the-first-time" target="_blank" rel="noopener noreferrer">[Scroll.in]</a></p>
-            </li><li class="top-item">
-              <span class="badge p1">P1</span>
-              <strong>#4. <a href="#C-2">BSF enhances security along Petrapole border amid former Bangladesh PM return reports</a></strong>
-              <p>Border security forces are on high alert to manage potential cross-border movements and maintain regional stability amidst sensitive geopolitical developments involving neighboring Bangladesh.
-              <a class="ext" href="https://www.hindustantimes.com/india-news/bsf-tightens-security-at-petrapole-border-amid-sheikh-hasina-return-speculation-on-december-28-101798333698871.html" target="_blank" rel="noopener noreferrer">[Hindustan Times India]</a></p>
-            </li><li class="top-item">
-              <span class="badge p2">P2</span>
-              <strong>#5. <a href="#C-4">Rescue operations continue in Meghalaya mine blast as death toll reaches 42</a></strong>
-              <p>The incident highlights ongoing safety and regulatory challenges within informal or hazardous mining operations in the region, triggering multi-agency disaster response efforts.
-              <a class="ext" href="https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece" target="_blank" rel="noopener noreferrer">[The Hindu National]</a></p>
-            </li></ol>
-</details>
-
-<details open id="sec-B">
-              <summary>B. International (10)</summary>
-              <div class="section-body"><article class="card" id="B-1">
-                  <div class="meta">
-                    <span class="badge p0">P0</span>
-                    <span class="tag">DEVELOPING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>Targeted Israeli strike kills Hezbollah&#x27;s chief of staff near Beirut</h3>
-                  <p><strong>What happened:</strong> An Israeli military strike near Beirut killed Hezbollah&#x27;s chief of staff, Bilal Abu Issa. The Israel Defense Forces stated the attack was executed to remove an immediate threat.</p>
-                  <p><strong>Why it matters:</strong> The high-profile assassination directly challenges a fragile truce between Israel and Hezbollah, risking a severe escalation in military hostilities across the region.</p>
-                  <p><strong>Impact:</strong> Confirmed consequences include heightened tensions and fears that the fragile ceasefire in Lebanon could collapse entirely. [Single source / unverified]</p>
-                  <p class="times">Event: 27 Dec 2026, 08:41 IST · Published: 27 Dec 2026, 08:41 IST</p>
-                  <p class="sources">Sources: <a href="https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-2">
-                  <div class="meta">
-                    <span class="badge p1">P1</span>
-                    <span class="tag">DEVELOPING</span><span class="tag corr">Corroborated (2+ sources)</span>
-                  </div>
-                  <h3>Beirut airport suspends flights as Hezbollah stages prolonged sit-in</h3>
-                  <p><strong>What happened:</strong> Hezbollah supporters blocked road access to Beirut airport in an ongoing protest against government decisions banning the group&#x27;s military activities. Consequently, Lebanon&#x27;s national carrier cancelled 36 flights and all flights were suspended.</p>
-                  <p><strong>Why it matters:</strong> The severe disruption highlights the deep political showdown between Hezbollah and the Lebanese government, paralyzing crucial civilian infrastructure.</p>
-                  <p><strong>Impact:</strong> Travelers were forced to drag luggage on foot, and widespread flight cancellations caused significant travel chaos.</p>
-                  <p class="times">Event: 27 Dec 2026, 07:23 IST · Published: 27 Dec 2026, 07:23 IST</p>
-                  <p class="sources">Sources: <a href="https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World ↗</a> · <a href="https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-3">
-                  <div class="meta">
-                    <span class="badge p1">P1</span>
-                    <span class="tag corr">Corroborated (2+ sources)</span>
-                  </div>
-                  <h3>US ambassador calls Cuba &#x27;most isolated&#x27; amid rising tensions</h3>
-                  <p><strong>What happened:</strong> US Ambassador to the UN Mike Waltz stated that Cuba is the most diplomatically isolated it has ever been, following the sighting of a US warship off its coast and tightened US sanctions. Cuban President Miguel Diaz-Canel vowed there would be &#x27;no surrender&#x27;.</p>
-                  <p><strong>Why it matters:</strong> Heightened friction between Washington and Havana raises concerns over potential military action and deepens economic pressures on the island&#x27;s communist government.</p>
-                  <p><strong>Impact:</strong> Speculation has grown regarding a possible US military operation, prompting defensive rhetoric from Cuban leadership.</p>
-                  <p class="times">Event: 27 Dec 2026, 10:36 IST · Published: 27 Dec 2026, 10:36 IST</p>
-                  <p class="sources">Sources: <a href="https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera ↗</a> · <a href="https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer">DW Top Stories ↗</a></p>
-                  <p class="notes">Validation note: Stripped OFFICIAL tag (non-official domain)</p>
-                </article>
-<article class="card" id="B-4">
-                  <div class="meta">
-                    <span class="badge p1">P1</span>
-                    <span class="tag">DEVELOPING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>Zelenskyy warns of massive Russian strikes as heating cut in Kyiv</h3>
-                  <p><strong>What happened:</strong> Ukrainian President Volodymyr Zelenskyy warned of large-scale Russian strikes ahead of New Year&#x27;s Eve. Overnight missile strikes already cut off the heating supply to over 3,000 apartment buildings in Kyiv.</p>
-                  <p><strong>Why it matters:</strong> Civilian infrastructure in Ukraine continues to face severe winter targeting, threatening millions with freezing conditions.</p>
-                  <p><strong>Impact:</strong> Over 3,000 apartment buildings in Kyiv lost their heating supply following overnight missile barrages. [Single source / unverified]</p>
-                  <p class="times">Event: 26 Dec 2026, 22:40 IST · Published: 26 Dec 2026, 22:40 IST</p>
-                  <p class="sources">Sources: <a href="https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer">DW Top Stories ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-5">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag">DEVELOPING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>At least 20 women killed in second Nigerian Christmas stampede</h3>
-                  <p><strong>What happened:</strong> At least 20 women were killed in a crowd crush during a Christmas food distribution event in Nigeria&#x27;s Bauchi State. This followed a separate incident in Calabar that killed 19 people days prior.</p>
-                  <p><strong>Why it matters:</strong> The consecutive tragedies highlight severe crowd-control vulnerabilities during humanitarian distributions amid widespread economic hardship in Nigeria.</p>
-                  <p><strong>Impact:</strong> Dozens of fatalities occurred across two separate stampede events during holiday food handouts.</p>
-                  <p class="times">Event: 27 Dec 2026, 00:30 IST · Published: 27 Dec 2026, 00:30 IST</p>
-                  <p class="sources">Sources: <a href="https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer">DW Top Stories ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-6">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag">DEVELOPING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>Several killed in crowd crush outside Cameroon concert venue</h3>
-                  <p><strong>What happened:</strong> A crowd crush occurred at a military stadium in Yaoundé, Cameroon, prior to a scheduled performance by French rapper Tiakola. State broadcaster CRTV reported nine deaths, while RFI reported at least eight fatalities, mostly young women.</p>
-                  <p><strong>Why it matters:</strong> The incident points to major safety and crowd management failures at large public entertainment events in the capital.</p>
-                  <p><strong>Impact:</strong> Government ministers held an emergency crisis meeting following the tragedy.</p>
-                  <p class="times">Event: 27 Dec 2026, 10:50 IST · Published: 27 Dec 2026, 10:50 IST</p>
-                  <p class="sources">Sources: <a href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-7">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Finland accuses Russia of new airspace violation</h3>
-                  <p><strong>What happened:</strong> Finland&#x27;s defense minister announced that the country is investigating a suspected territorial airspace violation by Russia, occurring just days after a separate incident involving a downed suspected missile.</p>
-                  <p><strong>Why it matters:</strong> Repeated airspace breaches heighten security anxieties along NATO&#x27;s northern flank amid ongoing tensions with Moscow.</p>
-                  <p><strong>Impact:</strong> An official investigation has been launched by Finnish defense authorities.</p>
-                  <p class="times">Event: 26 Dec 2026, 22:18 IST · Published: 26 Dec 2026, 22:18 IST</p>
-                  <p class="sources">Sources: <a href="https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World ↗</a></p>
-                  <p class="notes">Validation note: Stripped OFFICIAL tag (non-official domain)</p>
-                </article>
-<article class="card" id="B-8">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag">DEVELOPING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>Germany deports Syrian mother and child after weeks of detention</h3>
-                  <p><strong>What happened:</strong> A Syrian mother and her four-year-old daughter were deported from Germany after being detained at Munich Airport since November. The case had drawn national attention and intervention from a UN committee.</p>
-                  <p><strong>Why it matters:</strong> The case highlights contentious German deportation policies regarding Syrian nationals and the involvement of international human rights bodies.</p>
-                  <p><strong>Impact:</strong> The mother and child were removed from Germany following weeks of airport detention.</p>
-                  <p class="times">Event: 27 Dec 2026, 02:00 IST · Published: 27 Dec 2026, 02:00 IST</p>
-                  <p class="sources">Sources: <a href="https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer">DW Top Stories ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-9">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag">DEVELOPING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>Australia braces for first tropical cyclone and catastrophic fire danger</h3>
-                  <p><strong>What happened:</strong> Meteorological authorities reported that a tropical low off Queensland&#x27;s Cape York peninsula is expected to form the season&#x27;s first cyclone, while southern regions in Victoria and South Australia face catastrophic bushfire danger.</p>
-                  <p><strong>Why it matters:</strong> Extreme weather simultaneously threatens northern and southern parts of Australia with contrasting natural hazards.</p>
-                  <p><strong>Impact:</strong> Communities across multiple states are preparing for severe weather emergencies and heightened fire risks.</p>
-                  <p class="times">Event: 27 Dec 2026, 06:58 IST · Published: 27 Dec 2026, 06:58 IST</p>
-                  <p class="sources">Sources: <a href="https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger" target="_blank" rel="noopener noreferrer">The Guardian World ↗</a></p>
-                  
-                </article>
-<article class="card" id="B-10">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Mexico seizes 1.2 tonnes of cocaine off Pacific coast</h3>
-                  <p><strong>What happened:</strong> The Mexican government announced the seizure of 1.2 tonnes of cocaine off the Pacific coast amidst stepped-up drug enforcement operations.</p>
-                  <p><strong>Why it matters:</strong> The bust reflects ongoing maritime drug interdiction efforts as external pressure mounts for a more militarized approach to cartels.</p>
-                  <p><strong>Impact:</strong> A substantial quantity of illicit drugs was intercepted and removed from the supply chain.</p>
-                  <p class="times">Event: 27 Dec 2026, 02:17 IST · Published: 27 Dec 2026, 02:17 IST</p>
-                  <p class="sources">Sources: <a href="https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera ↗</a></p>
-                  <p class="notes">Validation note: Stripped OFFICIAL tag (non-official domain)</p>
-                </article></div>
-            </details><details open id="sec-C">
-              <summary>C. India National (6)</summary>
-              <div class="section-body"><article class="card" id="C-1">
-                  <div class="meta">
-                    <span class="badge p1">P1</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Jailed MP Amritpal Singh granted parole to attend Parliament session</h3>
-                  <p><strong>What happened:</strong> Khadoor Sahib Lok Sabha MP Amritpal Singh has been granted parole to attend Parliament for the first time. As part of his parole conditions, he is strictly barred from using mobile phones, landlines, or any other communication devices, and cannot access the internet during his release.</p>
-                  <p><strong>Why it matters:</strong> This marks a notable constitutional and security milestone where an incarcerated parliamentarian is allowed to participate in parliamentary proceedings under heavy restrictions.</p>
-                  <p><strong>Impact:</strong> It ensures the parliamentary representation of the Khadoor Sahib constituency while maintaining strict custodial oversight to prevent external communication. [Single source / unverified]</p>
-                  <p class="times">Event: 27 Dec 2026, 08:25 IST · Published: 27 Dec 2026, 08:25 IST</p>
-                  <p class="sources">Sources: <a href="https://scroll.in/latest/1098011/jailed-mp-amritpal-singh-gets-parole-to-attend-parliament-for-the-first-time" target="_blank" rel="noopener noreferrer">Scroll.in ↗</a></p>
-                  
-                </article>
-<article class="card" id="C-2">
-                  <div class="meta">
-                    <span class="badge p1">P1</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>BSF enhances security along Petrapole border amid former Bangladesh PM return reports</h3>
-                  <p><strong>What happened:</strong> The Border Security Force (BSF) has tightened security at the Petrapole-Benapole land border following reports that former Bangladesh Prime Minister Sheikh Hasina might attempt to return to her home country via the border crossing.</p>
-                  <p><strong>Why it matters:</strong> Border security forces are on high alert to manage potential cross-border movements and maintain regional stability amidst sensitive geopolitical developments involving neighboring Bangladesh.</p>
-                  <p><strong>Impact:</strong> Travel and movement across the Petrapole land border may face heightened scrutiny, checks, and temporary restrictions. [Single source / unverified]</p>
-                  <p class="times">Event: 27 Dec 2026, 06:42 IST · Published: 27 Dec 2026, 06:42 IST</p>
-                  <p class="sources">Sources: <a href="https://www.hindustantimes.com/india-news/bsf-tightens-security-at-petrapole-border-amid-sheikh-hasina-return-speculation-on-december-28-101798333698871.html" target="_blank" rel="noopener noreferrer">Hindustan Times India ↗</a></p>
-                  
-                </article>
-<article class="card" id="C-3">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Delhi High Court imposes Rs 10,000 fine on lawyer for AI-generated plea with errors</h3>
-                  <p><strong>What happened:</strong> The Delhi High Court penalized a lawyer Rs 10,000 after discovering that a submitted petition was generated using artificial intelligence tools without adequate verification. The court pointed out visible prompt remnants, a complete lack of diligence, and factual mismatches in the synopsis and list of dates.</p>
-                  <p><strong>Why it matters:</strong> The ruling highlights the growing judicial scrutiny over the uncritical use of generative AI by legal practitioners in drafting court documents.</p>
-                  <p><strong>Impact:</strong> It serves as a cautionary precedent for legal professionals regarding professional accountability and the absolute necessity of verifying AI-assisted legal filings.</p>
-                  <p class="times">Event: 27 Dec 2026, 06:51 IST · Published: 27 Dec 2026, 06:51 IST</p>
-                  <p class="sources">Sources: <a href="https://www.hindustantimes.com/india-news/prompts-visible-dates-mismatch-hc-fines-lawyer-10-000-for-plea-generated-by-ai-101798334157252.html" target="_blank" rel="noopener noreferrer">Hindustan Times India ↗</a></p>
-                  
-                </article>
-<article class="card" id="C-4">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag corr">Corroborated (2+ sources)</span>
-                  </div>
-                  <h3>Rescue operations continue in Meghalaya mine blast as death toll reaches 42</h3>
-                  <p><strong>What happened:</strong> The search and rescue operation following the December 13 mine explosion entered its 14th day. Authorities confirmed 42 deaths, with 36 bodies recovered and identified via DNA testing. Meanwhile, ten bodies have been transported to neighboring Assam, while rescue teams continue searching remaining tunnels.</p>
-                  <p><strong>Why it matters:</strong> The incident highlights ongoing safety and regulatory challenges within informal or hazardous mining operations in the region, triggering multi-agency disaster response efforts.</p>
-                  <p><strong>Impact:</strong> Families of the victims are receiving recovered remains as authorities press ahead with recovery operations for the remaining missing individuals.</p>
-                  <p class="times">Event: 27 Dec 2026, 10:51 IST · Published: 27 Dec 2026, 10:51 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece" target="_blank" rel="noopener noreferrer">The Hindu National ↗</a> · <a href="https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html" target="_blank" rel="noopener noreferrer">Hindustan Times India ↗</a></p>
-                  
-                </article>
-<article class="card" id="C-5">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Delhi air quality drops to &#x27;very poor&#x27; category with 312 AQI</h3>
-                  <p><strong>What happened:</strong> Delhi&#x27;s overall air quality index (AQI) was recorded at 312 on Sunday morning, placing it in the &#x27;very poor&#x27; category according to data from the Sameer app. Out of 54 monitoring stations, 35 reported &#x27;very poor&#x27; air quality, with Sonia Vihar peaking at 391. Moderate fog and light rainfall were also reported.</p>
-                  <p><strong>Why it matters:</strong> Persistent high pollution levels pose health hazards to residents, particularly vulnerable groups suffering from respiratory ailments.</p>
-                  <p><strong>Impact:</strong> Authorities continue to monitor atmospheric conditions as weather disturbances and fog exacerbate local pollution levels.</p>
-                  <p class="times">Event: 27 Dec 2026, 09:00 IST · Published: 27 Dec 2026, 11:21 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-quality-with-312-aqi/article71861379.ece" target="_blank" rel="noopener noreferrer">The Hindu National ↗</a></p>
-                  
-                </article>
-<article class="card" id="C-6">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>President gives assent to law extending protection for unauthorized structures in Delhi</h3>
-                  <p><strong>What happened:</strong> A legislative enactment extending legal protection to unauthorized structures in Delhi until December 31, 2030, has received presidential assent. The protection mechanism, which was previously set to expire at the end of 2026, has been periodically extended over the years.</p>
-                  <p><strong>Why it matters:</strong> The extension provides long-term regulatory relief and halts punitive civic actions against certain categories of unauthorized constructions in the national capital.</p>
-                  <p><strong>Impact:</strong> Property owners and residents in designated unauthorized structures are shielded from demolition drives and punitive measures for the next four years.</p>
-                  <p class="times">Event: 27 Dec 2026, 08:20 IST · Published: 27 Dec 2026, 08:20 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece" target="_blank" rel="noopener noreferrer">The Hindu National ↗</a></p>
-                  
-                </article></div>
-            </details><details open id="sec-D">
-              <summary>D. Tamil Nadu (5)</summary>
-              <div class="section-body"><article class="card" id="D-1">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>S.C. Chandrahasan, Founder of OfERR and Son of Thanthai Chelva, Passes Away at 84</h3>
-                  <p><strong>What happened:</strong> S.C. Chandrahasan, founder of the Organisation for Eelam Refugees Rehabilitation (OfERR) and son of late Sri Lankan Tamil leader S.J.V. Chelvanayakam, passed away in Chennai at the age of 84 due to age-related health complications including Parkinson&#x27;s disease and lung issues.</p>
-                  <p><strong>Why it matters:</strong> Chandrahasan dedicated decades of his life to advocating for the welfare and rehabilitation of Sri Lankan Tamil refugees living in India, establishing a notable humanitarian organization that supported displaced populations.</p>
-                  <p><strong>Impact:</strong> His death marks the passing of a prominent advocate for refugee rights, deeply affecting the community of displaced Sri Lankan Tamils and humanitarian networks in Tamil Nadu.</p>
-                  <p class="times">Event: 27 Dec 2026, 11:29 IST · Published: 27 Dec 2026, 11:29 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/sc-chandrahasan-son-of-thanthai-chelva-and-founder-of-oferr-dies-at-84/article71861395.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu ↗</a></p>
-                  
-                </article>
-<article class="card" id="D-2">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>TVK Releases New Office-Bearers List Featuring Defectors and Erroneous Inclusions</h3>
-                  <p><strong>What happened:</strong> The ruling Tamilaga Vettri Kazhagam (TVK) released a list of new party office-bearers appointing several political defectors to key posts, but inadvertently included the names of a deceased former MLA and a leader belonging to a rival political party.</p>
-                  <p><strong>Why it matters:</strong> The drafting errors in the official party release drew public attention and political discussions, highlighting organizational gaps as the newly formed party attempts to integrate figures from established outfits like the AIADMK.</p>
-                  <p><strong>Impact:</strong> The administrative slip-up caused minor embarrassment for the party leadership while underscoring the ongoing influx of opposition leaders into the newly prominent political outfit.</p>
-                  <p class="times">Event: 27 Dec 2026, 00:36 IST · Published: 27 Dec 2026, 00:36 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu ↗</a></p>
-                  
-                </article>
-<article class="card" id="D-3">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>AIADMK Leader Thambi Durai Proposes Hogenakkal Dam Alternative to Mekedatu</h3>
-                  <p><strong>What happened:</strong> AIADMK senior leader M. Thambi Durai proposed the construction of a reservoir at Hogenakkal within Tamil Nadu as an alternative counter-strategy if neighboring Karnataka insists on building its proposed dam at Mekedatu.</p>
-                  <p><strong>Why it matters:</strong> The Cauvery river water-sharing dispute remains a sensitive inter-state political issue, and offering an alternative infrastructural counter-proposal modifies the ongoing debate over water resource management in the basin.</p>
-                  <p><strong>Impact:</strong> This political suggestion opens a fresh angle in regional water politics, potentially shifting legislative discourse between Tamil Nadu and Karnataka regarding upstream and downstream reservoir projects.</p>
-                  <p class="times">Event: 27 Dec 2026, 00:13 IST · Published: 27 Dec 2026, 00:13 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu ↗</a></p>
-                  
-                </article>
-<article class="card" id="D-4">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Thirumavalavan Questions DMK Leadership Over Public Display of the Constitution</h3>
-                  <p><strong>What happened:</strong> VCK president Thol. Thirumavalavan publicly questioned whether former Chief Minister M.K. Stalin would boldly hold aloft a copy of the Constitution in public like Congress leader Rahul Gandhi, pointing to underlying political anxieties regarding caste dynamics.</p>
-                  <p><strong>Why it matters:</strong> The remarks shed light on tactical cautiousness within regional Dravidian politics regarding ideological symbolism and caste pressures when addressing national issues like the Centre&#x27;s delimitation proposal.</p>
-                  <p><strong>Impact:</strong> The statement initiates debate among alliance partners in Tamil Nadu over the ideological assertiveness and public messaging strategies required to challenge central policies.</p>
-                  <p class="times">Event: 26 Dec 2026, 22:57 IST · Published: 26 Dec 2026, 22:57 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu ↗</a></p>
-                  
-                </article>
-<article class="card" id="D-5">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Ranipet District Central Library Introduces Board Games to Promote Reading</h3>
-                  <p><strong>What happened:</strong> The District Central Library in Ranipet inaugurated a new &#x27;Board games with library&#x27; section consisting of dedicated rooms designed to accommodate young students and foster reading habits through recreational activities.</p>
-                  <p><strong>Why it matters:</strong> Conceived by District Collector Priya N. Ravichandran, the initiative attempts to modernize public library spaces to attract children and encourage community learning habits.</p>
-                  <p><strong>Impact:</strong> Local students gain an engaging environment that combines traditional library resources with interactive games, improving youth engagement with public educational facilities.</p>
-                  <p class="times">Event: 26 Dec 2026, 19:12 IST · Published: 26 Dec 2026, 19:12 IST</p>
-                  <p class="sources">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/students-get-board-games-with-library-section-at-district-central-library-in-ranipet-to-encourage-reading-habit/article71859145.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu ↗</a></p>
-                  
-                </article></div>
-            </details><details open id="sec-E">
-              <summary>E. Financial &amp; Business (5)</summary>
-              <div class="section-body"><article class="card" id="E-1">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag">MARKET-MOVING</span><span class="tag single">Single source</span>
-                  </div>
-                  <h3>Transline Technologies IPO Scheduled to Open for Subscription</h3>
-                  <p><strong>What happened:</strong> The mainboard initial public offering (IPO) for Transline Technologies is scheduled to open for subscription on December 28, 2026, and will remain open until December 30, 2026. The artificial intelligence company enters the primary market as its cash flow turns positive.</p>
-                  <p><strong>Why it matters:</strong> Mainboard public issues draw investor attention to primary market liquidity and corporate fundraising activity, particularly for technology and AI-focused firms entering public listings.</p>
-                  <p><strong>Impact:</strong> Neutral market implication for primary market investors and the technology sector, pending subscription data.</p>
-                  <p class="times">Event: 26 Dec 2026, 11:21 IST · Published: 26 Dec 2026, 11:21 IST</p>
-                  <p class="sources">Sources: <a href="https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html" target="_blank" rel="noopener noreferrer">Livemint Markets ↗</a></p>
-                  
-                </article>
-<article class="card" id="E-2">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>AI-Driven Cyberthreats Elevate Demand for IT Security Services</h3>
-                  <p><strong>What happened:</strong> A surge in AI-driven cyberattacks is accelerating demand for specialized cybersecurity services across global enterprises. Industry experts indicate that cybersecurity accounts for an estimated 10% of revenue for Wipro and 8% for HCLTech, though neither firm reports the segment separately.</p>
-                  <p><strong>Why it matters:</strong> Growing enterprise spending on digital defense infrastructure creates a potential structural revenue growth driver for major Indian IT service providers operating in global markets.</p>
-                  <p><strong>Impact:</strong> Positive market implication for the information technology sector, specifically affecting Wipro and HCLTech.</p>
-                  <p class="times">Event: 26 Dec 2026, 14:02 IST · Published: 26 Dec 2026, 14:02 IST</p>
-                  <p class="sources">Sources: <a href="https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html" target="_blank" rel="noopener noreferrer">Livemint Markets ↗</a></p>
-                  
-                </article>
-<article class="card" id="E-3">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Archean Chemical Shares Rally Amid Brokerage Optimism</h3>
-                  <p><strong>What happened:</strong> Archean Chemical shares gained nearly 32% over a one-month period. JM Financial issued a buy rating on the specialty chemical stock with a target price of ₹700, pointing to an anticipated recovery in bromine production, growth in derivatives, and steady industrial salt performance.</p>
-                  <p><strong>Why it matters:</strong> Analyst projections of surging operational metrics highlight institutional confidence in specific segments of the domestic specialty chemical industry.</p>
-                  <p><strong>Impact:</strong> Positive market implication for Archean Chemical Industries and the specialty chemicals sector.</p>
-                  <p class="times">Event: 26 Dec 2026, 18:46 IST · Published: 26 Dec 2026, 18:46 IST</p>
-                  <p class="sources">Sources: <a href="https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html" target="_blank" rel="noopener noreferrer">Livemint Markets ↗</a></p>
-                  
-                </article>
-<article class="card" id="E-4">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Northern Arc Capital Shares Attract Brokerage Support Despite Correction</h3>
-                  <p><strong>What happened:</strong> Northern Arc Capital shares closed 3.56% higher at ₹238.40, despite remaining down 21% over a three-month period. Motilal Oswal reiterated its buy rating with a ₹315 target price, anticipating profitable growth from consumer and MSME lending. Investor Ashish Dhawan holds a 2.08% stake.</p>
-                  <p><strong>Why it matters:</strong> Institutional backing and growth expectations in MSME lending provide visibility for non-banking financial companies experiencing recent downward price corrections.</p>
-                  <p><strong>Impact:</strong> Positive market implication for Northern Arc Capital and the financial services sector.</p>
-                  <p class="times">Event: 26 Dec 2026, 18:20 IST · Published: 26 Dec 2026, 18:20 IST</p>
-                  <p class="sources">Sources: <a href="https://www.livemint.com/market/stock-market-news/ashish-dhawan-portfolio-stock-down-21-in-3-months-but-motilal-oswal-sees-37-returns-ahead-do-you-own-target-price-11798285562756.html" target="_blank" rel="noopener noreferrer">Livemint Markets ↗</a></p>
-                  
-                </article>
-<article class="card" id="E-5">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Maharashtra Scooters Changes Name and NSE Scrip Symbol to Bajaj Nivesh</h3>
-                  <p><strong>What happened:</strong> Maharashtra Scooters formally changed its corporate name to Bajaj Nivesh, with the change effective from October. The dividend-paying company distributed payouts on two occasions in 2026, aggregating to ₹220 per share, ahead of updating its NSE scrip symbol.</p>
-                  <p><strong>Why it matters:</strong> Corporate renaming and branding realignments require market participants and index trackers to update scrip symbols for accurate trading and portfolio management.</p>
-                  <p><strong>Impact:</strong> Neutral market implication for Bajaj Nivesh (formerly Maharashtra Scooters) shareholders.</p>
-                  <p class="times">Event: 26 Dec 2026, 14:52 IST · Published: 26 Dec 2026, 14:52 IST</p>
-                  <p class="sources">Sources: <a href="https://www.livemint.com/market/stock-market-news/high-dividend-paying-stock-maharashtra-scooters-name-changed-check-new-scrip-symbol-on-nse-11798276389682.html" target="_blank" rel="noopener noreferrer">Livemint Markets ↗</a></p>
-                  
-                </article></div>
-            </details><details open id="sec-F">
-              <summary>F. Discoveries, Tech, Science, Sports &amp; Health (5)</summary>
-              <div class="section-body"><article class="card" id="F-1">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Sai Sudharsan ruled out of final Vijay Hazare Trophy league games</h3>
-                  <p><strong>What happened:</strong> Tamil Nadu cricketer B Sai Sudharsan has been ruled out of his team&#x27;s final two league matches in the Vijay Hazare Trophy after suffering a back injury during the previous round. C Andre Siddarth has been appointed to lead the side in his absence.</p>
-                  <p><strong>Why it matters:</strong> The loss of a key player like Sudharsan impacts Tamil Nadu&#x27;s batting depth and leadership structure during a crucial phase of the domestic one-day tournament.</p>
-                  <p><strong>Impact:</strong> The team must reorganize its batting order and rely on alternative leadership under Siddarth to secure qualification in the remaining fixtures.</p>
-                  <p class="times">Event: 27 Dec 2026, 10:40 IST · Published: 27 Dec 2026, 10:40 IST</p>
-                  <p class="sources">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo ↗</a></p>
-                  
-                </article>
-<article class="card" id="F-2">
-                  <div class="meta">
-                    <span class="badge p2">P2</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Ravindra bowls New Zealand into strong position following Cummins knock</h3>
-                  <p><strong>What happened:</strong> Ravindra claimed four wickets to put New Zealand firmly in control of the match, following a fighting half-century from Australian captain Pat Cummins. New Zealand openers Tom Latham and Devon Conway subsequently navigated a tricky passage of play before tea.</p>
-                  <p><strong>Why it matters:</strong> The performance shifts the momentum of the test match decisively toward New Zealand after Australia&#x27;s lower-order resistance.</p>
-                  <p><strong>Impact:</strong> New Zealand&#x27;s openers successfully reaching the break sets a stable platform as they look to build a commanding lead in the fixture.</p>
-                  <p class="times">Event: 27 Dec 2026, 10:20 IST · Published: 27 Dec 2026, 10:20 IST</p>
-                  <p class="sources">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo ↗</a></p>
-                  
-                </article>
-<article class="card" id="F-3">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>Sixers defeat Heat in Big Bash League as Chohan hospitalized</h3>
-                  <p><strong>What happened:</strong> The Sydney Sixers secured a victory over the Brisbane Heat, completing a double over their opponents in the Big Bash League, backed by strong performances from Davies and Dwarshuis. However, the celebrations were dampened after Jafer Chohan suffered a collision with Lachlan Shaw and was transported to the hospital by ambulance.</p>
-                  <p><strong>Why it matters:</strong> While the match result is significant for tournament standings, player safety and the medical evacuation of Chohan overshadowed the on-field outcome.</p>
-                  <p><strong>Impact:</strong> The Sixers claim crucial competition points, while teams await updates on Chohan&#x27;s medical status following the severe on-field collision.</p>
-                  <p class="times">Event: 26 Dec 2026, 17:10 IST · Published: 26 Dec 2026, 17:10 IST</p>
-                  <p class="sources">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo ↗</a></p>
-                  
-                </article>
-<article class="card" id="F-4">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>South Africa bats first after making three changes; England brings in Smith</h3>
-                  <p><strong>What happened:</strong> South Africa won the toss and elected to bat in a test fixture, bringing in players Bedingham, de Zorzi, and Paterson to their lineup. Meanwhile, England made a single change to their winning XI, returning Jamie Smith in place of Asa Tribe.</p>
-                  <p><strong>Why it matters:</strong> Team selection adjustments reflect tactical responses to pitch conditions and recent form in this high-level international series.</p>
-                  <p><strong>Impact:</strong> South Africa&#x27;s decision to bat puts pressure on their newly configured batting lineup to post a competitive first-innings total against England&#x27;s bowling attack.</p>
-                  <p class="times">Event: 26 Dec 2026, 13:55 IST · Published: 26 Dec 2026, 13:55 IST</p>
-                  <p class="sources">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo ↗</a></p>
-                  
-                </article>
-<article class="card" id="F-5">
-                  <div class="meta">
-                    <span class="badge p3">P3</span>
-                    <span class="tag single">Single source</span>
-                  </div>
-                  <h3>NASA features Geminid meteor shower over Chinese waterfall</h3>
-                  <p><strong>What happened:</strong> NASA&#x27;s Astronomy Picture of the Day featured a composite image capturing over a hundred meteors from the annual Geminid meteor shower streaming across the night sky above the Mangyu Waterfall in Yunnan Province, China, with the constellation Orion and the Milky Way visible in the background.</p>
-                  <p><strong>Why it matters:</strong> Astrophotography composites like this highlight regular celestial events while connecting astronomical phenomena with distinct terrestrial geography.</p>
-                  <p><strong>Impact:</strong> The feature serves as public education and visual documentation of predictable meteor activity captured by skywatchers worldwide.</p>
-                  <p class="times">Event: 27 Dec 2026, 10:35 IST · Published: 27 Dec 2026, 10:35 IST</p>
-                  <p class="sources">Sources: <a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall" target="_blank" rel="noopener noreferrer">NASA Breaking News ↗</a></p>
-                  
-                </article></div>
-            </details>
-
-<details open id="sec-G">
-  <summary>G. What to Watch Today</summary>
-  <div class="section-body">
-    <p><strong>Market Watch:</strong> At the previous close, Indian benchmark indices finished lower, with the Nifty 50 down 0.96% to 25,280.4 and the Sensex declining 0.95% to 82,179.2, while Bank Nifty was virtually unchanged at 62,977.1. Globally, the S&amp;P 500 closed up 0.71% at 7,430.93 and Nasdaq gained 0.63% to 25,187.15, alongside Brent crude trading lower at $87.94/bbl and USD/INR resting at 92.93, with Nikkei 225 and India 10Y Yield feeds remaining unavailable.</p>
-    <p><strong>Key Developments:</strong></p><ul><li>Monitor the implementation of security measures by the BSF along the Petrapole border amidst reports regarding the former Bangladesh PM.</li><li>Track developments regarding Beirut airport disruptions and the ongoing sit-in staged by Hezbollah.</li><li>Observe ongoing rescue operations and multi-agency disaster response efforts at the Meghalaya mine blast site.</li></ul>
-    <p><strong>Scheduled Events (Next 48h):</strong></p><ul><li>No scheduled calendar events in next 48h.</li></ul>
-    <p><strong>Uncertainties / Needs Verification:</strong></p><ul><li>Unverified reports regarding the status of the targeted Israeli strike and Hezbollah&#x27;s internal command structure.</li><li>Uncertainty surrounding civilian winter heating conditions and incoming massive Russian strikes in Kyiv.</li><li>Verification of crowd-control details and casualty counts from the stampedes in Nigeria and Cameroon.</li></ul>
-  </div>
-</details>
-
-<details open id="markets">
-  <summary>Fetched Market Snapshot</summary>
-  <p class="sub">Indian indices reflect previous market close; missing feeds remain unavailable (null). (Fetched: 27 Dec 2026, 11:30 IST)</p>
-  <table>
-    <thead><tr><th>Indicator</th><th>Last Close / Price</th><th>1D Change</th><th>As Of</th></tr></thead>
-    <tbody><tr><td>NIFTY 50</td><td>25280.4</td><td>-0.96%</td><td>2026-12-24</td></tr><tr><td>SENSEX</td><td>82179.2</td><td>-0.95%</td><td>2026-12-24</td></tr><tr><td>Bank Nifty</td><td>62977.1</td><td>-0.02%</td><td>2026-12-24</td></tr><tr><td>USD/INR</td><td>92.93</td><td>+0.09%</td><td>2026-12-27</td></tr><tr><td>Brent Crude (USD/bbl)</td><td>87.94</td><td>-2.99%</td><td>2026-12-24</td></tr><tr><td>Gold (USD/oz)</td><td>3646.7</td><td>+0.78%</td><td>2026-12-24</td></tr><tr><td>S&amp;P 500</td><td>7430.93</td><td>+0.71%</td><td>2026-12-24</td></tr><tr><td>Nasdaq Composite</td><td>25187.15</td><td>+0.63%</td><td>2026-12-24</td></tr><tr><td>Nikkei 225</td><td>unavailable</td><td>—</td><td>—</td></tr><tr><td>Hang Seng</td><td>22697.41</td><td>+0.46%</td><td>2026-12-24</td></tr><tr><td>US 10Y Yield (%)</td><td>5.03</td><td>+0.00%</td><td>2026-12-24</td></tr><tr><td>India 10Y Yield (%)</td><td>unavailable</td><td>—</td><td>—</td></tr></tbody>
-  </table>
-</details>
+<header class="wrap"><div><b>NewsUpdate</b><small>Sunday, 27 December 2026</small></div>
+<button class="round" id="theme" aria-label="Switch light or dark theme">◐</button></header>
+<nav class="chips wrap" aria-label="Sections"><a href="#sec-A">Today</a><a href="#sec-B">World</a><a href="#sec-C">India</a><a href="#sec-D">Tamil Nadu</a><a href="#sec-E">Finance</a><a href="#sec-F">Science & more</a><a href="#sec-G">Watch</a></nav>
+<main class="wrap"><section class="view" id="sec-A"><article class="hero"><div class="glass"><span class="badge p1">P1</span><span class="tag">Top story</span>
+<h1><a href="#B-1">Two women killed in Riyadh by intercepted Houthi missile debris</a></h1>
+<p><strong>Why it matters:</strong> The death of two women in Riyadh from intercepted Houthi missile debris marks the first reported fatality in the Saudi capital since October, underscoring civilian vulnerabilities to cross-border strikes.</p>
+<p>Source: BBC World</p><a class="go" href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Read the article</a></div></article><h2>Markets</h2><div class="grid mkts strip"><div class="mk">NIFTY 50<b>25,280.4</b><span class="dn">▼ -0.96%</span><div class="small">As of 2026-12-24</div></div><div class="mk">SENSEX<b>82,179.2</b><span class="dn">▼ -0.95%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Bank Nifty<b>62,977.1</b><span class="dn">▼ -0.02%</span><div class="small">As of 2026-12-24</div></div><div class="mk">USD/INR<b>92.93</b><span class="up">▲ +0.09%</span><div class="small">As of 2026-12-27</div></div><div class="mk">Brent Crude (USD/bbl)<b>87.94</b><span class="dn">▼ -2.99%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Gold (USD/oz)<b>3,651.5</b><span class="up">▲ +0.91%</span><div class="small">As of 2026-12-24</div></div><div class="mk">S&amp;P 500<b>7,430.93</b><span class="up">▲ +0.71%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Nasdaq Composite<b>25,187.15</b><span class="up">▲ +0.63%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Nikkei 225<b>Unavailable</b><span class="small">Change unavailable</span><div class="small">As of —</div></div><div class="mk">Hang Seng<b>22,697.41</b><span class="up">▲ +0.46%</span><div class="small">As of 2026-12-24</div></div><div class="mk">US 10Y Yield (%)<b>5.03</b><span class="small">+0.00%</span><div class="small">As of 2026-12-24</div></div><div class="mk">India 10Y Yield (%)<b>Unavailable</b><span class="small">Change unavailable</span><div class="small">As of —</div></div></div><h2>More you must know</h2><div class="grid"><article class="card num"><b>2</b><div><span class="badge p1">P1</span>
+<h3><a href="#B-2">Israel conducts heavy airstrikes in Lebanon&#x27;s Bekaa Valley after killing senior Hezbollah commander</a></h3>
+<p><strong>Why it matters:</strong> The assassination of a senior Hezbollah commander followed by heavy Israeli airstrikes in Lebanon&#x27;s Bekaa Valley significantly escalates regional cross-border hostilities.</p>
+<p class="small">Source: <a href="https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></p></div></article><article class="card num"><b>3</b><div><span class="badge p1">P1</span>
+<h3><a href="#E-1">Vedanta Aluminium sets record date for share buyback of up to ₹3,400 crore</a></h3>
+<p><strong>Why it matters:</strong> Vedanta Aluminium&#x27;s share buyback of up to ₹3,400 crore returns surplus cash and signals strong management confidence, heavily influencing near-term trading dynamics around the record date.</p>
+<p class="small">Source: <a href="https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></div></article><article class="card num"><b>4</b><div><span class="badge p2">P2</span>
+<h3><a href="#E-2">Olectra Greentech subsidiary secures ₹800-crore order for 700 electric buses</a></h3>
+<p><strong>Why it matters:</strong> Olectra Greentech&#x27;s subsidiary securing an ₹800-crore order for 700 electric buses provides strong multi-year revenue visibility within the expanding domestic EV market.</p>
+<p class="small">Source: <a href="https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></div></article><article class="card num"><b>5</b><div><span class="badge p1">P1</span>
+<h3><a href="#D-2">VCK urges Tamil Nadu government to seek Supreme Court stay on Christian reservation verdict</a></h3>
+<p><strong>Why it matters:</strong> The VCK&#x27;s push for the Tamil Nadu government to seek a Supreme Court stay highlights deep political and legal friction concerning welfare and reservation benefits for converted groups.</p>
+<p class="small">Source: <a href="https://www.thehindu.com/news/national/tamil-nadu/thirumavalavan-urges-tn-govt-to-obtain-supreme-court-stay-on-verdict-withdrawing-reservation-for-converted-christians/article71861633.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu</a></p></div></article></div></section><section class="view" id="sec-B"><h2>International (7)</h2><div class="grid"><article class="card" id="B-1"><span class="badge p1">P1</span><span class="tag">DEVELOPING</span><span class="tag corr">Corroborated (2+ sources)</span>
+<h3>Two women killed in Riyadh by intercepted Houthi missile debris</h3>
+<p><strong>Why it matters:</strong> This marks the first reported death in the Saudi capital since October linked to the conflict with the Iran-backed Yemeni group, highlighting the ongoing vulnerability of civilian infrastructure to cross-border missile strikes.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Falling shrapnel from an intercepted missile launched by the Houthi movement killed two women—one Egyptian and one Syrian—and injured 24 others in Riyadh, according to Saudi Arabia&#x27;s civil defence agency. Yemeni government forces backed by a Saudi coalition subsequently launched air raids on Houthi targets.</p>
+<p><strong>Impact:</strong> Civilian infrastructure in Riyadh suffered limited damage, while regional military hostilities intensified as Saudi-backed forces retaliated with air raids against Houthi targets across several provinces.</p>
+<p class="small">Event: 27 Dec 2026, 17:31 IST<br>Published: 27 Dec 2026, 17:31 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World</a>, <a href="https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></p></article><article class="card" id="B-2"><span class="badge p1">P1</span><span class="tag">DEVELOPING</span><span class="tag corr">Corroborated (2+ sources)</span>
+<h3>Israel conducts heavy airstrikes in Lebanon&#x27;s Bekaa Valley after killing senior Hezbollah commander</h3>
+<p><strong>Why it matters:</strong> The killing of the high-ranking Hezbollah commander under Prime Minister Gadi Eisenkot&#x27;s administration and the subsequent bombardment of eastern Lebanon significantly escalate regional cross-border hostilities and deepen political uncertainty in Lebanon.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Israel carried out a wave of airstrikes in eastern Lebanon&#x27;s Bekaa Valley following an evacuation warning, shortly after an Israeli strike killed senior Hezbollah commander Hajj Abu Issa south of Beirut. Lebanese President Joseph Aoun condemned the attacks as a dangerous escalation.</p>
+<p><strong>Impact:</strong> The strikes have caused widespread damage in Lebanon&#x27;s Bekaa Valley, heightened fears of a broader military escalation, and prompted the temporary suspension of domestic protests.</p>
+<p class="small">Event: 27 Dec 2026, 11:47 IST<br>Published: 27 Dec 2026, 19:33 IST</p>
+<p class="small">Validation note: Stripped OFFICIAL tag (non-official domain)</p></details><p class="small">Sources: <a href="https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a>, <a href="https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer">DW Top Stories</a></p></article><article class="card" id="B-3"><span class="badge p1">P1</span><span class="tag">DEVELOPING</span><span class="tag corr">Corroborated (2+ sources)</span>
+<h3>US military moves near Cuba as diplomatic tensions and domestic warnings escalate</h3>
+<p><strong>Why it matters:</strong> Rising tensions have prompted domestic pushback, with US lawmakers warning the Trump administration against launching military action without congressional approval.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> US Ambassador to the UN Mike Waltz described Cuba&#x27;s regime as shaky and diplomatically isolated amid speculation over potential US military action. The US Navy warship USS Hershel &#x27;Woody&#x27; Williams was tracked approaching the Cuban coast, and the US military moved tanker aircraft to Florida bases. Cuban President Miguel Díaz-Canel vowed that his country would not surrender.</p>
+<p><strong>Impact:</strong> US amphibious training events are underway in the Caribbean near Guantanamo Bay, while Cuba remains defiant under heightened economic and military pressure.</p>
+<p class="small">Event: 27 Dec 2026, 14:03 IST<br>Published: 27 Dec 2026, 19:32 IST</p>
+<p class="small">Validation note: Stripped OFFICIAL tag (non-official domain)</p></details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World</a>, <a href="https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></p></article><article class="card" id="B-4"><span class="badge p2">P2</span><span class="tag">DEVELOPING</span><span class="tag">Single source</span>
+<h3>Thousands flee Sudan&#x27;s Gallabat amid clashes near Ethiopian border</h3>
+<p><strong>Why it matters:</strong> The sudden surge of displaced people highlights the unrelenting humanitarian toll of the ongoing civil conflict between Sudan&#x27;s military factions as combat zones expand toward international borders.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Heavy fighting between the Sudanese army and the Rapid Support Forces (RSF) near the border town of Gallabat forced 5,000 people to flee the town in a single day, according to the UN migration agency.</p>
+<p><strong>Impact:</strong> Thousands of civilians face displacement and humanitarian hardship as basic infrastructure and security collapse in the border region.</p>
+<p class="small">Event: 27 Dec 2026, 13:53 IST<br>Published: 27 Dec 2026, 13:53 IST</p>
+</details><p class="small">Sources: <a href="https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></p></article><article class="card" id="B-5"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>UK&#x27;s Burnham pushes to unlock frozen Russian assets for Ukraine</h3>
+<p><strong>Why it matters:</strong> Unlocking approximately £179bn of immobilised assets across the EU faces significant legal hurdles concerning risk liabilities for securities depositories like Euroclear, though proponents argue the funds could help end the war.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> UK leader Andy Burnham stated he will push European leaders to find a mechanism to provide Ukraine access to billions of pounds in frozen Russian assets. The proposal follows resumed Russian strikes on Kyiv after a 48-hour Christmas ceasefire.</p>
+<p><strong>Impact:</strong> No legal breakthrough has yet occurred to transfer the funds, keeping the assets immobilized while diplomatic discussions continue.</p>
+<p class="small">Event: 27 Dec 2026, 18:14 IST<br>Published: 27 Dec 2026, 18:14 IST</p>
+</details><p class="small">Sources: <a href="https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv" target="_blank" rel="noopener noreferrer">The Guardian World</a></p></article><article class="card" id="B-6"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>El Niño-linked heatwave and floods kill over 20 people in Bolivia</h3>
+<p><strong>Why it matters:</strong> The simultaneous occurrence of extreme heatwaves and severe flooding underscores the varied and devastating weather extremes wrought by the current global El Niño phenomenon on vulnerable geographic regions.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Boluvian President Rodrigo Paz announced that an intense El Niño-linked heatwave in southern Bolivia&#x27;s Tarija region caused 13 deaths as temperatures reached 40C. Concurrently, heavy rainfall in La Paz caused rivers to overflow, resulting in floods that killed nine people.</p>
+<p><strong>Impact:</strong> A total of 22 fatalities have been officially reported across Bolivia, alongside widespread disruption to regional communities and infrastructure.</p>
+<p class="small">Event: 27 Dec 2026, 19:04 IST<br>Published: 27 Dec 2026, 19:04 IST</p>
+<p class="small">Validation note: Stripped OFFICIAL tag (non-official domain)</p></details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World</a></p></article><article class="card" id="B-7"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Crowd crushes at Christmas charity events kill 39 in Nigeria</h3>
+<p><strong>Why it matters:</strong> The tragedy highlights severe economic hardship and vulnerabilities among low-income citizens seeking aid, occurring amid broader national challenges regarding inflation and governance under President Bola Tinubu&#x27;s administration.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Crowd crushes at holiday charity distribution events in Nigeria resulted in the deaths of at least 39 people over a two-day period during Christmas celebrations.</p>
+<p><strong>Impact:</strong> At least 39 lives were lost, prompting grief and drawing critical attention to crowd control and safety measures at public welfare distribution sites.</p>
+<p class="small">Event: 27 Dec 2026, 14:06 IST<br>Published: 27 Dec 2026, 14:06 IST</p>
+</details><p class="small">Sources: <a href="https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></p></article></div></section><section class="view" id="sec-C"><h2>India National (0)</h2><div class="grid"><p>No qualifying stories met editorial thresholds today.</p></div></section><section class="view" id="sec-D"><h2>Tamil Nadu (4)</h2><div class="grid"><article class="card" id="D-1"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Governor launches four new diabetes drugs and nationwide screening drive</h3>
+<p><strong>Why it matters:</strong> The introduction of locally developed formulations and large-scale public screening programs highlights the expanding role of regional pharmaceutical research in tackling chronic lifestyle diseases like type 2 diabetes.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Tamil Nadu Governor Rajendra Vishwanath Arlekar launched four diabetes drugs developed by a Chennai-based firm, Regenix Drugs Limited, including three insulin formulations and a GLP-1 drug approved by the Central Drugs Standard Control Organisation. He also initiated a nationwide door-to-door screening drive targeting one crore people over five years.</p>
+<p><strong>Impact:</strong> Patients gain broader access to locally approved insulin and GLP-1 options, while the extensive door-to-door screening initiative aims at early diagnosis and timely management across multiple centers.</p>
+<p class="small">Event: 27 Dec 2026, 16:48 IST<br>Published: 27 Dec 2026, 16:48 IST</p>
+</details><p class="small">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/governor-launches-four-diabetes-drugs-nationwide-screening-drive/article71861688.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu</a></p></article><article class="card" id="D-2"><span class="badge p1">P1</span><span class="tag">Single source</span>
+<h3>VCK urges Tamil Nadu government to seek Supreme Court stay on Christian reservation verdict</h3>
+<p><strong>Why it matters:</strong> The High Court ruling affects the legal and constitutional status of welfare and reservation benefits historically extended to specific converted groups, triggering sharp political reactions concerning secularism and social justice.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Viduthalai Chiruthaigal Katchi president Thol. Thirumavalavan urged the Tamil Nadu government to move the Supreme Court to obtain a stay on the Madurai Bench of the Madras High Court&#x27;s verdict. The court order had quashed Backward Classes and Most Backward Classes reservation benefits for 10 communities that converted to Christianity.</p>
+<p><strong>Impact:</strong> If the state government appeals and secures a legal stay, it could restore provisional reservation access for affected communities while the broader legal battle continues in higher courts. [Single source / unverified]</p>
+<p class="small">Event: 27 Dec 2026, 15:45 IST<br>Published: 27 Dec 2026, 15:45 IST</p>
+</details><p class="small">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/thirumavalavan-urges-tn-govt-to-obtain-supreme-court-stay-on-verdict-withdrawing-reservation-for-converted-christians/article71861633.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu</a></p></article><article class="card" id="D-3"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>AIADMK General Council adopts resolutions targeting government and reaffirming Palaniswami</h3>
+<p><strong>Why it matters:</strong> The meeting signals the principal opposition&#x27;s strategy to consolidate its political standing and prepare its organizational structure ahead of upcoming electoral battles against rival parties.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> The AIADMK General Council adopted 19 resolutions criticizing the ruling administration over law and order, rising prices, farmers&#x27; distress, and electricity board finances. The council also reaffirmed its full confidence in general secretary Edappadi K. Palaniswami and extended its internal organizational election deadline.</p>
+<p><strong>Impact:</strong> Intensifies political friction and public debate regarding state governance, economic management, and utility tariffs in Tamil Nadu.</p>
+<p class="small">Event: 27 Dec 2026, 15:12 IST<br>Published: 27 Dec 2026, 15:12 IST</p>
+</details><p class="small">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-council-adopts-19-resolutions-targeting-tvk-government-reaffirms-faith-in-palaniswami/article71861628.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu</a></p></article><article class="card" id="D-4"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Vellore residents and corporation collaborate for garbage-free streets</h3>
+<p><strong>Why it matters:</strong> Community-driven civic participation combined with municipal enforcement is critical for maintaining urban hygiene and streamlining daily waste collection in growing tier-2 towns.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Residents and the municipal corporation in Vellore have joined hands to improve solid waste management across 60 wards spanning four zones, where approximately 240 tonnes of daily waste is generated.</p>
+<p><strong>Impact:</strong> Helps reduce localized littering, prevents unmanaged accumulation of organic and plastic refuse, and promotes cleaner residential environments across municipal zones.</p>
+<p class="small">Event: 26 Dec 2026, 22:25 IST<br>Published: 26 Dec 2026, 22:25 IST</p>
+</details><p class="small">Sources: <a href="https://www.thehindu.com/news/national/tamil-nadu/residents-corporation-come-together-to-make-garbage-free-streets-in-vellore-town/article71859150.ece" target="_blank" rel="noopener noreferrer">The Hindu Tamil Nadu</a></p></article></div></section><section class="view" id="sec-E"><h2>Financial &amp; Business (5)</h2><div id="markets"><div class="grid mkts"><div class="mk">NIFTY 50<b>25,280.4</b><span class="dn">▼ -0.96%</span><div class="small">As of 2026-12-24</div></div><div class="mk">SENSEX<b>82,179.2</b><span class="dn">▼ -0.95%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Bank Nifty<b>62,977.1</b><span class="dn">▼ -0.02%</span><div class="small">As of 2026-12-24</div></div><div class="mk">USD/INR<b>92.93</b><span class="up">▲ +0.09%</span><div class="small">As of 2026-12-27</div></div><div class="mk">Brent Crude (USD/bbl)<b>87.94</b><span class="dn">▼ -2.99%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Gold (USD/oz)<b>3,651.5</b><span class="up">▲ +0.91%</span><div class="small">As of 2026-12-24</div></div><div class="mk">S&amp;P 500<b>7,430.93</b><span class="up">▲ +0.71%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Nasdaq Composite<b>25,187.15</b><span class="up">▲ +0.63%</span><div class="small">As of 2026-12-24</div></div><div class="mk">Nikkei 225<b>Unavailable</b><span class="small">Change unavailable</span><div class="small">As of —</div></div><div class="mk">Hang Seng<b>22,697.41</b><span class="up">▲ +0.46%</span><div class="small">As of 2026-12-24</div></div><div class="mk">US 10Y Yield (%)<b>5.03</b><span class="small">+0.00%</span><div class="small">As of 2026-12-24</div></div><div class="mk">India 10Y Yield (%)<b>Unavailable</b><span class="small">Change unavailable</span><div class="small">As of —</div></div></div><p class="small">Indian indices reflect previous market close; missing feeds remain unavailable (null). (Fetched: 27 Dec 2026, 20:13 IST)</p></div><div class="grid"><article class="card" id="E-1"><span class="badge p1">P1</span><span class="tag">MARKET-MOVING</span><span class="tag">Single source</span>
+<h3>Vedanta Aluminium sets record date for share buyback of up to ₹3,400 crore</h3>
+<p><strong>Why it matters:</strong> Corporate buybacks at a premium return surplus cash to shareholders while signaling management&#x27;s confidence in the company&#x27;s financial position and underlying intrinsic value, directly impacting near-term trading volumes and share price dynamics around the record date.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Vedanta Aluminium announced a share buyback of up to 8 crore shares priced at ₹425 each, totaling up to ₹3,400 crore via the tender offer route. The record date is set for December 29, 2026, requiring investors to buy shares by December 28 to qualify.</p>
+<p><strong>Impact:</strong> Positive impact on Vedanta Aluminium shares and related equity holders through capital return, affecting the metals and mining segment. [Single source / unverified]</p>
+<p class="small">Event: 27 Dec 2026, 16:18 IST<br>Published: 27 Dec 2026, 16:18 IST</p>
+</details><p class="small">Sources: <a href="https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></article><article class="card" id="E-2"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Olectra Greentech subsidiary secures ₹800-crore order for 700 electric buses</h3>
+<p><strong>Why it matters:</strong> Large institutional orders provide multi-year revenue visibility and validate the company&#x27;s operational capacity within the expanding domestic electric vehicle and clean public transport infrastructure market.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Olectra Greentech secured a contract to supply 700 electric buses to the Bengaluru Metropolitan Transport Corporation through its subsidiary, Evey Trans. The approximately ₹800 crore order includes a 12-year maintenance agreement, with deliveries scheduled over 20 months.</p>
+<p><strong>Impact:</strong> Positive impact on Olectra Greentech and the electric vehicle manufacturing sector, despite the stock&#x27;s broader 19% decline over 2026.</p>
+<p class="small">Event: 27 Dec 2026, 15:57 IST<br>Published: 27 Dec 2026, 15:57 IST</p>
+</details><p class="small">Sources: <a href="https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></article><article class="card" id="E-3"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Eternal records over ₹500 crore net order value on Christmas across platforms</h3>
+<p><strong>Why it matters:</strong> Spikes in festive season transactional volume serve as a leading indicator of consumer demand strength, platform engagement, and operational scalability for digital commerce and quick-delivery aggregators.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Eternal recorded a net order value exceeding ₹500 crore across its Blinkit, District, and Zomato platforms on Christmas Day, driven by more than one crore customers placing orders.</p>
+<p><strong>Impact:</strong> Positive implication for Eternal and consumer internet retail segments heading into year-end trading sessions.</p>
+<p class="small">Event: 27 Dec 2026, 17:51 IST<br>Published: 27 Dec 2026, 17:51 IST</p>
+</details><p class="small">Sources: <a href="https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></article><article class="card" id="E-4"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Indian Oil Corporation sets record date for interim dividend of ₹3 per share</h3>
+<p><strong>Why it matters:</strong> Regular interim dividend distributions by Maharatna public sector undertakings offer steady cash flow yields to institutional and retail equity holders, heavily influencing valuation floors for oil marketing majors.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Indian Oil Corporation declared an interim dividend of ₹3 per share for the financial year 2026–27. December 30, 2026, has been established as the record date, with payments slated within 30 days of declaration.</p>
+<p><strong>Impact:</strong> Neutral to positive for Indian Oil Corporation share price stability and income-focused investor segments within energy equities.</p>
+<p class="small">Event: 27 Dec 2026, 16:57 IST<br>Published: 27 Dec 2026, 16:57 IST</p>
+</details><p class="small">Sources: <a href="https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></article><article class="card" id="E-5"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>YES Bank board to evaluate preferential allotment fundraising proposal</h3>
+<p><strong>Why it matters:</strong> Capital-raising initiatives by private lenders directly alter equity dilution levels, capital adequacy ratios, and lending capacity, making upcoming board decisions critical for banking sector sentiment.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> YES Bank announced that its board of directors will convene on December 30, 2026, to consider a fundraising proposal involving preferential allotment of funds, following a more than 11 percent share price gain over the preceding month.</p>
+<p><strong>Impact:</strong> Neutral market implication for YES Bank and private banking equities pending specific pricing and allotment structure disclosures.</p>
+<p class="small">Event: 27 Dec 2026, 20:04 IST<br>Published: 27 Dec 2026, 20:04 IST</p>
+</details><p class="small">Sources: <a href="https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html" target="_blank" rel="noopener noreferrer">Livemint Markets</a></p></article></div></section><section class="view" id="sec-F"><h2>Discoveries, Tech, Science, Sports &amp; Health (10)</h2><div class="grid"><article class="card" id="F-1"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>India and Sri Lanka make crucial team changes in cricket encounter</h3>
+<p><strong>Why it matters:</strong> Squad rotations and tactical player selections are critical in international cricket series, directly influencing team balance, bowling depth, and overall match outcomes under competitive pressure.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> During a cricket fixture against Sri Lanka, India brought in players Brar and Siraj, while Sri Lanka made two tactical adjustments by introducing Pathum Nissanka and seam-bowling allrounder Chamindu Wickramasinghe.</p>
+<p><strong>Impact:</strong> The roster adjustments altered the dynamics of the match, testing the depth and adaptability of both national squads.</p>
+<p class="small">Event: 27 Dec 2026, 19:01 IST<br>Published: 27 Dec 2026, 19:01 IST</p>
+</details><p class="small">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568539.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo</a></p></article><article class="card" id="F-2"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Atkinson leads England lower-order resistance against South Africa</h3>
+<p><strong>Why it matters:</strong> Test matches frequently swing on lower-order partnerships, which can transform a precarious batting collapse into a competitive total against a hostile pace attack.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> England&#x27;s lower-middle order batted resiliently to rescue their innings after early breakthroughs by South African fast bowlers Kagiso Rabada and Anrich Nortje.</p>
+<p><strong>Impact:</strong> The resilient partnership shifted momentum back toward equilibrium, keeping England competitive in the high-stakes test match.</p>
+<p class="small">Event: 27 Dec 2026, 19:35 IST<br>Published: 27 Dec 2026, 19:35 IST</p>
+</details><p class="small">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo</a></p></article><article class="card" id="F-3"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Sri Lanka rules out Chameera and Fernando ahead of final T20I against India</h3>
+<p><strong>Why it matters:</strong> Player injuries disrupt team strategies and deprive squads of vital experience and frontline bowling options during crucial international series fixtures.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Sri Lanka Cricket confirmed that fast bowler Dushmantha Chameera and player Fernando have been ruled out of the final T20I against India due to left ankle pain and chronic lower back pain, respectively.</p>
+<p><strong>Impact:</strong> Sri Lanka was forced to rely on alternative squad members, altering their bowling attack configuration for the final match.</p>
+<p class="small">Event: 27 Dec 2026, 13:41 IST<br>Published: 27 Dec 2026, 13:41 IST</p>
+</details><p class="small">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568512.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo</a></p></article><article class="card" id="F-4"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Historic Scottish primary school transformed following community buyout</h3>
+<p><strong>Why it matters:</strong> Community asset transfers can rescue heritage buildings from dereliction, turning neglected civic architecture into functional hubs for local development and funding.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> The historic Johnston Primary School in Kirkcudbright, which originally served its community for over 160 years, was bought by locals for £1 and underwent a multi-million pound regeneration project.</p>
+<p><strong>Impact:</strong> The project breathes new life into an iconic local landmark, providing a renewed community and funding space managed by the Kirkcudbright Development Trust.</p>
+<p class="small">Event: 27 Dec 2026, 14:52 IST<br>Published: 27 Dec 2026, 14:52 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC Science &amp; Environment</a></p></article><article class="card" id="F-5"><span class="badge p2">P2</span><span class="tag">Single source</span>
+<h3>Ravindra stars with four wickets to put New Zealand ahead against Australia</h3>
+<p><strong>Why it matters:</strong> Unconventional or part-time bowling options who deliver game-changing spells can dramatically alter the course of a major test match away from home.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Allrounder Rachin Ravindra claimed 4 wickets for 14 runs at the Melbourne Cricket Ground (MCG), restricting Australia and putting New Zealand ahead on day two of the test.</p>
+<p><strong>Impact:</strong> Ravindra&#x27;s unexpected bowling performance established a commanding position for New Zealand in the ongoing trans-Tasman series.</p>
+<p class="small">Event: 27 Dec 2026, 14:34 IST<br>Published: 27 Dec 2026, 14:34 IST</p>
+</details><p class="small">Sources: <a href="https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS" target="_blank" rel="noopener noreferrer">ESPN Cricinfo</a></p></article><article class="card" id="F-6"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Rise in rare bird sightings linked to changing climate patterns</h3>
+<p><strong>Why it matters:</strong> Shifts in animal distribution and migration ranges serve as visible ecological indicators of broader environmental and climate shifts affecting natural habitats.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Ornithological observations in the North East have recorded an increased frequency of rare bird species sightings, including egrets, waxwings, and spoonbills.</p>
+<p><strong>Impact:</strong> These occurrences offer researchers further empirical data on how wildlife adapts and migrates in response to changing regional weather systems.</p>
+<p class="small">Event: 27 Dec 2026, 12:38 IST<br>Published: 27 Dec 2026, 12:38 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC Science &amp; Environment</a></p></article><article class="card" id="F-7"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>New Manx scheme proposes carbon credits for landowner conservation</h3>
+<p><strong>Why it matters:</strong> Market-based conservation frameworks incentivize private landowners to invest in biodiversity and land restoration by creating direct financial returns through carbon offsetting.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Proposed environmental regulations on the Isle of Man outline a scheme allowing landowners to run nature restoration projects that generate sellable carbon credits for businesses.</p>
+<p><strong>Impact:</strong> The proposed rules could mobilize private sector capital toward local environmental restoration and habitat expansion efforts.</p>
+<p class="small">Event: 27 Dec 2026, 12:47 IST<br>Published: 27 Dec 2026, 12:47 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC Science &amp; Environment</a></p></article><article class="card" id="F-8"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Beaver family establishes new wetland habitat in Lincolnshire</h3>
+<p><strong>Why it matters:</strong> Reintroducing keystone species like beavers helps restore natural water retention systems, which play a vital role in mitigating local flood risks and drought impacts.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> A family of beavers, including a newborn kit, has constructed a wetland habitat in Lincolnshire aimed at natural landscape management.</p>
+<p><strong>Impact:</strong> The newly engineered wetland improves regional biodiversity and provides a natural buffer against extreme weather fluctuations in the area.</p>
+<p class="small">Event: 27 Dec 2026, 12:44 IST<br>Published: 27 Dec 2026, 12:44 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC Science &amp; Environment</a></p></article><article class="card" id="F-9"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Examining the impact of digital screen reduction on daily well-being</h3>
+<p><strong>Why it matters:</strong> Excessive screen time is frequently correlated with sedentary habits and mental fatigue, prompting behavioral research into offline alternatives for improved quality of life.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> Public health discussions focus on heavy digital consumption, noting that many adults spend more than four hours online daily, prompting questions about lifestyle adjustments.</p>
+<p><strong>Impact:</strong> Heightened awareness encourages individuals to reallocate daily leisure time toward physical activity and face-to-face social engagement.</p>
+<p class="small">Event: 27 Dec 2026, 12:08 IST<br>Published: 27 Dec 2026, 12:08 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC Science &amp; Environment</a></p></article><article class="card" id="F-10"><span class="badge p3">P3</span><span class="tag">Single source</span>
+<h3>Severe US winter storm continues to disrupt holiday travel logistics</h3>
+<p><strong>Why it matters:</strong> Extreme weather events during peak holiday periods expose vulnerabilities in transportation infrastructure, affecting millions of travelers and supply chains.</p>
+<details><summary>Full story</summary>
+<p><strong>What happened:</strong> A severe winter storm that heavily impacted the United States Northeast over Christmas continued to cause widespread flight delays and cancellations into Saturday morning.</p>
+<p><strong>Impact:</strong> Airlines and transportation hubs faced extensive backlogs, stranding passengers and requiring prolonged logistical recovery operations.</p>
+<p class="small">Event: 26 Dec 2026, 20:42 IST<br>Published: 26 Dec 2026, 20:42 IST</p>
+</details><p class="small">Sources: <a href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC Science &amp; Environment</a></p></article></div></section><section class="view" id="sec-G"><h2>What to watch today</h2><div class="grid"><div class="card"><h3>Market watch</h3><p>In previous closes, Indian benchmark indices finished lower, with the Nifty 50 dropping 0.96% to 25,280.4 and the Sensex declining 0.95% to 82,179.2, while Bank Nifty remained relatively flat at 62,977.1. Globally, US equities advanced with the S&amp;P 500 up 0.71% to 7,430.93 and Nasdaq rising 0.63% to 25,187.15, whereas Brent Crude fell 2.99% to $87.94/bbl and Gold gained 0.91% to $3,651.5/oz. The Nikkei 225 and India 10Y Yield figures remain unavailable.</p></div>
+<div class="card"><h3>Key developments</h3><ul><li>Monitor geopolitical fallout and security responses following the fatal Houthi missile debris incident in Riyadh.</li><li>Observe cross-border military developments and political reactions following Israel&#x27;s heavy airstrikes in Lebanon&#x27;s Bekaa Valley.</li><li>Track corporate and market movements around Vedanta Aluminium&#x27;s share buyback record date and YES Bank&#x27;s preferential fundraising evaluation.</li></ul></div>
+<div class="card"><h3>Scheduled events (next 48h)</h3><ul><li>No scheduled calendar events in next 48h.</li></ul></div>
+<div class="card"><h3>Needs verification</h3><ul><li>Verification of uncorroborated reports regarding the displacement scale in Sudan&#x27;s Gallabat region.</li><li>Legal and regulatory risk hurdles regarding the UK&#x27;s push to unlock immobilised Russian assets.</li><li>Unconfirmed details surrounding ongoing diplomatic and domestic military posture adjustments involving the US and Cuba.</li></ul></div></div></section></main>
+<footer class="wrap small">Published. Data as of 20:13 IST. Generated 27 Dec 2026, 20:13 IST. Engine: gemini. <a href="feed.xml">Atom feed</a></footer>
+<nav class="dock" aria-label="Quick sections"><a href="#sec-A"><i aria-hidden="true">⌂</i>Today</a><a href="#sec-B"><i aria-hidden="true">◎</i>World</a><a href="#sec-D"><i aria-hidden="true">⌖</i>Tamil Nadu</a><a href="#sec-E"><i aria-hidden="true">₹</i>Finance</a><a href="#sec-G"><i aria-hidden="true">◷</i>Watch</a></nav>
+<script>
+var r=document.documentElement;r.classList.add('js');
+document.getElementById('theme').onclick=function(){var t=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
+function show(){var t=document.getElementById(location.hash.slice(1))||document.getElementById('sec-A'),v=t.closest('.view')||document.getElementById('sec-A');
+document.querySelectorAll('.view').forEach(function(x){x.classList.toggle('on',x===v)});
+document.querySelectorAll('.chips a,.dock a').forEach(function(a){if(a.hash==='#'+v.id){a.setAttribute('aria-current','page');}else a.removeAttribute('aria-current')});
+if(t===v)scrollTo(0,0);else t.scrollIntoView()}
+addEventListener('hashchange',show);show();
+</script>
 </body>
 </html>
