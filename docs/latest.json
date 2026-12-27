@@ -1,11 +1,11 @@
 {
   "date_ist": "2026-12-27",
-  "generated_at_ist": "27 Dec 2026, 04:16 IST",
-  "data_as_of_ist": "04:16 IST",
+  "generated_at_ist": "27 Dec 2026, 07:02 IST",
+  "data_as_of_ist": "07:02 IST",
   "provider_used": "gemini",
   "fallback_banner": null,
   "market_data": {
-    "fetched_at_ist": "27 Dec 2026, 04:16 IST",
+    "fetched_at_ist": "27 Dec 2026, 07:02 IST",
     "note": "Indian indices reflect previous market close; missing feeds remain unavailable (null).",
     "indicators": {
       "nifty_50": {
@@ -96,44 +96,44 @@
   },
   "top_5": [
     {
-      "story_ref": "E-3",
-      "priority": "P1",
-      "headline": "Dalal Street Closes Truncated Week Lower as Nifty Breaches Consolidation Range",
-      "why_it_matters": "Persistent resistance near record highs limited market gains, and breaking below crucial consolidation bands raises short-term downside risks towards the 25,000 support level.",
-      "primary_url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
-      "source": "Livemint Markets"
-    },
-    {
-      "story_ref": "C-1",
-      "priority": "P1",
-      "headline": "Rajasthan Government Portals Face Prolonged Outages Amid Ransomware Threat",
-      "why_it_matters": "The incident highlights critical vulnerabilities in state-level digital infrastructure and cybersecurity preparedness. The prolonged downtime of core governance portals severely hampers public service delivery, affecting sectors like cooperative banking for farmers and land administration.",
-      "primary_url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-      "source": "The Hindu National"
-    },
-    {
-      "story_ref": "F-2",
-      "priority": "P1",
-      "headline": "Machine learning stool test detects 90 percent of colorectal cancer cases",
-      "why_it_matters": "Colorectal cancer is a major global health burden, and early detection drastically improves survival rates. Invasive procedures like colonoscopies often deter patients, making accessible stool tests a vital screening tool.",
-      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "ScienceDaily Top Science"
-    },
-    {
-      "story_ref": "F-1",
-      "priority": "P1",
-      "headline": "AI assists in producing a claimed proof for the generalized Riemann hypothesis",
-      "why_it_matters": "The Riemann hypothesis is one of the most famous unsolved problems in mathematics. Using AI to generate complex proofs represents a monumental shift in how advanced mathematical research may be conducted in the future.",
-      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "source": "ScienceDaily Top Science"
-    },
-    {
       "story_ref": "E-1",
       "priority": "P1",
-      "headline": "India's Forex Reserves Decline as Gold Holdings Drop",
-      "why_it_matters": "Changes in foreign exchange reserves and gold valuations reflect shifts in RBI reserve management and global bullion prices, influencing domestic monetary stability and foreign exchange dynamics.",
-      "primary_url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
-      "source": "Livemint Markets"
+      "headline": "Dalal Street Week Ahead: Nifty Loses 448 Points as Resistance Caps Gains",
+      "why_it_matters": "The decline indicates persistent selling pressure and profit-booking near record highs, which could dictate trading momentum in the final week of 2026. A drop below the crucial 25,000 support level could trigger deeper index corrections.",
+      "primary_url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+      "source": "Economic Times Markets"
+    },
+    {
+      "story_ref": "B-1",
+      "priority": "P0",
+      "headline": "Beirut Airport Flights Suspended as Hezbollah Supporters Block Roads After Israeli Strike on Commander",
+      "why_it_matters": "The escalation pits Iran-backed Hezbollah against Lebanese authorities attempting to enforce a disarmament push, paralyzing key transportation infrastructure during the peak holiday travel season and heightening broader regional conflict risks.",
+      "primary_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    },
+    {
+      "story_ref": "E-2",
+      "priority": "P1",
+      "headline": "Emerging Markets and Currencies Rally Following US-China Trade Truce Extension",
+      "why_it_matters": "The extension of the trade truce alleviates supply chain fears and bolsters international risk appetite, supporting emerging market inflows and currency stability across Asia.",
+      "primary_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "source": "Economic Times Markets"
+    },
+    {
+      "story_ref": "B-5",
+      "priority": "P2",
+      "headline": "Ukraine Accuses Russia of Striking Kyiv Power Plant with North Korean Missiles",
+      "why_it_matters": "The attacks compound civilian hardship during winter months by targeting critical energy infrastructure, while highlighting the deepening military cooperation between Russia and North Korea.",
+      "primary_url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "story_ref": "C-2",
+      "priority": "P1",
+      "headline": "Railways Amendment Bill proposes fines of ₹3,000 for stone-pelting and ₹2,000 for linen theft",
+      "why_it_matters": "Stone-pelting poses severe safety hazards to train operations and passenger lives, while theft of onboard amenities degrades public transport infrastructure. Legislating specific fines aims to strengthen deterrence against these offences.",
+      "primary_url": "https://www.hindustantimes.com/india-news/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-101798289431468.html",
+      "source": "Hindustan Times India"
     }
   ],
   "sections": {
@@ -142,28 +142,32 @@
         "story_ref": "B-1",
         "section": "B",
         "candidate_ids": [
-          "c0008"
+          "c0001",
+          "c0006",
+          "c0020",
+          "c0042",
+          "c0057"
         ],
-        "priority": "P2",
+        "priority": "P0",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Boko Haram attacks kill 56 Chadian soldiers near Niger border",
-        "what_happened": "Boko Haram militants killed 56 Chadian soldiers and injured 145 others in a cross-border attack in the Lake Chad area near the Niger border. The military stated that over 200 militants were killed during the clashes.",
-        "why_it_matters": "The Lake Chad region remains highly volatile as militant groups continue cross-border insurgency operations, affecting regional stability across Chad, Niger, Nigeria, and Cameroon.",
-        "impact": "Security forces suffered significant casualties, prompting regional security concerns and statements of solidarity from international partners like France.",
-        "event_time_ist": "26 Dec 2026, 20:49 IST",
-        "published_ist": "26 Dec 2026, 20:49 IST",
+        "headline": "Beirut Airport Flights Suspended as Hezbollah Supporters Block Roads After Israeli Strike on Commander",
+        "what_happened": "Beirut authorities suspended all flights after anti-government protests by Hezbollah supporters resumed, blocking roads to the city's airport with burning tyres, dirt, and rubble. The renewed demonstrations follow an Israeli air strike south of Beirut that targeted Hezbollah's top military commander and chief of staff, Bilal Abu Issa.",
+        "why_it_matters": "The escalation pits Iran-backed Hezbollah against Lebanese authorities attempting to enforce a disarmament push, paralyzing key transportation infrastructure during the peak holiday travel season and heightening broader regional conflict risks.",
+        "impact": "Flight operations were suspended through midday Monday, stranding travelers who were forced to walk the final stretch to the airport on foot with their luggage. The Israeli military stated the strike removed an immediate threat.",
+        "event_time_ist": "27 Dec 2026, 06:08 IST",
+        "published_ist": "27 Dec 2026, 06:10 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -172,24 +176,88 @@
         "story_ref": "B-2",
         "section": "B",
         "candidate_ids": [
-          "c0006",
-          "c0057",
-          "c0033"
+          "c0071"
+        ],
+        "priority": "P1",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Boko Haram Attack Kills 56 Chadian Soldiers in Lake Chad Region",
+        "what_happened": "Boko Haram insurgents launched an attack on a Chadian military patrol near Lake Chad, killing 56 soldiers and wounding 145 others. According to the Chadian army, military forces retaliated and killed more than 200 of the jihadist group's fighters during the clashes.",
+        "why_it_matters": "The heavy casualties highlight the persistent security threat posed by Boko Haram and extremist factions in the Lake Chad basin, testing regional military defenses and stability.",
+        "impact": "Fifty-six soldiers were confirmed killed alongside 145 wounded, while the army reported neutralizing over 200 enemy fighters during the counter-operation.",
+        "event_time_ist": "26 Dec 2026, 15:15 IST",
+        "published_ist": "26 Dec 2026, 15:15 IST",
+        "corroborated": true,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+          }
+        ],
+        "validation_notes": [
+          "Stripped OFFICIAL tag (non-official domain)"
+        ]
+      },
+      {
+        "story_ref": "B-3",
+        "section": "B",
+        "candidate_ids": [
+          "c0002",
+          "c0022"
         ],
         "priority": "P2",
-        "tags": [],
-        "headline": "Back-to-back crowd crushes kill dozens during holiday events in Nigeria",
-        "what_happened": "At least 21 people died in a crowd crush at a government house in Bauchi state during a Christmas gift distribution, following a separate crush that killed 19 people in Calabar days prior.",
-        "why_it_matters": "Severe economic hardship and high demand for basic goods create dangerous conditions at public welfare and charitable distributions across Nigeria.",
-        "impact": "Multiple fatalities and injuries occurred among citizens attending annual gift events, raising urgent questions regarding crowd safety and public event management.",
-        "event_time_ist": "27 Dec 2026, 02:15 IST",
-        "published_ist": "27 Dec 2026, 02:15 IST",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Clashes Erupt in Tel Aviv as Pro-Netanyahu Protesters Breach Highway Barriers",
+        "what_happened": "At least 31 Israeli police officers were injured and 29 demonstrators arrested after right-wing demonstrators broke through security perimeters onto Tel Aviv's main Ayalon Highway. Police deployed stun grenades, while emergency medical services treated 123 individuals.",
+        "why_it_matters": "Former Prime Minister Benjamin Netanyahu vowed that rallies would persist until Gadi Eisenkot's newly formed government is ousted, intensifying domestic political polarization in Israel.",
+        "impact": "Thirty-one police officers and dozens of protesters sustained injuries, with traffic severely disrupted on a major national highway amid ongoing political demonstrations.",
+        "event_time_ist": "27 Dec 2026, 06:10 IST",
+        "published_ist": "27 Dec 2026, 06:10 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "B-4",
+        "section": "B",
+        "candidate_ids": [
+          "c0041",
+          "c0059"
+        ],
+        "priority": "P2",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Deadly Crowd Crushes During Christmas Food Distributions Kill Dozens in Nigeria",
+        "what_happened": "At least 20 women were killed in a stampede during a Christmas food distribution event in Nigeria's Bauchi State. This tragedy occurred just a day after a separate crowd crush in Calabar claimed 19 lives.",
+        "why_it_matters": "The back-to-back disasters underscore severe economic hardships, poverty, and crowd control vulnerabilities at public relief events across Nigeria under President Bola Tinubu's administration.",
+        "impact": "At least 39 people have died across two separate stampede incidents over consecutive days during holiday relief distributions.",
+        "event_time_ist": "27 Dec 2026, 00:30 IST",
+        "published_ist": "27 Dec 2026, 00:30 IST",
+        "corroborated": true,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
           },
           {
             "source": "DW Top Stories",
@@ -199,85 +267,32 @@
         "validation_notes": []
       },
       {
-        "story_ref": "B-3",
+        "story_ref": "B-5",
         "section": "B",
         "candidate_ids": [
-          "c0027"
+          "c0034",
+          "c0062"
         ],
         "priority": "P2",
-        "tags": [],
-        "headline": "Missile shrapnel kills two women in Riyadh amid intensifying Yemen conflict",
-        "what_happened": "Two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh, marking the first conflict-related deaths in the Saudi capital since October.",
-        "why_it_matters": "The incident highlights the cross-border security risks to Saudi Arabia as fighting intensifies between Houthi forces and government coalition troops in Yemen.",
-        "impact": "Civilian casualties occurred in Riyadh alongside intensified clashes and civilian deaths in Yemen's Taiz region.",
-        "event_time_ist": "26 Dec 2026, 23:24 IST",
-        "published_ist": "26 Dec 2026, 23:24 IST",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Ukraine Accuses Russia of Striking Kyiv Power Plant with North Korean Missiles",
+        "what_happened": "Ukrainian authorities stated that overnight Russian missile strikes cut off heating supplies to more than 3,000 apartment buildings in Kyiv. President Volodymyr Zelenskyy accused Moscow of firing North Korean-supplied missiles and warned that Russia is stockpiling munitions for a massive year-end strike.",
+        "why_it_matters": "The attacks compound civilian hardship during winter months by targeting critical energy infrastructure, while highlighting the deepening military cooperation between Russia and North Korea.",
+        "impact": "Over 3,000 apartment buildings in Kyiv lost their heating supply following the overnight missile barrages.",
+        "event_time_ist": "27 Dec 2026, 00:14 IST",
+        "published_ist": "27 Dec 2026, 00:14 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
           },
           {
             "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "B-4",
-        "section": "B",
-        "candidate_ids": [
-          "c0046"
-        ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "El Niño-triggered landslides and floods kill dozens in Peru and Ecuador",
-        "what_happened": "Heavy rains and severe weather driven by a powerful El Niño climate phenomenon caused landslides in Ecuador killing at least 17 people, while Peru's mudslide death toll climbed past 70.",
-        "why_it_matters": "Extreme weather variations driven by the seasonal Pacific warming cycle are severely disrupting infrastructure and endangering communities across Latin America.",
-        "impact": "Widespread destruction, infrastructural damage, and significant loss of life have been recorded across affected regions in Peru and Ecuador.",
-        "event_time_ist": "26 Dec 2026, 12:57 IST",
-        "published_ist": "26 Dec 2026, 12:57 IST",
-        "corroborated": true,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-          },
-          {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "B-5",
-        "section": "B",
-        "candidate_ids": [
-          "c0070"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Retirement home fire leaves 14 dead in southern Brazil",
-        "what_happened": "A fire broke out at a retirement home in southern Brazil on Christmas night, resulting in the deaths of at least 14 residents and injuring eight others.",
-        "why_it_matters": "Residential care facility safety is critical for vulnerable populations, and major fires prompt immediate investigations by local authorities.",
-        "impact": "Local officials launched investigations into the cause of the blaze after multiple fatalities and injuries were confirmed.",
-        "event_time_ist": "26 Dec 2026, 13:30 IST",
-        "published_ist": "26 Dec 2026, 13:30 IST",
-        "corroborated": true,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+            "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -286,29 +301,22 @@
         "story_ref": "B-6",
         "section": "B",
         "candidate_ids": [
-          "c0020",
-          "c0002"
+          "c0050"
         ],
         "priority": "P2",
-        "tags": [
-          "DEVELOPING"
-        ],
-        "headline": "Poland and Finland report recent Russian military airspace violations",
-        "what_happened": "Poland reported that a Russian drone crossed into its airspace, likely diverted by Ukrainian electronic jamming, while Finland launched an investigation into a separate suspected territorial violation.",
-        "why_it_matters": "Incidents involving foreign military assets crossing into NATO territory heighten regional security tensions surrounding the ongoing war in Ukraine.",
-        "impact": "Military authorities deployed search teams and launched formal investigations into the incursions.",
-        "event_time_ist": "27 Dec 2026, 02:55 IST",
-        "published_ist": "27 Dec 2026, 02:55 IST",
-        "corroborated": true,
+        "tags": [],
+        "headline": "Electrolux Restores Australian E-Commerce Payments After Discovering Malicious Script",
+        "what_happened": "Appliance manufacturer Electrolux restored online payment gateways across five of its Australian retail websites after discovering a malicious script had infected its systems since September 1. The company disabled payment access on Christmas Day after locating the potential breach.",
+        "why_it_matters": "The months-long cyber compromise affected major e-commerce portals under brands such as Electrolux, Westinghouse, AEG, Vintec, BeefEater, and Chef, raising data security concerns for Australian consumers.",
+        "impact": "Payment gateways were temporarily halted as a precautionary measure but have now been brought back online and are operating normally following investigations.",
+        "event_time_ist": "27 Dec 2026, 04:54 IST",
+        "published_ist": "27 Dec 2026, 04:54 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-          },
-          {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
           }
         ],
         "validation_notes": []
@@ -317,22 +325,24 @@
         "story_ref": "B-7",
         "section": "B",
         "candidate_ids": [
-          "c0030"
+          "c0061"
         ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Oil tanker catches fire following sea mine collision in Strait of Hormuz",
-        "what_happened": "An oil tanker caught fire after colliding with a naval mine in the strategically vital Strait of Hormuz, according to the Iranian navy.",
-        "why_it_matters": "The Strait of Hormuz is a vital global chokepoint for international oil shipments, making maritime security incidents here critical for global energy supplies.",
-        "impact": "The vessel caught fire, posing immediate safety and environmental risks to regional shipping lanes.",
-        "event_time_ist": "26 Dec 2026, 22:25 IST",
-        "published_ist": "26 Dec 2026, 22:25 IST",
+        "priority": "P3",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Falling Shrapnel from Intercepted Houthi Missile Kills Two Women in Riyadh",
+        "what_happened": "Two women were killed in Saudi Arabia's capital, Riyadh, by falling shrapnel from an intercepted missile launched by Houthi forces. Meanwhile, ground fighting between Houthi rebels and government forces in Yemen's Taiz intensified, resulting in the deaths of seven civilians.",
+        "why_it_matters": "The incident demonstrates the cross-border spillover risks of the ongoing conflict in Yemen, threatening regional security and civilian safety in Saudi Arabia.",
+        "impact": "Two civilian fatalities were recorded in Riyadh due to missile shrapnel, alongside seven civilian deaths from escalating ground combat in Taiz.",
+        "event_time_ist": "26 Dec 2026, 22:50 IST",
+        "published_ist": "26 Dec 2026, 22:50 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -341,27 +351,22 @@
         "story_ref": "B-8",
         "section": "B",
         "candidate_ids": [
-          "c0063",
-          "c0023"
+          "c0024"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Iraq places security forces on high alert after militia threatens US embassy",
-        "what_happened": "The Iraqi government vowed a tough response after the Iran-backed militia Kataeb Hezbollah issued threats against the US embassy in Baghdad and local business figures.",
-        "why_it_matters": "Escalating friction between state authorities and powerful armed factions threatens domestic stability and foreign diplomatic missions in Iraq.",
-        "impact": "Security forces entered a state of high alert to deter potential attacks and enforce government crackdowns against the militia.",
-        "event_time_ist": "26 Dec 2026, 21:15 IST",
-        "published_ist": "27 Dec 2026, 01:52 IST",
-        "corroborated": true,
+        "headline": "OSCE Avoids Institutional Breakdown Following Vienna Diplomatic Compromise",
+        "what_happened": "The Organization for Security and Co-operation in Europe (OSCE) narrowly averted institutional paralysis following an eleventh-hour diplomatic compromise reached among member states in Vienna.",
+        "why_it_matters": "The OSCE is a vital multilateral platform for security dialogue, human rights monitoring, and diplomacy in Europe and Eurasia; its paralysis would have severely damaged regional security cooperation.",
+        "impact": "The eleventh-hour agreement successfully pulled the organization back from the brink of structural breakdown, ensuring its continued operational continuity.",
+        "event_time_ist": "27 Dec 2026, 04:35 IST",
+        "published_ist": "27 Dec 2026, 04:35 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf"
-          },
-          {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -370,32 +375,27 @@
         "story_ref": "B-9",
         "section": "B",
         "candidate_ids": [
-          "c0036",
-          "c0007"
+          "c0019"
         ],
         "priority": "P3",
-        "tags": [
-          "DEVELOPING"
-        ],
-        "headline": "Unrest and barricades reported in Bangladesh ahead of Hasina's planned return",
-        "what_happened": "Supporters and opponents clashed near border areas, erecting barricades and torching cars in anticipation of ousted Prime Minister Sheikh Hasina's planned return from India.",
-        "why_it_matters": "Political polarization remains extreme in Bangladesh following regime change, threatening public order and cross-border diplomatic dynamics.",
-        "impact": "Police boosted security measures while localized unrest and property damage disrupted the border town.",
-        "event_time_ist": "26 Dec 2026, 20:43 IST",
-        "published_ist": "26 Dec 2026, 21:44 IST",
-        "corroborated": true,
+        "tags": [],
+        "headline": "Dominican Republic Seizes Cuba-Bound Fuel Shipment with US Agency Support",
+        "what_happened": "Authorities in the Dominican Republic confiscated a diesel shipment aboard a Comoros-flagged vessel that was bound for Cuba. The operation was carried out with assistance from two United States government agencies.",
+        "why_it_matters": "The seizure underscores tighter enforcement actions targeting fuel flows to Cuba amid heightened geopolitical pressure from Washington on Havana.",
+        "impact": "Diesel fuel was confiscated from the intercepted vessel, preventing delivery to Cuba.",
+        "event_time_ist": "27 Dec 2026, 05:30 IST",
+        "published_ist": "27 Dec 2026, 05:30 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
-          },
-          {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
           }
         ],
-        "validation_notes": []
+        "validation_notes": [
+          "Stripped OFFICIAL tag (non-official domain)"
+        ]
       }
     ],
     "C": [
@@ -403,27 +403,22 @@
         "story_ref": "C-1",
         "section": "C",
         "candidate_ids": [
-          "c0079",
-          "c0107"
+          "c0114"
         ],
-        "priority": "P1",
+        "priority": "P2",
         "tags": [],
-        "headline": "Rajasthan Government Portals Face Prolonged Outages Amid Ransomware Threat",
-        "what_happened": "Numerous official digital portals and websites of the Rajasthan government remained inoperative for a third consecutive day following the detection of a suspected ransomware attack. Key departments, including the Chief Minister's Office, Finance Department, and State Election Commission, took their websites offline as a precautionary measure, causing widespread administrative disruption and an estimated ₹150-crore loss in property registration revenues.",
-        "why_it_matters": "The incident highlights critical vulnerabilities in state-level digital infrastructure and cybersecurity preparedness. The prolonged downtime of core governance portals severely hampers public service delivery, affecting sectors like cooperative banking for farmers and land administration.",
-        "impact": "State officials report that digital services are gradually returning to normal as remediation efforts continue. However, the breach underscores the urgent need for robust cybersecurity protocols across state government digital assets to prevent future operational paralysis.",
-        "event_time_ist": "26 Dec 2026, 21:33 IST",
-        "published_ist": "27 Dec 2026, 00:37 IST",
-        "corroborated": true,
+        "headline": "Delhi High Court declines to order takedown of Netflix documentary on Sukesh Chandrashekhar",
+        "what_happened": "The Delhi High Court declined to issue an order to take down the Netflix documentary titled 'Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story', which was released on the platform on December 18.",
+        "why_it_matters": "The legal plea sought the removal of the documentary concerning a high-profile undertrial, raising important questions regarding balancing the right to a fair trial, privacy, and freedom of expression in media and streaming content.",
+        "impact": "The documentary will remain available for streaming on Netflix as the legal challenge failed to secure an interim takedown order from the High Court.",
+        "event_time_ist": "26 Dec 2026, 20:47 IST",
+        "published_ist": "26 Dec 2026, 20:47 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece"
-          },
-          {
             "source": "Hindustan Times India",
-            "url": "https://www.hindustantimes.com/india-news/rajasthan-govts-digital-services-returning-to-normal-officials-on-websites-shutdown-amid-cyber-threat-101798300810620.html"
+            "url": "https://www.hindustantimes.com/india-news/delhi-hc-declines-to-order-takedown-of-netflix-documentary-on-sukesh-chandrashekhar-101798298222390.html"
           }
         ],
         "validation_notes": []
@@ -432,26 +427,70 @@
         "story_ref": "C-2",
         "section": "C",
         "candidate_ids": [
-          "c0083"
+          "c0126"
         ],
-        "priority": "P2",
+        "priority": "P1",
         "tags": [],
-        "headline": "Jailed MP Amritpal Singh Permitted by Court to Attend Parliament Winter Session",
-        "what_happened": "A local court in Punjab allowed jailed Khadoor Sahib Member of Parliament Amritpal Singh to attend the remainder of Parliament’s Winter Session from December 28 to 30. The court directed the state government to escort him under police guard from Assam's Dibrugarh Central Jail to Parliament House, where custody will be handed over to parliamentary security.",
-        "why_it_matters": "The ruling addresses the constitutional rights of an elected representative in custody to participate in legislative proceedings. It establishes specific logistical and security arrangements for an inmate-MP to discharge parliamentary duties.",
-        "impact": "Mr. Amritpal will attend House proceedings under heavy police and parliamentary escort during the specified dates, with all travel and security expenses borne by the applicant as mandated by the court order.",
-        "event_time_ist": "26 Dec 2026, 23:00 IST",
-        "published_ist": "27 Dec 2026, 00:24 IST",
-        "corroborated": true,
+        "headline": "Railways Amendment Bill proposes fines of ₹3,000 for stone-pelting and ₹2,000 for linen theft",
+        "what_happened": "Railway Minister Ashwini Vaishnaw detailed provisions of the Railways Amendment Bill, which introduces strict penalties including a ₹3,000 fine for stone-pelting at trains and a ₹2,000 fine for stealing railway property like linen.",
+        "why_it_matters": "Stone-pelting poses severe safety hazards to train operations and passenger lives, while theft of onboard amenities degrades public transport infrastructure. Legislating specific fines aims to strengthen deterrence against these offences.",
+        "impact": "The proposed legislative changes seek to enhance passenger security and protect railway property from vandalism and petty theft once enacted into law. [Single source / unverified]",
+        "event_time_ist": "26 Dec 2026, 18:20 IST",
+        "published_ist": "26 Dec 2026, 18:20 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
-          },
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-101798289431468.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-3",
+        "section": "C",
+        "candidate_ids": [
+          "c0106"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Amritsar court permits jailed MP Amritpal Singh to attend Parliament session",
+        "what_happened": "A court in Amritsar granted permission to jailed Member of Parliament Amritpal Singh to attend the upcoming parliamentary session from December 28 to 30, subject to conditions that travel and related expenses are borne by the applicant.",
+        "why_it_matters": "The judicial order balances the rights of an elected representative to participate in legislative proceedings while incarcerated, ensuring representation for his constituency during Parliament's sittings.",
+        "impact": "Amritpal Singh will be temporarily escorted from custody to attend Parliament under security, fulfilling his parliamentary duties during the specified dates.",
+        "event_time_ist": "26 Dec 2026, 22:42 IST",
+        "published_ist": "26 Dec 2026, 22:42 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
           {
             "source": "Hindustan Times India",
             "url": "https://www.hindustantimes.com/india-news/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-dec-2830-101798304877561.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-4",
+        "section": "C",
+        "candidate_ids": [
+          "c0110"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Rajasthan government websites recover after ransomware cyber attack attempt",
+        "what_happened": "State officials reported that official Rajasthan government websites and digital services are returning to normal operation following a targeted ransomware cyber attack attempt that occurred on Thursday.",
+        "why_it_matters": "State government portals handle critical citizen services and administrative data. Defending against ransomware attacks is vital for maintaining the continuity of public digital infrastructure and data security.",
+        "impact": "IT departments successfully mitigated the cyber threat, restoring normal access to government services for citizens after a temporary precautionary shutdown.",
+        "event_time_ist": "26 Dec 2026, 21:33 IST",
+        "published_ist": "26 Dec 2026, 21:33 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/rajasthan-govts-digital-services-returning-to-normal-officials-on-websites-shutdown-amid-cyber-threat-101798300810620.html"
           }
         ],
         "validation_notes": []
@@ -462,22 +501,22 @@
         "story_ref": "D-1",
         "section": "D",
         "candidate_ids": [
-          "c0148"
+          "c0169"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Coastal Fishermen Seek Government Rehabilitation on Tsunami Remembrance Day",
-        "what_happened": "On Tsunami Remembrance Day, coastal fishermen communities from Tiruvallur to Chengalpattu petitioned Chief Minister C. Joseph Vijay for comprehensive rebuilding support, recalling lives, lands, and homes lost during the 2004 disaster and subsequent years.",
-        "why_it_matters": "The appeal underscores lingering historical grievances and delayed rehabilitation promises for vulnerable coastal populations who demand that traditional livelihood rights be respected alongside developmental projects.",
-        "impact": "Puts pressure on the state administration to expedite long-pending housing and welfare commitments for vulnerable fishing hamlets located along the coastline.",
-        "event_time_ist": "26 Dec 2026, 21:37 IST",
-        "published_ist": "26 Dec 2026, 21:37 IST",
+        "headline": "Tamil Nadu Government Hospitals Receive 22% of Organs but Contribute Under 5% of Donations",
+        "what_happened": "Data reveals that while Tamil Nadu government hospitals receive 22% of available organs, they contribute under 5% of total deceased-donor organ donations, facilitating only 9 out of 193 donations in 2026.",
+        "why_it_matters": "This stark imbalance highlights a heavy reliance on private healthcare institutions for organ harvesting, despite government hospitals being major recipients in the state's transplant network.",
+        "impact": "It underscores the need for enhanced infrastructure, training, and awareness campaigns within public medical facilities to actively identify and manage potential brain-dead donors.",
+        "event_time_ist": "27 Dec 2026, 05:50 IST",
+        "published_ist": "27 Dec 2026, 05:50 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/chennai/fishermen-seek-cms-help-to-rebuild-communities-that-have-lost-lives-lands-and-homes-over-the-years/article71859898.ece"
+            "source": "Times of India Chennai",
+            "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-govt-hosps-receive-22-of-organs-contribute-under-5-of-donations/articleshow/137070035.cms"
           }
         ],
         "validation_notes": []
@@ -486,22 +525,22 @@
         "story_ref": "D-2",
         "section": "D",
         "candidate_ids": [
-          "c0149"
+          "c0150"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Weavers Demand Clarity Over Saree Procurement for Annan Seer Scheme",
-        "what_happened": "Powerloom weavers in western districts have demanded an explanation from the Tamil Nadu government regarding why sarees for the Annan Seer scheme were awarded to a private supplier rather than being procured through Cooptex or directly from cooperative societies.",
-        "why_it_matters": "Local weaver associations argue that utilizing Cooptex or directly procuring from state cooperative societies would help clear massive accumulated stocks of silk sarees and support struggling local weaver communities.",
-        "impact": "Highlights procurement transparency concerns and financial pressures faced by traditional textile workers across western Tamil Nadu cooperative sectors.",
-        "event_time_ist": "26 Dec 2026, 21:11 IST",
-        "published_ist": "26 Dec 2026, 21:11 IST",
+        "headline": "Sacred Texts Missing from Kumarakottam Murugan Temple Walls After Renovation",
+        "what_happened": "Devotees of the Kumarakottam Subramaniya Swamy Temple in Kancheepuram expressed shock after discovering that sacred texts, including Kanda Sashti Kavacham, carved on the outer walls, were painted over during recent renovation works.",
+        "why_it_matters": "The temple, managed by the Hindu Religious and Charitable Endowments Department, holds significant spiritual and cultural value, drawing criticism from devotees over the erasure of inscribed religious verses.",
+        "impact": "The incident has sparked local protests and demands from worshippers for the restoration of the inscribed sacred texts on the temple walls.",
+        "event_time_ist": "26 Dec 2026, 21:41 IST",
+        "published_ist": "26 Dec 2026, 21:41 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/Coimbatore/weavers-seek-clarity-on-govt-decision-on-saree-procurement-for-annan-seer-scheme/article71859467.ece"
+            "url": "https://www.thehindu.com/news/cities/chennai/sacred-texts-go-missing-from-kumarakottam-murugan-temple-walls/article71859804.ece"
           }
         ],
         "validation_notes": []
@@ -510,22 +549,22 @@
         "story_ref": "D-3",
         "section": "D",
         "candidate_ids": [
-          "c0151"
+          "c0153"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Surging Cotton Waste Prices Force Open-End Spinning Mills to Suspend Production",
-        "what_happened": "The price of cotton waste comber noil has surged sharply from ₹123 to ₹135 per kilogram within a month, forcing multiple open-end spinning mills across the region to suspend their manufacturing operations.",
-        "why_it_matters": "Raw material inflation directly impacts the operational viability of small and medium spinning mills, threatening regional employment and industrial output in the textile sector.",
-        "impact": "Leads to production halts and financial stress for industrial units dependent on affordable cotton waste, calling for potential policy interventions or market stabilization.",
-        "event_time_ist": "26 Dec 2026, 20:50 IST",
-        "published_ist": "26 Dec 2026, 20:50 IST",
+        "headline": "Cuddalore Collector Reviews Crop Damage Assessment Amid Deficient Rainfall",
+        "what_happened": "Cuddalore Collector Sibi Adhithya Senthil Kumar chaired a review meeting to oversee ongoing crop damage assessments following deficient rainfall and drought conditions, directing officials to survey every affected land parcel.",
+        "why_it_matters": "With agricultural livelihoods dependent on accurate damage reporting for relief eligibility, the administration is pushing for a transparent, 100% field survey without delays.",
+        "impact": "Farmers across Cuddalore district await the completion of the survey to ensure appropriate drought relief compensation is disbursed by the government.",
+        "event_time_ist": "26 Dec 2026, 21:00 IST",
+        "published_ist": "26 Dec 2026, 21:00 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/cuddalore-collector-reviews-crop-damage-assessment/article71858434.ece"
           }
         ],
         "validation_notes": []
@@ -534,94 +573,22 @@
         "story_ref": "D-4",
         "section": "D",
         "candidate_ids": [
-          "c0153"
-        ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Congress Leader Criticizes DMK and BJP Over Cauvery and Mekedatu Issues",
-        "what_happened": "Tamil Nadu Congress Committee President B. Manickam Tagore led a demonstration in Thanjavur accusing both the DMK and BJP of betraying state interests on the Cauvery dispute, and demanded the National Board for Wildlife withdraw investigation permissions for Karnataka's Mekedatu dam project.",
-        "why_it_matters": "Interstate water disputes remain a politically sensitive and emotionally charged issue in Tamil Nadu, with opposition parties frequently leveraging central and neighboring state actions for political accountability.",
-        "impact": "Amplifies political friction surrounding interstate river sharing agreements and tests cross-party consensus on safeguarding agricultural irrigation rights in the Cauvery delta.",
-        "event_time_ist": "26 Dec 2026, 19:21 IST",
-        "published_ist": "26 Dec 2026, 19:21 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/dmk-and-bjp-have-betrayed-tn-interests-in-cauvery-issue-alleges-manickam-tagore/article71859067.ece"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "D-5",
-        "section": "D",
-        "candidate_ids": [
-          "c0160"
-        ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Gulf of Mannar Marine National Park Recognized Among India's Best-Managed Reserves",
-        "what_happened": "A Wildlife Institute of India (WII) assessment ranked the Gulf of Mannar Marine National Park among the country's best-managed marine protected areas, while explicitly flagging ongoing ecological threats such as coral bleaching, siltation, and destructive fishing practices.",
-        "why_it_matters": "The recognition highlights conservation successes while providing official scientific warnings about the vulnerability of critical marine biodiversity hotspots to climate change and human interference.",
-        "impact": "Reinforces the need for stringent ecological monitoring and sustainable resource management by forestry and fisheries departments in vulnerable coastal zones.",
-        "event_time_ist": "26 Dec 2026, 16:42 IST",
-        "published_ist": "26 Dec 2026, 16:42 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/gulf-of-mannar-marine-national-park-among-indias-best-managed-marine-protected-areas/article71858850.ece"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "D-6",
-        "section": "D",
-        "candidate_ids": [
-          "c0159"
+          "c0148"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Coimbatore Murder Case: Severed Head of IT Employee Recovered from Lake",
-        "what_happened": "Tamil Nadu police retrieved the severed head of a deceased IT employee from Valankulam Lake in Coimbatore based on information disclosed over the phone by the prime suspect, Sanjay, following his arrest in Goa.",
-        "why_it_matters": "The grim recovery represents a crucial breakthrough in a violent crime investigation that has drawn significant public attention across the state's urban tech corridor.",
-        "impact": "Facilitates forensic evidence collection to strengthen the murder prosecution against the apprehended suspect.",
-        "event_time_ist": "26 Dec 2026, 17:53 IST",
-        "published_ist": "26 Dec 2026, 17:53 IST",
+        "headline": "Shrinking Scope in IT Recruitment Impacts Tamil Nadu Engineering Campuses",
+        "what_happened": "Campus hiring by information technology firms has slowed significantly across Tamil Nadu colleges as artificial intelligence reshapes workforce needs and career paths shift toward entrepreneurship and emerging sectors.",
+        "why_it_matters": "While top-tier engineering institutions continue to draw recruiters, mid-tier and smaller colleges in the state are bearing the brunt of the placement slowdown.",
+        "impact": "Graduating students face heightened competition and a narrowing scope for traditional campus placements, prompting a reevaluation of skill sets and career strategies.",
+        "event_time_ist": "26 Dec 2026, 22:36 IST",
+        "published_ist": "26 Dec 2026, 22:36 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-murder-case-severed-head-of-it-employee-retrieved-from-valankulam-lake/article71858757.ece"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "D-7",
-        "section": "D",
-        "candidate_ids": [
-          "c0162"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "U.S. National Arrested in Visa Case Escapes Custody, Recaptured in Cuddalore",
-        "what_happened": "A U.S. national named Everylove, who had allegedly entered India illegally through Nepal in 2025 and was previously arrested in Dhanushkodi, managed to escape police custody before being successfully recaptured by law enforcement personnel in Cuddalore district.",
-        "why_it_matters": "The incident raises security and procedural concerns regarding the handling of foreign detainees in legal custody across the state.",
-        "impact": "Triggers internal administrative review within local police ranks regarding prisoner transport and custody protocols.",
-        "event_time_ist": "26 Dec 2026, 16:19 IST",
-        "published_ist": "26 Dec 2026, 16:19 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-visa-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece"
           }
         ],
         "validation_notes": []
@@ -632,78 +599,21 @@
         "story_ref": "E-1",
         "section": "E",
         "candidate_ids": [
-          "c0221"
+          "c0249"
         ],
         "priority": "P1",
         "tags": [
           "MARKET-MOVING"
         ],
-        "headline": "India's Forex Reserves Decline as Gold Holdings Drop",
-        "what_happened": "India's forex reserves fell to $700.87 billion, driven down by a $2.1 billion decline in gold holdings that outweighed gains in foreign currency assets.",
-        "why_it_matters": "Changes in foreign exchange reserves and gold valuations reflect shifts in RBI reserve management and global bullion prices, influencing domestic monetary stability and foreign exchange dynamics.",
-        "impact": "A negative market implication for domestic currency liquidity and bullion reserves, affecting the Reserve Bank of India and overall macroeconomic indicators. [Single source / unverified]",
-        "event_time_ist": "26 Dec 2026, 21:51 IST",
-        "published_ist": "26 Dec 2026, 21:51 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "E-2",
-        "section": "E",
-        "candidate_ids": [
-          "c0229"
-        ],
-        "priority": "P1",
-        "tags": [
-          "MARKET-MOVING"
-        ],
-        "headline": "Reliance Industries Plans Majority Stake Acquisition in Hathway",
-        "what_happened": "Reliance Industries plans to acquire a 52.86% stake in Hathway Cable and Datacom through an inter-se transfer of up to 93.57 crore shares from three promoter-group entities.",
-        "why_it_matters": "Consolidating majority ownership in a major broadband and cable provider allows Reliance to further strengthen its footprint in digital, media, and telecom infrastructure.",
-        "impact": "A positive market implication for Hathway Cable and Datacom and Reliance Industries, driving corporate restructuring within the telecom and media sector. [Single source / unverified]",
-        "event_time_ist": "26 Dec 2026, 16:51 IST",
-        "published_ist": "26 Dec 2026, 16:51 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "E-3",
-        "section": "E",
-        "candidate_ids": [
-          "c0233",
-          "c0246"
-        ],
-        "priority": "P1",
-        "tags": [
-          "MARKET-MOVING"
-        ],
-        "headline": "Dalal Street Closes Truncated Week Lower as Nifty Breaches Consolidation Range",
-        "what_happened": "The Nifty index lost 448 points over the truncated week, breaching its four-week consolidation range of 25,500–26,000 and closing below its 20 DMA near its weekly low at 25,280.40, while the India VIX fell 5.45% to 12.66.",
-        "why_it_matters": "Persistent resistance near record highs limited market gains, and breaking below crucial consolidation bands raises short-term downside risks towards the 25,000 support level.",
-        "impact": "A negative market implication for the Nifty 50 and broader Indian equity indices, reflecting cautious near-term bias among market participants.",
+        "headline": "Dalal Street Week Ahead: Nifty Loses 448 Points as Resistance Caps Gains",
+        "what_happened": "During the truncated week, the Nifty index fell 448 points, closing near its weekly low due to persistent resistance near record highs. Meanwhile, the India VIX dropped 5.45 percent to 12.66. Analysts have identified index resistance between 25,750 and 26,000, with support positioned around 25,000.",
+        "why_it_matters": "The decline indicates persistent selling pressure and profit-booking near record highs, which could dictate trading momentum in the final week of 2026. A drop below the crucial 25,000 support level could trigger deeper index corrections.",
+        "impact": "Negative market implication for the Nifty 50 and broader Indian equities as caution prevails. [Single source / unverified]",
         "event_time_ist": "26 Dec 2026, 15:07 IST",
-        "published_ist": "26 Dec 2026, 12:27 IST",
-        "corroborated": true,
+        "published_ist": "26 Dec 2026, 15:07 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
-          {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
-          },
           {
             "source": "Economic Times Markets",
             "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms"
@@ -712,25 +622,75 @@
         "validation_notes": []
       },
       {
-        "story_ref": "E-4",
+        "story_ref": "E-2",
         "section": "E",
         "candidate_ids": [
-          "c0234"
+          "c0255"
+        ],
+        "priority": "P1",
+        "tags": [
+          "MARKET-MOVING"
+        ],
+        "headline": "Emerging Markets and Currencies Rally Following US-China Trade Truce Extension",
+        "what_happened": "Emerging-market stocks and currencies advanced after the extension of the US-China trade truce reduced global commerce concerns. MSCI's emerging-market index gained 1%, while Taiwan's shares rose 2% on technology strength. Additionally, the Chinese yuan reached its highest level since July 2022.",
+        "why_it_matters": "The extension of the trade truce alleviates supply chain fears and bolsters international risk appetite, supporting emerging market inflows and currency stability across Asia.",
+        "impact": "Positive market implication for emerging-market equities, Asian currencies, and global trade sentiment. [Single source / unverified]",
+        "event_time_ist": "26 Dec 2026, 08:38 IST",
+        "published_ist": "26 Dec 2026, 08:38 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Economic Times Markets",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "E-3",
+        "section": "E",
+        "candidate_ids": [
+          "c0254"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Karur Vysya Bank Restores DLite Mobile Banking App After Brief Suspension",
-        "what_happened": "Karur Vysya Bank temporarily suspended and subsequently restored its DLite mobile banking app following suspicious IP activity, blocking the identified IPs and confirming no material impact on banking operations.",
-        "why_it_matters": "Quick containment of cyber threats and prompt restoration of digital services protects customer trust and ensures continuity in retail banking operations.",
-        "impact": "A neutral to positive market implication for Karur Vysya Bank, averting operational disruption and regulatory concerns regarding digital banking security.",
-        "event_time_ist": "26 Dec 2026, 11:35 IST",
-        "published_ist": "26 Dec 2026, 11:35 IST",
+        "headline": "Adani Group Outperforms Tata and Reliance in 2026 Market Valuations",
+        "what_happened": "The Adani Group recorded a market value increase of nearly ₹1.4 lakh crore, driven by fresh institutional investments and aggressive corporate acquisitions, outpacing both the Tata and Reliance groups during 2026.",
+        "why_it_matters": "This shift highlights changing capital allocation trends and investor confidence toward infrastructure and conglomerate plays within Indian markets over the course of the year.",
+        "impact": "Positive market implication for Adani Group stocks and associated infrastructure sectors.",
+        "event_time_ist": "26 Dec 2026, 09:50 IST",
+        "published_ist": "26 Dec 2026, 09:50 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Economic Times Markets",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "E-4",
+        "section": "E",
+        "candidate_ids": [
+          "c0225"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Stylam Industries Revises Stock Split Record Date to January 2027",
+        "what_happened": "Stylam Industries announced a stock split dividing each ₹5 face-value share into five ₹1 shares, with the record date revised to January 8, 2027. The stock previously closed at ₹3,225.70 and is backed by Abakkus portfolio holdings.",
+        "why_it_matters": "Stock splits alter the nominal share price and liquidity profile, making shares more accessible to retail investors while keeping overall market capitalization unchanged.",
+        "impact": "Neutral to positive market implication for Stylam Industries liquidity and retail participation.",
+        "event_time_ist": "26 Dec 2026, 19:32 IST",
+        "published_ist": "26 Dec 2026, 19:32 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html"
+            "url": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html"
           }
         ],
         "validation_notes": []
@@ -739,22 +699,22 @@
         "story_ref": "E-5",
         "section": "E",
         "candidate_ids": [
-          "c0243"
+          "c0240"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Primary Markets Cushions Indian Equities Against Heavy FPI Outflows",
-        "what_happened": "While Foreign Portfolio Investors sold a net ₹2 trillion worth of shares on stock exchanges through December 24, they simultaneously invested ₹93,882 crore through the primary market and other routes.",
-        "why_it_matters": "Primary market investments and domestic primary issuances have served as a significant cushion, absorbing persistent foreign institutional selling pressure on Indian stock exchanges.",
-        "impact": "A neutral market implication for Indian capital markets, highlighting the stabilizing role of primary issuances and domestic liquidity against FPI outflows.",
-        "event_time_ist": "26 Dec 2026, 06:00 IST",
-        "published_ist": "26 Dec 2026, 06:00 IST",
+        "headline": "Five New IPOs and Nine Listings Slated for Upcoming Week",
+        "what_happened": "Five upcoming initial public offerings are scheduled to open for subscription between December 28, 2026, and January 1, 2027. This lineup includes three mainboard offerings: Oswal Cables, Shriram Food Industries, and Transline Technologies.",
+        "why_it_matters": "A busy primary market calendar absorbs domestic liquidity and provides fresh investment opportunities across diverse industry segments as the calendar year draws to a close.",
+        "impact": "Neutral to positive implication for primary market investors and participating companies.",
+        "event_time_ist": "26 Dec 2026, 10:32 IST",
+        "published_ist": "26 Dec 2026, 10:32 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html"
+            "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html"
           }
         ],
         "validation_notes": []
@@ -765,22 +725,23 @@
         "story_ref": "F-1",
         "section": "F",
         "candidate_ids": [
-          "c0254"
+          "c0263",
+          "c0272"
         ],
-        "priority": "P1",
+        "priority": "P2",
         "tags": [],
-        "headline": "AI assists in producing a claimed proof for the generalized Riemann hypothesis",
-        "what_happened": "Mathematician Levent Alpöge used an AI model to generate a claimed proof for the generalized Riemann hypothesis, outputting more than 17 million lines of code. Experts suggest the math is likely correct, but humans do not yet fully understand the generated proof.",
-        "why_it_matters": "The Riemann hypothesis is one of the most famous unsolved problems in mathematics. Using AI to generate complex proofs represents a monumental shift in how advanced mathematical research may be conducted in the future.",
-        "impact": "This breakthrough signals a new era of AI-assisted mathematical discovery, though mathematicians face the unprecedented challenge of verifying and comprehending machine-generated proofs that span millions of lines. [Single source / unverified]",
-        "event_time_ist": "20 Nov 2026, 00:00 IST",
-        "published_ist": "26 Dec 2026, 23:17 IST",
+        "headline": "Cricketer Jafer Chohan to undergo surgery for facial fracture after outfield collision",
+        "what_happened": "Legspinner Jafer Chohan suffered a facial fracture following a severe outfield collision with teammate Lachlan Shaw during a match against the Brisbane Heat. Chohan had to be taken from the field in an ambulance and is scheduled to undergo immediate surgery.",
+        "why_it_matters": "The incident highlights the inherent physical risks and high-impact nature of modern T20 cricket fielding, drawing significant concern from players and officials alike regarding player safety during intense boundary chases.",
+        "impact": "Chohan will face an indefinite spell on the sidelines for recovery and rehabilitation, dealing a substantial blow to his team's bowling lineup for the remainder of the tournament.",
+        "event_time_ist": "27 Dec 2026, 06:09 IST",
+        "published_ist": "27 Dec 2026, 06:09 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ScienceDaily Top Science",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -789,22 +750,22 @@
         "story_ref": "F-2",
         "section": "F",
         "candidate_ids": [
-          "c0255"
+          "c0264"
         ],
-        "priority": "P1",
+        "priority": "P3",
         "tags": [],
-        "headline": "Machine learning stool test detects 90 percent of colorectal cancer cases",
-        "what_happened": "Scientists developed a machine learning tool that analyzes gut bacteria differences in stool samples to detect colorectal cancer with 90 percent accuracy. This method offers a non-invasive screening alternative.",
-        "why_it_matters": "Colorectal cancer is a major global health burden, and early detection drastically improves survival rates. Invasive procedures like colonoscopies often deter patients, making accessible stool tests a vital screening tool.",
-        "impact": "If widely validated and adopted, this test could significantly lower screening barriers, encouraging earlier detection and reducing mortality rates without requiring immediate invasive procedures. [Single source / unverified]",
-        "event_time_ist": "26 Dec 2026, 19:24 IST",
-        "published_ist": "26 Dec 2026, 19:24 IST",
+        "headline": "Melbourne Stars secure upset victory against Perth Scorchers behind Craig Overton's catch",
+        "what_happened": "The Melbourne Stars claimed an upset victory against the Perth Scorchers in the west, aided by standout batting performances and a remarkable boundary catch taken by Craig Overton against his former team.",
+        "why_it_matters": "Upset victories in competitive domestic T20 leagues frequently shake up tournament standings, altering playoff trajectories and demonstrating the depth and unpredictability of modern franchise cricket.",
+        "impact": "The win boosts the Melbourne Stars' momentum and confidence moving forward in the tournament, while forcing the Perth Scorchers to regroup after a surprising defeat on home turf.",
+        "event_time_ist": "27 Dec 2026, 03:49 IST",
+        "published_ist": "27 Dec 2026, 03:49 IST",
         "corroborated": false,
-        "evidence_stage": "early research",
+        "evidence_stage": null,
         "links": [
           {
-            "source": "ScienceDaily Top Science",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568406.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -813,22 +774,22 @@
         "story_ref": "F-3",
         "section": "F",
         "candidate_ids": [
-          "c0262"
+          "c0270"
         ],
-        "priority": "P2",
+        "priority": "P3",
         "tags": [],
-        "headline": "Shafali Verma and Richa Ghosh power India to series opening win",
-        "what_happened": "India secured a 1-0 lead in the series against South Africa after restricting them to 157 for 9, anchored by a two-wicket haul from Renuka Singh and strong batting performances from Shafali Verma and Richa Ghosh.",
-        "why_it_matters": "The match serves as critical preparation for the upcoming Champions Trophy, allowing the Indian women's team to test combinations and execute strategies under competitive pressure.",
-        "impact": "Solid performances from young core players build momentum and confidence for the squad as they fine-tune their gameplay ahead of major international tournaments.",
-        "event_time_ist": "27 Dec 2026, 01:20 IST",
-        "published_ist": "27 Dec 2026, 01:20 IST",
+        "headline": "ECB chief Richard Gould labels Pakistan Super League spending unsustainable",
+        "what_happened": "England and Wales Cricket Board chief Richard Gould publicly stated that current spending levels in the Pakistan Super League are not sustainable, explaining the board's strict policy regarding withholding no-objection certificates for contracted English players.",
+        "why_it_matters": "This highlights ongoing tensions between international board calendars, franchise league economics, and player workload management in professional cricket.",
+        "impact": "It could influence future policy decisions regarding player availability for global T20 leagues and ignite broader debates about financial sustainability within franchise cricket ecosystems.",
+        "event_time_ist": "26 Dec 2026, 21:28 IST",
+        "published_ist": "26 Dec 2026, 21:28 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568395.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -837,22 +798,23 @@
         "story_ref": "F-4",
         "section": "F",
         "candidate_ids": [
-          "c0256"
+          "c0268",
+          "c0273"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Arctic sea ice conceals rich and unexpected marine ecosystems",
-        "what_happened": "Recent scientific findings reveal that Arctic sea ice harbors a bustling ecosystem of tiny marine animals capable of surviving months of darkness, acting as a critical winter refuge and nursery.",
-        "why_it_matters": "Previously viewed as largely lifeless during harsh winters, the ice sheet's ecological importance was vastly underestimated, shifting scientific understanding of polar marine food webs.",
-        "impact": "This discovery highlights yet another ecological risk posed by melting polar ice due to climate change, emphasizing the need to protect polar habitats currently threatened by warming temperatures.",
-        "event_time_ist": "26 Dec 2026, 11:59 IST",
-        "published_ist": "26 Dec 2026, 11:59 IST",
+        "headline": "England make strong start against South Africa despite Temba Bavuma's resistance",
+        "what_happened": "South Africa chose to bat first but stumbled to 247 all out, despite a resilient knock of 84 runs from captain Temba Bavuma. Bowler Ollie Robinson set a strong tone for England, who made a solid start in response.",
+        "why_it_matters": "Early dominance in a Test match sets the psychological tone for the entire series, and navigating a swinging ball on a tricky pitch is a crucial test for touring batting lineups.",
+        "impact": "England's bowlers put their team in a commanding position to dictate terms in the match, putting pressure on South Africa's bowling attack to respond quickly.",
+        "event_time_ist": "26 Dec 2026, 21:48 IST",
+        "published_ist": "26 Dec 2026, 21:48 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ScienceDaily Top Science",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -861,70 +823,22 @@
         "story_ref": "F-5",
         "section": "F",
         "candidate_ids": [
-          "c0261"
+          "c0271"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [],
-        "headline": "Kyle Jamieson returns to Test cricket following long injury layoff",
-        "what_happened": "New Zealand fast bowler Kyle Jamieson made a triumphant return to Test cricket in 2026 after spending two years sidelined due to a rare back condition, earning praise for his resilience.",
-        "why_it_matters": "Jamieson's recovery marks the successful overcoming of a career-threatening injury that required extensive medical and physical rehabilitation over multiple seasons.",
-        "impact": "His return bolsters New Zealand's pace attack and serves as an inspiring milestone for athletes dealing with severe, uncommon skeletal injuries.",
-        "event_time_ist": "27 Dec 2026, 03:48 IST",
-        "published_ist": "27 Dec 2026, 03:48 IST",
+        "headline": "India chase historic 29th annual win as Sri Lanka look to fix power game",
+        "what_happened": "As Sri Lanka attempts to address deficiencies in their power-hitting game, the Indian cricket team is chasing an unprecedented 29th international win across formats in a single calendar year to finish off the season.",
+        "why_it_matters": "Achieving 29 wins in a single calendar year would set a historic milestone for any Full Member cricket team, underscoring sustained excellence across formats.",
+        "impact": "A clean sweep would cement an extraordinary year of dominance for Indian cricket, while highlighting structural rebuilding necessities for Sri Lankan cricket.",
+        "event_time_ist": "26 Dec 2026, 19:32 IST",
+        "published_ist": "26 Dec 2026, 19:32 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "F-6",
-        "section": "F",
-        "candidate_ids": [
-          "c0263"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Joe Root cleared by scans following boundary fielding mishap",
-        "what_happened": "England cricket captain Joe Root received the all-clear following medical scans after colliding with a metal pin used to anchor a boundary sponge during a fielding drill.",
-        "why_it_matters": "Player safety concerns were immediately raised regarding pitchside equipment hazards following the impact, prompting swift medical evaluation to ensure no structural damage occurred.",
-        "impact": "Root avoided injury, allowing him to continue participating in the series without disruption, while drawing attention to stadium safety standards.",
-        "event_time_ist": "26 Dec 2026, 21:59 IST",
-        "published_ist": "26 Dec 2026, 21:59 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "F-7",
-        "section": "F",
-        "candidate_ids": [
-          "c0265"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Richa Ghosh reaches milestone of 100 T20Is for India",
-        "what_happened": "Wicketkeeper-batter Richa Ghosh became the second-youngest Indian woman to feature in 100 T20 Internationals during the series opener against South Africa in Benoni.",
-        "why_it_matters": "Reaching a century of international appearances at a young age underscores Ghosh's consistency, durability, and integral role in India's limited-overs lineup.",
-        "impact": "Her milestone adds experience to the national team's core setup, solidifying her status as a vital pillar for Indian women's cricket moving forward.",
-        "event_time_ist": "26 Dec 2026, 21:37 IST",
-        "published_ist": "26 Dec 2026, 21:37 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -933,23 +847,23 @@
   },
   "what_to_watch": {
     "developments": [
-      "Monitor the recovery and restoration timeline of the Rajasthan Government portals following the prolonged ransomware outages.",
-      "Track developments regarding Reliance Industries' planned majority stake acquisition in Hathway.",
-      "Observe ongoing foreign institutional investor outflows and the offsetting role of primary market investments on Indian stock exchanges."
+      "Monitor whether the Nifty holds its crucial 25,000 support level or experiences deeper index corrections amid profit-booking.",
+      "Observe the situation in Beirut as Hezbollah supporters continue road blocks and flight suspensions following the Israeli strike.",
+      "Track upcoming primary market activity as five new IPOs and nine listings are slated for the week."
     ],
     "scheduled_events": [],
-    "market_watch": "In previous Indian closes, the Nifty 50 dropped 0.96% to 25,280.4, the Sensex fell 0.95% to 82,179.2, and Bank Nifty edged down 0.02% to 62,977.1. Globally, the S&P 500 rose 0.71% to 7,430.93 and the Nasdaq gained 0.63% to 25,187.15, while Brent Crude traded at 90.8 USD/bbl and Gold stood at 3,646.7 USD/oz. The Nikkei 225 and India 10Y Yield data feeds remain unavailable (null).",
+    "market_watch": "Indian indices closed lower previously, with the NIFTY 50 down 0.96% at 25,280.4 and the SENSEX down 0.95% at 82,179.2, while Bank Nifty remained relatively flat at 62,977.1 (-0.02%). Globally, the S&P 500 rose 0.71% to 7,430.93 and Nasdaq gained 0.63% to 25,187.15, alongside Brent Crude at USD 90.8/bbl and USD/INR at 92.93; Nikkei 225 and India 10Y Yield data remain unavailable.",
     "uncertainties": [
-      "Verification of the authenticity and peer-review status of the claimed AI-assisted proof for the generalized Riemann hypothesis.",
-      "Full extent of data compromise and operational impact stemming from the ransomware attack on Rajasthan government portals.",
-      "Verification of financial and operational terms surrounding Reliance Industries' proposed majority acquisition in Hathway."
+      "Unverified reports regarding falling shrapnel from an intercepted Houthi missile killing two women in Riyadh.",
+      "Unverified reports regarding the months-long cyber compromise affecting Australian e-commerce portals under Electrolux and related brands.",
+      "Unverified details concerning the ongoing diplomatic and institutional compromises involving the OSCE."
     ]
   },
   "feed_health": {
     "ok": [
       {
         "name": "BBC World",
-        "items": 16
+        "items": 17
       },
       {
         "name": "Al Jazeera",
@@ -961,7 +875,7 @@
       },
       {
         "name": "DW Top Stories",
-        "items": 19
+        "items": 20
       },
       {
         "name": "The Hindu National",
@@ -977,7 +891,7 @@
       },
       {
         "name": "The Hindu Tamil Nadu",
-        "items": 23
+        "items": 24
       },
       {
         "name": "Times of India Chennai",
@@ -1025,7 +939,7 @@
       },
       {
         "name": "ESPN Cricinfo",
-        "items": 13
+        "items": 14
       }
     ],
     "failed": [
