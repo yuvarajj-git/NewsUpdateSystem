@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-27T01:30:00Z</updated>
+  <updated>2026-12-28T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Two women killed in Riyadh by intercepted Houthi missile debris</title>
-    <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#B-1</id>
-    <updated>2026-12-27T01:30:00Z</updated>
-    <summary>The death of two women in Riyadh from intercepted Houthi missile debris marks the first reported fatality in the Saudi capital since October, underscoring civilian vulnerabilities to cross-border strikes.</summary>
+    <title>[P0] India&#x27;s Primary Market Sets Record with Rs 1.97 Lakh Crore Raised Through 138 IPOs in 2026</title>
+    <link href="https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-28.html#E-1</id>
+    <updated>2026-12-28T01:30:00Z</updated>
+    <summary>This record mobilization highlights robust domestic and foreign investor participation in Indian public equities despite broader macroeconomic pressures. Furthermore, a substantial pipeline worth Rs 3.56 lakh crore is lined up for 2027.</summary>
   </entry>
   <entry>
-    <title>[P1] Israel conducts heavy airstrikes in Lebanon&#x27;s Bekaa Valley after killing senior Hezbollah commander</title>
-    <link href="https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#B-2</id>
-    <updated>2026-12-27T01:30:00Z</updated>
-    <summary>The assassination of a senior Hezbollah commander followed by heavy Israeli airstrikes in Lebanon&#x27;s Bekaa Valley significantly escalates regional cross-border hostilities.</summary>
+    <title>[P0] Tamil Nadu Declares 24 Districts Drought-Hit Following Monsoon Deficit</title>
+    <link href="https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-28.html#D-1</id>
+    <updated>2026-12-28T01:30:00Z</updated>
+    <summary>The Northeast monsoon deficit of minus 29% directly threatens crop yields and rural livelihoods across more than half Tamil Nadu&#x27;s districts, requiring immediate financial intervention from the administration.</summary>
   </entry>
   <entry>
-    <title>[P1] Vedanta Aluminium sets record date for share buyback of up to ₹3,400 crore</title>
-    <link href="https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#E-1</id>
-    <updated>2026-12-27T01:30:00Z</updated>
-    <summary>Vedanta Aluminium&#x27;s share buyback of up to ₹3,400 crore returns surplus cash and signals strong management confidence, heavily influencing near-term trading dynamics around the record date.</summary>
+    <title>[P1] Ousted Bangladesh Prime Minister Sheikh Hasina arrives at border for planned return</title>
+    <link href="https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-28.html#B-3</id>
+    <updated>2026-12-28T01:30:00Z</updated>
+    <summary>The development marks Hasina&#x27;s first public appearance since fleeing to India and immediately heightens political tensions and security concerns within Bangladesh.</summary>
   </entry>
   <entry>
-    <title>[P2] Olectra Greentech subsidiary secures ₹800-crore order for 700 electric buses</title>
-    <link href="https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#E-2</id>
-    <updated>2026-12-27T01:30:00Z</updated>
-    <summary>Olectra Greentech&#x27;s subsidiary securing an ₹800-crore order for 700 electric buses provides strong multi-year revenue visibility within the expanding domestic EV market.</summary>
+    <title>[P1] US President Trump rejects AI chip export limits bill but allows passage</title>
+    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-28.html#B-2</id>
+    <updated>2026-12-28T01:30:00Z</updated>
+    <summary>The legislation directly impacts global technology supply chains, semiconductor manufacturers, and geopolitical relations between the United States and China by attempting to tightly control advanced technology exports.</summary>
   </entry>
   <entry>
-    <title>[P1] VCK urges Tamil Nadu government to seek Supreme Court stay on Christian reservation verdict</title>
-    <link href="https://www.thehindu.com/news/national/tamil-nadu/thirumavalavan-urges-tn-govt-to-obtain-supreme-court-stay-on-verdict-withdrawing-reservation-for-converted-christians/article71861633.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-27.html#D-2</id>
-    <updated>2026-12-27T01:30:00Z</updated>
-    <summary>The VCK&#x27;s push for the Tamil Nadu government to seek a Supreme Court stay highlights deep political and legal friction concerning welfare and reservation benefits for converted groups.</summary>
+    <title>[P1] Serbia&#x27;s student-led movement declares presidential election victory</title>
+    <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-28.html#B-1</id>
+    <updated>2026-12-28T01:30:00Z</updated>
+    <summary>The vote marks a significant political shift in Serbia following months of student-led protests and the departure of long-standing nationalist leadership, directly affecting the country&#x27;s domestic political landscape and future governance.</summary>
   </entry>
 </feed>

@@ -1,53 +1,53 @@
 {
-  "date_ist": "2026-12-27",
-  "generated_at_ist": "27 Dec 2026, 20:13 IST",
-  "data_as_of_ist": "20:13 IST",
+  "date_ist": "2026-12-28",
+  "generated_at_ist": "28 Dec 2026, 12:22 IST",
+  "data_as_of_ist": "12:22 IST",
   "provider_used": "gemini",
   "fallback_banner": null,
   "market_data": {
-    "fetched_at_ist": "27 Dec 2026, 20:13 IST",
+    "fetched_at_ist": "28 Dec 2026, 12:22 IST",
     "note": "Indian indices reflect previous market close; missing feeds remain unavailable (null).",
     "indicators": {
       "nifty_50": {
         "label": "NIFTY 50",
-        "price": 25280.4,
-        "change_pct": -0.96,
-        "as_of": "2026-12-24",
+        "price": 25271.35,
+        "change_pct": -0.04,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "sensex": {
         "label": "SENSEX",
-        "price": 82179.2,
-        "change_pct": -0.95,
-        "as_of": "2026-12-24",
+        "price": 82291.51,
+        "change_pct": 0.14,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "bank_nifty": {
         "label": "Bank Nifty",
-        "price": 62977.1,
-        "change_pct": -0.02,
-        "as_of": "2026-12-24",
+        "price": 62911.8,
+        "change_pct": -0.1,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "usd_inr": {
         "label": "USD/INR",
-        "price": 92.93,
-        "change_pct": 0.09,
-        "as_of": "2026-12-27",
+        "price": 93.36,
+        "change_pct": 0.55,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "brent_crude": {
         "label": "Brent Crude (USD/bbl)",
-        "price": 87.94,
-        "change_pct": -2.99,
-        "as_of": "2026-12-24",
+        "price": 88.33,
+        "change_pct": -2.72,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "gold": {
         "label": "Gold (USD/oz)",
-        "price": 3651.5,
-        "change_pct": 0.91,
-        "as_of": "2026-12-24",
+        "price": 3620.7,
+        "change_pct": -0.71,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "sp_500": {
@@ -73,9 +73,9 @@
       },
       "hang_seng": {
         "label": "Hang Seng",
-        "price": 22697.41,
-        "change_pct": 0.46,
-        "as_of": "2026-12-24",
+        "price": 22421.51,
+        "change_pct": -1.22,
+        "as_of": "2026-12-28",
         "status": "ok"
       },
       "us_10y_yield": {
@@ -96,44 +96,44 @@
   },
   "top_5": [
     {
-      "story_ref": "B-1",
+      "story_ref": "E-1",
+      "priority": "P0",
+      "headline": "India's Primary Market Sets Record with Rs 1.97 Lakh Crore Raised Through 138 IPOs in 2026",
+      "why_it_matters": "This record mobilization highlights robust domestic and foreign investor participation in Indian public equities despite broader macroeconomic pressures. Furthermore, a substantial pipeline worth Rs 3.56 lakh crore is lined up for 2027.",
+      "primary_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+      "source": "Economic Times Markets"
+    },
+    {
+      "story_ref": "D-1",
+      "priority": "P0",
+      "headline": "Tamil Nadu Declares 24 Districts Drought-Hit Following Monsoon Deficit",
+      "why_it_matters": "The Northeast monsoon deficit of minus 29% directly threatens crop yields and rural livelihoods across more than half Tamil Nadu's districts, requiring immediate financial intervention from the administration.",
+      "primary_url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+      "source": "The Hindu Tamil Nadu"
+    },
+    {
+      "story_ref": "B-3",
       "priority": "P1",
-      "headline": "Two women killed in Riyadh by intercepted Houthi missile debris",
-      "why_it_matters": "The death of two women in Riyadh from intercepted Houthi missile debris marks the first reported fatality in the Saudi capital since October, underscoring civilian vulnerabilities to cross-border strikes.",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World"
+      "headline": "Ousted Bangladesh Prime Minister Sheikh Hasina arrives at border for planned return",
+      "why_it_matters": "The development marks Hasina's first public appearance since fleeing to India and immediately heightens political tensions and security concerns within Bangladesh.",
+      "primary_url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
+      "source": "DW Top Stories"
     },
     {
       "story_ref": "B-2",
       "priority": "P1",
-      "headline": "Israel conducts heavy airstrikes in Lebanon's Bekaa Valley after killing senior Hezbollah commander",
-      "why_it_matters": "The assassination of a senior Hezbollah commander followed by heavy Israeli airstrikes in Lebanon's Bekaa Valley significantly escalates regional cross-border hostilities.",
-      "primary_url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "source": "Al Jazeera"
+      "headline": "US President Trump rejects AI chip export limits bill but allows passage",
+      "why_it_matters": "The legislation directly impacts global technology supply chains, semiconductor manufacturers, and geopolitical relations between the United States and China by attempting to tightly control advanced technology exports.",
+      "primary_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
     },
     {
-      "story_ref": "E-1",
+      "story_ref": "B-1",
       "priority": "P1",
-      "headline": "Vedanta Aluminium sets record date for share buyback of up to ₹3,400 crore",
-      "why_it_matters": "Vedanta Aluminium's share buyback of up to ₹3,400 crore returns surplus cash and signals strong management confidence, heavily influencing near-term trading dynamics around the record date.",
-      "primary_url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html",
-      "source": "Livemint Markets"
-    },
-    {
-      "story_ref": "E-2",
-      "priority": "P2",
-      "headline": "Olectra Greentech subsidiary secures ₹800-crore order for 700 electric buses",
-      "why_it_matters": "Olectra Greentech's subsidiary securing an ₹800-crore order for 700 electric buses provides strong multi-year revenue visibility within the expanding domestic EV market.",
-      "primary_url": "https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html",
-      "source": "Livemint Markets"
-    },
-    {
-      "story_ref": "D-2",
-      "priority": "P1",
-      "headline": "VCK urges Tamil Nadu government to seek Supreme Court stay on Christian reservation verdict",
-      "why_it_matters": "The VCK's push for the Tamil Nadu government to seek a Supreme Court stay highlights deep political and legal friction concerning welfare and reservation benefits for converted groups.",
-      "primary_url": "https://www.thehindu.com/news/national/tamil-nadu/thirumavalavan-urges-tn-govt-to-obtain-supreme-court-stay-on-verdict-withdrawing-reservation-for-converted-christians/article71861633.ece",
-      "source": "The Hindu Tamil Nadu"
+      "headline": "Serbia's student-led movement declares presidential election victory",
+      "why_it_matters": "The vote marks a significant political shift in Serbia following months of student-led protests and the departure of long-standing nationalist leadership, directly affecting the country's domestic political landscape and future governance.",
+      "primary_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
     }
   ],
   "sections": {
@@ -143,28 +143,28 @@
         "section": "B",
         "candidate_ids": [
           "c0004",
-          "c0036"
+          "c0028"
         ],
         "priority": "P1",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Two women killed in Riyadh by intercepted Houthi missile debris",
-        "what_happened": "Falling shrapnel from an intercepted missile launched by the Houthi movement killed two women—one Egyptian and one Syrian—and injured 24 others in Riyadh, according to Saudi Arabia's civil defence agency. Yemeni government forces backed by a Saudi coalition subsequently launched air raids on Houthi targets.",
-        "why_it_matters": "This marks the first reported death in the Saudi capital since October linked to the conflict with the Iran-backed Yemeni group, highlighting the ongoing vulnerability of civilian infrastructure to cross-border missile strikes.",
-        "impact": "Civilian infrastructure in Riyadh suffered limited damage, while regional military hostilities intensified as Saudi-backed forces retaliated with air raids against Houthi targets across several provinces.",
-        "event_time_ist": "27 Dec 2026, 17:31 IST",
-        "published_ist": "27 Dec 2026, 17:31 IST",
+        "headline": "Serbia's student-led movement declares presidential election victory",
+        "what_happened": "Serbia's student-led movement declared victory in the presidential election, with preliminary results indicating their candidate, Radomir Saičić, secured between 83.7% and 86.6% of the vote. Turnout was recorded at 33.2%. The election followed the ouster of long-time nationalist leader Aleksandar Vučić in October's parliamentary vote.",
+        "why_it_matters": "The vote marks a significant political shift in Serbia following months of student-led protests and the departure of long-standing nationalist leadership, directly affecting the country's domestic political landscape and future governance.",
+        "impact": "Saičić has claimed victory and outlined goals for a better Serbia, though formal transitions and wider political repercussions remain ongoing as official results and reactions unfold.",
+        "event_time_ist": "28 Dec 2026, 06:07 IST",
+        "published_ist": "28 Dec 2026, 08:40 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
           }
         ],
         "validation_notes": []
@@ -173,95 +173,92 @@
         "story_ref": "B-2",
         "section": "B",
         "candidate_ids": [
-          "c0030",
-          "c0031",
-          "c0037",
+          "c0001",
           "c0057",
-          "c0061"
+          "c0031"
         ],
         "priority": "P1",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Israel conducts heavy airstrikes in Lebanon's Bekaa Valley after killing senior Hezbollah commander",
-        "what_happened": "Israel carried out a wave of airstrikes in eastern Lebanon's Bekaa Valley following an evacuation warning, shortly after an Israeli strike killed senior Hezbollah commander Hajj Abu Issa south of Beirut. Lebanese President Joseph Aoun condemned the attacks as a dangerous escalation.",
-        "why_it_matters": "The killing of the high-ranking Hezbollah commander under Prime Minister Gadi Eisenkot's administration and the subsequent bombardment of eastern Lebanon significantly escalate regional cross-border hostilities and deepen political uncertainty in Lebanon.",
-        "impact": "The strikes have caused widespread damage in Lebanon's Bekaa Valley, heightened fears of a broader military escalation, and prompted the temporary suspension of domestic protests.",
-        "event_time_ist": "27 Dec 2026, 11:47 IST",
-        "published_ist": "27 Dec 2026, 19:33 IST",
-        "corroborated": true,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-          },
-          {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "validation_notes": [
-          "Stripped OFFICIAL tag (non-official domain)"
-        ]
-      },
-      {
-        "story_ref": "B-3",
-        "section": "B",
-        "candidate_ids": [
-          "c0002",
-          "c0020",
-          "c0026",
-          "c0063"
-        ],
-        "priority": "P1",
-        "tags": [
-          "DEVELOPING"
-        ],
-        "headline": "US military moves near Cuba as diplomatic tensions and domestic warnings escalate",
-        "what_happened": "US Ambassador to the UN Mike Waltz described Cuba's regime as shaky and diplomatically isolated amid speculation over potential US military action. The US Navy warship USS Hershel 'Woody' Williams was tracked approaching the Cuban coast, and the US military moved tanker aircraft to Florida bases. Cuban President Miguel Díaz-Canel vowed that his country would not surrender.",
-        "why_it_matters": "Rising tensions have prompted domestic pushback, with US lawmakers warning the Trump administration against launching military action without congressional approval.",
-        "impact": "US amphibious training events are underway in the Caribbean near Guantanamo Bay, while Cuba remains defiant under heightened economic and military pressure.",
-        "event_time_ist": "27 Dec 2026, 14:03 IST",
-        "published_ist": "27 Dec 2026, 19:32 IST",
+        "headline": "US President Trump rejects AI chip export limits bill but allows passage",
+        "what_happened": "US President Donald Trump announced he will not sign the Export Controls Modernization Act, which was passed unanimously by Congress to restrict semiconductor and AI chip manufacturing equipment exports to China. Trump stated the bill is unnecessary and dangerous for US-China relations, but permitted it to pass without his signature.",
+        "why_it_matters": "The legislation directly impacts global technology supply chains, semiconductor manufacturers, and geopolitical relations between the United States and China by attempting to tightly control advanced technology exports.",
+        "impact": "The bill advances without presidential endorsement, though the practical enforcement and long-term implications for tech trade barriers are subject to ongoing political debate and implementation details.",
+        "event_time_ist": "28 Dec 2026, 05:39 IST",
+        "published_ist": "28 Dec 2026, 10:22 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "B-3",
+        "section": "B",
+        "candidate_ids": [
+          "c0058",
+          "c0033"
+        ],
+        "priority": "P1",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Ousted Bangladesh Prime Minister Sheikh Hasina arrives at border for planned return",
+        "what_happened": "Ousted former Bangladesh Prime Minister Sheikh Hasina arrived at the India-Bangladesh border in West Bengal after traveling from New Delhi for a planned return home. Her arrival coincided with deadly riots and clashes, including the death of a police officer, as the government vowed to arrest her.",
+        "why_it_matters": "The development marks Hasina's first public appearance since fleeing to India and immediately heightens political tensions and security concerns within Bangladesh.",
+        "impact": "Violent protests have escalated near the border and inside the country, creating immediate public safety challenges as authorities promise legal action upon her return.",
+        "event_time_ist": "28 Dec 2026, 05:00 IST",
+        "published_ist": "28 Dec 2026, 08:23 IST",
+        "corroborated": true,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf"
           },
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
           }
         ],
-        "validation_notes": [
-          "Stripped OFFICIAL tag (non-official domain)"
-        ]
+        "validation_notes": []
       },
       {
         "story_ref": "B-4",
         "section": "B",
         "candidate_ids": [
-          "c0042"
+          "c0002",
+          "c0021"
         ],
         "priority": "P2",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Thousands flee Sudan's Gallabat amid clashes near Ethiopian border",
-        "what_happened": "Heavy fighting between the Sudanese army and the Rapid Support Forces (RSF) near the border town of Gallabat forced 5,000 people to flee the town in a single day, according to the UN migration agency.",
-        "why_it_matters": "The sudden surge of displaced people highlights the unrelenting humanitarian toll of the ongoing civil conflict between Sudan's military factions as combat zones expand toward international borders.",
-        "impact": "Thousands of civilians face displacement and humanitarian hardship as basic infrastructure and security collapse in the border region.",
-        "event_time_ist": "27 Dec 2026, 13:53 IST",
-        "published_ist": "27 Dec 2026, 13:53 IST",
-        "corroborated": false,
+        "headline": "Singapore brings criminal charges against Megaspeed in Nvidia chip scandal",
+        "what_happened": "Singapore became the first jurisdiction to file criminal charges against Megaspeed, a technology firm implicated in an Nvidia chip smuggling scandal. The company was issued two anti-corruption law charges relating to the movement of Nvidia chips, following ongoing investigations into whether it violated export controls to ship hardware to China.",
+        "why_it_matters": "Megaspeed sits at the center of an international controversy involving high-end artificial intelligence hardware, alleged intelligence links, and US export restrictions.",
+        "impact": "Singaporean authorities have initiated formal legal proceedings against the firm, while parallel investigations by US authorities into the export violations continue.",
+        "event_time_ist": "28 Dec 2026, 09:06 IST",
+        "published_ist": "28 Dec 2026, 09:07 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+            "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -270,22 +267,29 @@
         "story_ref": "B-5",
         "section": "B",
         "candidate_ids": [
-          "c0050"
+          "c0005",
+          "c0043"
         ],
         "priority": "P2",
-        "tags": [],
-        "headline": "UK's Burnham pushes to unlock frozen Russian assets for Ukraine",
-        "what_happened": "UK leader Andy Burnham stated he will push European leaders to find a mechanism to provide Ukraine access to billions of pounds in frozen Russian assets. The proposal follows resumed Russian strikes on Kyiv after a 48-hour Christmas ceasefire.",
-        "why_it_matters": "Unlocking approximately £179bn of immobilised assets across the EU faces significant legal hurdles concerning risk liabilities for securities depositories like Euroclear, though proponents argue the funds could help end the war.",
-        "impact": "No legal breakthrough has yet occurred to transfer the funds, keeping the assets immobilized while diplomatic discussions continue.",
-        "event_time_ist": "27 Dec 2026, 18:14 IST",
-        "published_ist": "27 Dec 2026, 18:14 IST",
-        "corroborated": false,
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Concert organisers detained after 21 die in Cameroon stadium crowd crush",
+        "what_happened": "Authorities in Cameroon detained the organisers of a concert featuring French rapper Tiakola at the Ngoa-Ekelle military stadium in Yaoundé. A crowd crush at the venue's entrance resulted in 21 deaths and 31 injuries, driven by high spectator volume and tight security bottlenecks.",
+        "why_it_matters": "The tragedy highlights severe public safety and crowd management vulnerabilities at large-scale entertainment events in the region.",
+        "impact": "Organisers have been taken into custody for a formal investigation, while injured attendees remain in stable medical condition.",
+        "event_time_ist": "27 Dec 2026, 22:18 IST",
+        "published_ist": "28 Dec 2026, 06:43 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -294,27 +298,32 @@
         "story_ref": "B-6",
         "section": "B",
         "candidate_ids": [
-          "c0005"
+          "c0003",
+          "c0061"
         ],
         "priority": "P2",
-        "tags": [],
-        "headline": "El Niño-linked heatwave and floods kill over 20 people in Bolivia",
-        "what_happened": "Boluvian President Rodrigo Paz announced that an intense El Niño-linked heatwave in southern Bolivia's Tarija region caused 13 deaths as temperatures reached 40C. Concurrently, heavy rainfall in La Paz caused rivers to overflow, resulting in floods that killed nine people.",
-        "why_it_matters": "The simultaneous occurrence of extreme heatwaves and severe flooding underscores the varied and devastating weather extremes wrought by the current global El Niño phenomenon on vulnerable geographic regions.",
-        "impact": "A total of 22 fatalities have been officially reported across Bolivia, alongside widespread disruption to regional communities and infrastructure.",
-        "event_time_ist": "27 Dec 2026, 19:04 IST",
-        "published_ist": "27 Dec 2026, 19:04 IST",
-        "corroborated": false,
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Ukraine strikes Russia using domestically produced ballistic and cruise missiles",
+        "what_happened": "Ukrainian President Volodymyr Zelenskyy announced that Ukraine successfully executed a strike inside Russia using exclusively domestically built ballistic and cruise missile technology, achieving a primary defense production goal before the end of the year.",
+        "why_it_matters": "The milestone signifies a major advancement in Ukraine's domestic defense manufacturing capabilities, reducing reliance on foreign-supplied long-range ordnance.",
+        "impact": "The operational use of home-made ballistic missiles expands Ukraine's independent military strike options against targets within Russia.",
+        "event_time_ist": "27 Dec 2026, 23:08 IST",
+        "published_ist": "28 Dec 2026, 04:35 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "validation_notes": [
-          "Stripped OFFICIAL tag (non-official domain)"
-        ]
+        "validation_notes": []
       },
       {
         "story_ref": "B-7",
@@ -322,47 +331,254 @@
         "candidate_ids": [
           "c0041"
         ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Crowd crushes at Christmas charity events kill 39 in Nigeria",
-        "what_happened": "Crowd crushes at holiday charity distribution events in Nigeria resulted in the deaths of at least 39 people over a two-day period during Christmas celebrations.",
-        "why_it_matters": "The tragedy highlights severe economic hardship and vulnerabilities among low-income citizens seeking aid, occurring amid broader national challenges regarding inflation and governance under President Bola Tinubu's administration.",
-        "impact": "At least 39 lives were lost, prompting grief and drawing critical attention to crowd control and safety measures at public welfare distribution sites.",
-        "event_time_ist": "27 Dec 2026, 14:06 IST",
-        "published_ist": "27 Dec 2026, 14:06 IST",
+        "priority": "P3",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Sudan declares Ethiopia an aggressor state over border attacks",
+        "what_happened": "Sudan officially declared Ethiopia an aggressor state, accusing Ethiopian forces of launching cross-border attacks from their territory on December 25.",
+        "why_it_matters": "The diplomatic escalation threatens regional stability in the Horn of Africa, compounding existing internal conflicts and regional tensions.",
+        "impact": "Sudan's official designation signals a sharp deterioration in bilateral relations, though specific military consequences and diplomatic counter-measures remain developing.",
+        "event_time_ist": "28 Dec 2026, 00:57 IST",
+        "published_ist": "28 Dec 2026, 00:57 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "B-8",
+        "section": "B",
+        "candidate_ids": [
+          "c0056"
+        ],
+        "priority": "P3",
+        "tags": [
+          "DEVELOPING"
+        ],
+        "headline": "Indian banks face cyberattacks as Saraswat Bank and Axis Bank report incidents",
+        "what_happened": "India's banking sector encountered mounting cybersecurity issues after Saraswat Bank suspended its digital services following a cyber incident, and Axis Bank similarly reported a security breach.",
+        "why_it_matters": "The incidents highlight vulnerabilities in critical financial infrastructure, directly disrupting customer digital banking services.",
+        "impact": "Digital services at Saraswat Bank were temporarily halted for remediation, while cybersecurity audits and investigations across the affected institutions are ongoing.",
+        "event_time_ist": "28 Dec 2026, 10:32 IST",
+        "published_ist": "28 Dec 2026, 10:32 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "B-9",
+        "section": "B",
+        "candidate_ids": [
+          "c0020"
+        ],
+        "priority": "P3",
+        "tags": [],
+        "headline": "Japan executes two death-row inmates, including mass stabbing perpetrator",
+        "what_happened": "Japan executed two death-row inmates, including Satoshi Uematsu, who was convicted of killing 19 people in a 2016 mass stabbing rampage at a care home.",
+        "why_it_matters": "The executions enforce Japan's capital punishment laws in high-profile cases that previously shocked the nation.",
+        "impact": "The sentences were carried out according to judicial orders, closing legal proceedings for the convicted inmates.",
+        "event_time_ist": "28 Dec 2026, 09:11 IST",
+        "published_ist": "28 Dec 2026, 09:11 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss"
+          }
+        ],
+        "validation_notes": [
+          "Stripped OFFICIAL tag (non-official domain)"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "story_ref": "C-1",
+        "section": "C",
+        "candidate_ids": [
+          "c0071",
+          "c0103",
+          "c0118"
+        ],
+        "priority": "P1",
+        "tags": [],
+        "headline": "Parliamentary Proceedings Focus on Tribal Welfare and Land Rights Amid Opposition Protests",
+        "what_happened": "During the ongoing Winter Session of Parliament, both Houses engaged in discussions on tribal issues and welfare policies. The debates followed earlier opposition protests and disruptions regarding land allocation and policies affecting indigenous communities.",
+        "why_it_matters": "The debates address critical socio-economic and land rights concerns of Adivasi communities, reflecting heightened political friction between the ruling NDA government and the opposition over resource management.",
+        "impact": "Intensified legislative oversight on tribal policies could compel the central government to reassess welfare implementation and land transfer protocols in scheduled areas.",
+        "event_time_ist": "28 Dec 2026, 12:14 IST",
+        "published_ist": "28 Dec 2026, 12:14 IST",
+        "corroborated": true,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "The Hindu National",
+            "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+          },
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/parliament-session-live-updates-tribal-adivasi-issues-debate-bjp-congress-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-101798427753069.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-2",
+        "section": "C",
+        "candidate_ids": [
+          "c0097",
+          "c0099",
+          "c0113"
+        ],
+        "priority": "P1",
+        "tags": [],
+        "headline": "Border Security on High Alert as Former Bangladesh PM Sheikh Hasina Attempts Return",
+        "what_happened": "Security agencies arrested individuals in West Bengal over an alleged conspiracy related to former Bangladesh Prime Minister Sheikh Hasina's planned return via the Petrapole border, prompting travel advisories for Indian nationals.",
+        "why_it_matters": "The developments directly involve cross-border diplomatic sensitivities, bilateral extradition requests from Dhaka, and immediate security management along the India-Bangladesh international frontier.",
+        "impact": "Increased intelligence and security deployments along the border aim to mitigate potential cross-border unrest and maintain regional stability. [Single source / unverified]",
+        "event_time_ist": "28 Dec 2026, 11:16 IST",
+        "published_ist": "28 Dec 2026, 12:01 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-return-news-petrapole-benapole-india-bangladesh-awami-league-west-bengal-101798436580069.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-3",
+        "section": "C",
+        "candidate_ids": [
+          "c0111"
+        ],
+        "priority": "P1",
+        "tags": [],
+        "headline": "Supreme Court Rules Government Orders Cannot Justify Dropping Criminal Prosecution",
+        "what_happened": "The Supreme Court overturned an Allahabad High Court order from a 2005 murder case, ruling that a government directive alone is insufficient grounds to drop criminal prosecution without meaningful judicial scrutiny.",
+        "why_it_matters": "This ruling reinforces the judiciary's independent oversight regarding the withdrawal of criminal cases by executive authorities, upholding the separation of powers.",
+        "impact": "Lower courts will be required to exercise stricter legal scrutiny when evaluating state-backed requests to withdraw criminal charges. [Single source / unverified]",
+        "event_time_ist": "28 Dec 2026, 08:30 IST",
+        "published_ist": "28 Dec 2026, 08:30 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/government-diktat-no-ground-to-drop-criminal-prosecution-supreme-court-bins-allahabad-hc-order-101798426390461.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-4",
+        "section": "C",
+        "candidate_ids": [
+          "c0084"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Rescue Operations Enter 15th Day at West Bengal Coal Mine Following Blast",
+        "what_happened": "Rescue efforts at the blast-hit Chinakuri coal mine in West Bengal entered their 15th day, with multi-agency teams deploying additional pumps to drain accumulated water and reach trapped workers.",
+        "why_it_matters": "With approximately 20 workers feared trapped since the mid-December explosion, the operation remains a critical humanitarian and industrial safety priority.",
+        "impact": "Prolonged rescue challenges highlight the ongoing industrial hazards and safety compliance issues within deep underground coal mining operations.",
+        "event_time_ist": "28 Dec 2026, 11:22 IST",
+        "published_ist": "28 Dec 2026, 11:22 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "The Hindu National",
+            "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-5",
+        "section": "C",
+        "candidate_ids": [
+          "c0089"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Parliamentary Panel Urges Shorter Sentences for Tamil Nadu Fishermen in Sri Lanka",
+        "what_happened": "The Parliamentary Standing Committee on External Affairs recommended that the Ministry of External Affairs negotiate shorter jail terms and avoid vessel confiscations for Tamil Nadu fishermen apprehended near maritime boundaries.",
+        "why_it_matters": "The livelihood of coastal communities is severely impacted when cross-border maritime boundary crossings lead to long detentions and loss of fishing assets.",
+        "impact": "The recommendation aims to push bilateral diplomatic talks toward treating fisherman detentions strictly as humanitarian issues rather than routine criminal offenses.",
+        "event_time_ist": "28 Dec 2026, 10:41 IST",
+        "published_ist": "28 Dec 2026, 10:41 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "The Hindu National",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-6",
+        "section": "C",
+        "candidate_ids": [
+          "c0119"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Prime Minister Highlights Decade-Long Agricultural Growth in Final 2026 'Mann Ki Baat'",
+        "what_happened": "In the 141st episode of his monthly radio broadcast, Prime Minister Narendra Modi stated that India's agricultural sector grew at an average of 4.5% annually over the past decade.",
+        "why_it_matters": "The statistics serve as a central government benchmark for rural economic performance and long-term agricultural resilience since independence.",
+        "impact": "The data shapes national discourse on farm productivity and economic policy ahead of upcoming fiscal planning cycles.",
+        "event_time_ist": "28 Dec 2026, 07:06 IST",
+        "published_ist": "28 Dec 2026, 07:06 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/pm-modi-praises-india-s-growth-in-final-2026-mann-ki-baat-101798421460148.html"
           }
         ],
         "validation_notes": []
       }
     ],
-    "C": [],
     "D": [
       {
         "story_ref": "D-1",
         "section": "D",
         "candidate_ids": [
-          "c0147"
+          "c0155"
         ],
-        "priority": "P2",
+        "priority": "P0",
         "tags": [],
-        "headline": "Governor launches four new diabetes drugs and nationwide screening drive",
-        "what_happened": "Tamil Nadu Governor Rajendra Vishwanath Arlekar launched four diabetes drugs developed by a Chennai-based firm, Regenix Drugs Limited, including three insulin formulations and a GLP-1 drug approved by the Central Drugs Standard Control Organisation. He also initiated a nationwide door-to-door screening drive targeting one crore people over five years.",
-        "why_it_matters": "The introduction of locally developed formulations and large-scale public screening programs highlights the expanding role of regional pharmaceutical research in tackling chronic lifestyle diseases like type 2 diabetes.",
-        "impact": "Patients gain broader access to locally approved insulin and GLP-1 options, while the extensive door-to-door screening initiative aims at early diagnosis and timely management across multiple centers.",
-        "event_time_ist": "27 Dec 2026, 16:48 IST",
-        "published_ist": "27 Dec 2026, 16:48 IST",
+        "headline": "Tamil Nadu Declares 24 Districts Drought-Hit Following Monsoon Deficit",
+        "what_happened": "The Tamil Nadu government officially declared 24 out of 38 districts as drought-hit due to a significant deficit in the Northeast monsoon rainfall, which normally provides half of the state's annual precipitation. Chief Minister C. Joseph Vijay announced an initial allocation of ₹1,000 crore as relief for impacted farming communities across the affected northern, western, and central delta regions.",
+        "why_it_matters": "The Northeast monsoon is critical for agricultural activities and water resource replenishment in Tamil Nadu. A recorded deviation of minus 29% directly threatens crop yields and rural livelihoods across more than half the state's districts, requiring immediate financial intervention from the administration.",
+        "impact": "Farmers in the 24 notified districts will be eligible for state-administered relief funds to offset agricultural losses. Local administrations are expected to ramp up monitoring of drinking water supplies and agricultural support measures as dry conditions persist. [Single source / unverified]",
+        "event_time_ist": "22 Dec 2026",
+        "published_ist": "27 Dec 2026, 21:49 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/governor-launches-four-diabetes-drugs-nationwide-screening-drive/article71861688.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"
           }
         ],
         "validation_notes": []
@@ -371,22 +587,22 @@
         "story_ref": "D-2",
         "section": "D",
         "candidate_ids": [
-          "c0149"
+          "c0147"
         ],
         "priority": "P1",
         "tags": [],
-        "headline": "VCK urges Tamil Nadu government to seek Supreme Court stay on Christian reservation verdict",
-        "what_happened": "Viduthalai Chiruthaigal Katchi president Thol. Thirumavalavan urged the Tamil Nadu government to move the Supreme Court to obtain a stay on the Madurai Bench of the Madras High Court's verdict. The court order had quashed Backward Classes and Most Backward Classes reservation benefits for 10 communities that converted to Christianity.",
-        "why_it_matters": "The High Court ruling affects the legal and constitutional status of welfare and reservation benefits historically extended to specific converted groups, triggering sharp political reactions concerning secularism and social justice.",
-        "impact": "If the state government appeals and secures a legal stay, it could restore provisional reservation access for affected communities while the broader legal battle continues in higher courts. [Single source / unverified]",
-        "event_time_ist": "27 Dec 2026, 15:45 IST",
-        "published_ist": "27 Dec 2026, 15:45 IST",
+        "headline": "Detailed Project Reports Underway for Four Elevated Corridors in Chennai",
+        "what_happened": "Union Minister for Highways Nitin Gadkari informed the Rajya Sabha that detailed project reports are currently being prepared for four proposed National Highways Authority of India elevated corridors designed to decongest Chennai. The projects include routes from Maduravoyal to the Outer Ring Road, the Outer Ring Road junction to Sriperumbudur, Madhavaram to Sholavaram, and Urapakkam to Mahindra City, with individual segment costs ranging up to ₹3,185 crore.",
+        "why_it_matters": "Urban congestion is a major bottleneck for commercial and passenger traffic in the Chennai metropolitan area. These proposed elevated corridors form part of a broader infrastructure package of approximately ₹15,000 crore aimed at modernizing regional connectivity and freight movement.",
+        "impact": "Once finalized and constructed, these corridors are expected to streamline vehicular movement across major arterial routes into and out of Chennai, significantly reducing transit times for daily commuters and freight operators. [Single source / unverified]",
+        "event_time_ist": "27 Dec 2026",
+        "published_ist": "27 Dec 2026, 23:34 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/thirumavalavan-urges-tn-govt-to-obtain-supreme-court-stay-on-verdict-withdrawing-reservation-for-converted-christians/article71861633.ece"
+            "url": "https://www.thehindu.com/news/cities/chennai/dprs-being-prepared-for-four-elevated-corridors-in-chennai-gadkari/article71862717.ece"
           }
         ],
         "validation_notes": []
@@ -395,22 +611,22 @@
         "story_ref": "D-3",
         "section": "D",
         "candidate_ids": [
-          "c0152"
+          "c0145"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "AIADMK General Council adopts resolutions targeting government and reaffirming Palaniswami",
-        "what_happened": "The AIADMK General Council adopted 19 resolutions criticizing the ruling administration over law and order, rising prices, farmers' distress, and electricity board finances. The council also reaffirmed its full confidence in general secretary Edappadi K. Palaniswami and extended its internal organizational election deadline.",
-        "why_it_matters": "The meeting signals the principal opposition's strategy to consolidate its political standing and prepare its organizational structure ahead of upcoming electoral battles against rival parties.",
-        "impact": "Intensifies political friction and public debate regarding state governance, economic management, and utility tariffs in Tamil Nadu.",
-        "event_time_ist": "27 Dec 2026, 15:12 IST",
-        "published_ist": "27 Dec 2026, 15:12 IST",
+        "headline": "TN Government Orders Color Scheme Change for GCC Facility Following Objections",
+        "what_happened": "The Tamil Nadu government instructed the Greater Chennai Corporation to alter the color scheme of the Muthalvar Padaippagam facility in Tondiarpet within two days. Local councillors had raised objections during a council meeting, pointing out that the initial paintwork closely resembled the colors of the ruling Tamilaga Vettri Kazhagam.",
+        "why_it_matters": "Publicly funded civic amenities are subject to strict neutrality guidelines regarding political party aesthetics. The swift intervention by state authorities follows formal complaints raised by local ward committee representatives over administrative oversight.",
+        "impact": "The Greater Chennai Corporation will modify the exterior paint of the facility to remove any partisan resemblance before opening the public amenity for community use.",
+        "event_time_ist": "22 Dec 2026 to 28 Dec 2026",
+        "published_ist": "28 Dec 2026, 00:05 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-council-adopts-19-resolutions-targeting-tvk-government-reaffirms-faith-in-palaniswami/article71861628.ece"
+            "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece"
           }
         ],
         "validation_notes": []
@@ -419,22 +635,46 @@
         "story_ref": "D-4",
         "section": "D",
         "candidate_ids": [
-          "c0161"
+          "c0156"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [],
-        "headline": "Vellore residents and corporation collaborate for garbage-free streets",
-        "what_happened": "Residents and the municipal corporation in Vellore have joined hands to improve solid waste management across 60 wards spanning four zones, where approximately 240 tonnes of daily waste is generated.",
-        "why_it_matters": "Community-driven civic participation combined with municipal enforcement is critical for maintaining urban hygiene and streamlining daily waste collection in growing tier-2 towns.",
-        "impact": "Helps reduce localized littering, prevents unmanaged accumulation of organic and plastic refuse, and promotes cleaner residential environments across municipal zones.",
-        "event_time_ist": "26 Dec 2026, 22:25 IST",
-        "published_ist": "26 Dec 2026, 22:25 IST",
+        "headline": "Commuters Urge Southern Railway to Resume AC Suburban Trains with Lower Fares",
+        "what_happened": "Commuters and passenger associations have requested Southern Railway to restart air-conditioned suburban train services between Chennai Central and Arakkonam, but with substantially reduced ticket pricing. The trial service, initiated on October 23, was discontinued on December 24 due to very low patronage caused by high fares.",
+        "why_it_matters": "Daily wage earners, small traders, and private firm employees traveling between Arakkonam and Chennai found the ₹220 AC fare unaffordable compared to ₹20 for non-AC services. High pricing rendered the trial commercially unviable for regular office-goers.",
+        "impact": "If Southern Railway reviews its tariff structure, future operations could provide a viable air-conditioned commuting alternative for thousands of daily passengers along the busy suburban route.",
+        "event_time_ist": "24 Dec 2026 to 27 Dec 2026",
+        "published_ist": "27 Dec 2026, 21:15 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/residents-corporation-come-together-to-make-garbage-free-streets-in-vellore-town/article71859150.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/resume-ac-suburban-train-services-with-lower-fares-at-arakkonam-station-commuters-tell-southern-railway/article71862000.ece"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "D-5",
+        "section": "D",
+        "candidate_ids": [
+          "c0158"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Suspect in Coimbatore Techie Murder Brought Back from Goa",
+        "what_happened": "Police have brought back a suspect arrested in Goa in connection with the murder of a tech worker named Swathi in Coimbatore. Initial interrogation by law enforcement indicated that the suspect and the victim had a long-standing personal relationship, and the crime was allegedly committed following a misunderstanding using weapons brought from his home.",
+        "why_it_matters": "Violent crimes targeting tech professionals draw significant public and media attention regarding workplace safety, interpersonal disputes, and inter-state police tracking capabilities.",
+        "impact": "The extradition and custody of the suspect enable the local police to advance judicial proceedings and file formal charges in the ongoing murder investigation.",
+        "event_time_ist": "27 Dec 2026",
+        "published_ist": "27 Dec 2026, 19:05 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "The Hindu Tamil Nadu",
+            "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-techie-murder-police-bring-back-suspect-arrested-in-goa-updates/article71861295.ece"
           }
         ],
         "validation_notes": []
@@ -445,24 +685,24 @@
         "story_ref": "E-1",
         "section": "E",
         "candidate_ids": [
-          "c0237"
+          "c0246"
         ],
-        "priority": "P1",
+        "priority": "P0",
         "tags": [
           "MARKET-MOVING"
         ],
-        "headline": "Vedanta Aluminium sets record date for share buyback of up to ₹3,400 crore",
-        "what_happened": "Vedanta Aluminium announced a share buyback of up to 8 crore shares priced at ₹425 each, totaling up to ₹3,400 crore via the tender offer route. The record date is set for December 29, 2026, requiring investors to buy shares by December 28 to qualify.",
-        "why_it_matters": "Corporate buybacks at a premium return surplus cash to shareholders while signaling management's confidence in the company's financial position and underlying intrinsic value, directly impacting near-term trading volumes and share price dynamics around the record date.",
-        "impact": "Positive impact on Vedanta Aluminium shares and related equity holders through capital return, affecting the metals and mining segment. [Single source / unverified]",
-        "event_time_ist": "27 Dec 2026, 16:18 IST",
-        "published_ist": "27 Dec 2026, 16:18 IST",
+        "headline": "India's Primary Market Sets Record with Rs 1.97 Lakh Crore Raised Through 138 IPOs in 2026",
+        "what_happened": "India's primary capital market achieved a record milestone in 2026, successfully raising Rs 1.97 lakh crore across 138 initial public offerings. Major share contributions came from offerings like Jio Platforms and NSE, which accounted for Rs 52,782 crore. Average mainboard listing gains stood at 14.25 per cent.",
+        "why_it_matters": "This record mobilization highlights robust domestic and foreign investor participation in Indian public equities despite broader macroeconomic and equity winning-streak pressures. Furthermore, a substantial pipeline worth Rs 3.56 lakh crore is lined up for 2027.",
+        "impact": "Positive for Indian primary markets, capital market intermediaries, and upcoming issuers. [Single source / unverified]",
+        "event_time_ist": "28 Dec 2026, 11:17 IST",
+        "published_ist": "28 Dec 2026, 11:17 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html"
+            "source": "Economic Times Markets",
+            "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms"
           }
         ],
         "validation_notes": []
@@ -471,22 +711,24 @@
         "story_ref": "E-2",
         "section": "E",
         "candidate_ids": [
-          "c0238"
+          "c0225"
         ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Olectra Greentech subsidiary secures ₹800-crore order for 700 electric buses",
-        "what_happened": "Olectra Greentech secured a contract to supply 700 electric buses to the Bengaluru Metropolitan Transport Corporation through its subsidiary, Evey Trans. The approximately ₹800 crore order includes a 12-year maintenance agreement, with deliveries scheduled over 20 months.",
-        "why_it_matters": "Large institutional orders provide multi-year revenue visibility and validate the company's operational capacity within the expanding domestic electric vehicle and clean public transport infrastructure market.",
-        "impact": "Positive impact on Olectra Greentech and the electric vehicle manufacturing sector, despite the stock's broader 19% decline over 2026.",
-        "event_time_ist": "27 Dec 2026, 15:57 IST",
-        "published_ist": "27 Dec 2026, 15:57 IST",
+        "priority": "P1",
+        "tags": [
+          "MARKET-MOVING"
+        ],
+        "headline": "Ramky Infrastructure Shares Surge 14% on Subsidiary's ₹1,947 Crore Lucknow Project Agreement",
+        "what_happened": "Ramky Infrastructure shares experienced a strong rally, surging nearly 14% following an announcement that its subsidiary secured a ₹1,947 crore agreement to develop the UP Textile City across 1,000 acres in Lucknow.",
+        "why_it_matters": "The 50-year public-private partnership project is designed to host over 100 industrial units and create more than 25,000 jobs, providing significant revenue visibility and expansion for the company.",
+        "impact": "Positive for Ramky Infrastructure and related infrastructure sectors. [Single source / unverified]",
+        "event_time_ist": "28 Dec 2026, 11:17 IST",
+        "published_ist": "28 Dec 2026, 11:17 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html"
+            "url": "https://www.livemint.com/market/stock-market-news/ramky-infrastructure-share-price-jumps-14-on-project-win-buzz-what-technical-charts-signal-now-check-key-levels-11798435148303.html"
           }
         ],
         "validation_notes": []
@@ -495,22 +737,24 @@
         "story_ref": "E-3",
         "section": "E",
         "candidate_ids": [
-          "c0233"
+          "c0230"
         ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Eternal records over ₹500 crore net order value on Christmas across platforms",
-        "what_happened": "Eternal recorded a net order value exceeding ₹500 crore across its Blinkit, District, and Zomato platforms on Christmas Day, driven by more than one crore customers placing orders.",
-        "why_it_matters": "Spikes in festive season transactional volume serve as a leading indicator of consumer demand strength, platform engagement, and operational scalability for digital commerce and quick-delivery aggregators.",
-        "impact": "Positive implication for Eternal and consumer internet retail segments heading into year-end trading sessions.",
-        "event_time_ist": "27 Dec 2026, 17:51 IST",
-        "published_ist": "27 Dec 2026, 17:51 IST",
+        "priority": "P1",
+        "tags": [
+          "MARKET-MOVING"
+        ],
+        "headline": "OYO Parent Stock Jumps 11% to Fresh High, Extending Gains to 47% Above IPO Price",
+        "what_happened": "The parent company of OYO saw its share price jump nearly 11% to reach a record ₹18.88, extending total gains to approximately 47% above its initial public offering price.",
+        "why_it_matters": "Investor enthusiasm and buying momentum have been heavily supported by corporate plans to prepay at least ₹2,500 crore of borrowings using proceeds raised from its IPO, pending regulatory approvals.",
+        "impact": "Positive for OYO and sentiment surrounding recent major hospitality listings. [Single source / unverified]",
+        "event_time_ist": "28 Dec 2026, 10:16 IST",
+        "published_ist": "28 Dec 2026, 10:16 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html"
+            "url": "https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html"
           }
         ],
         "validation_notes": []
@@ -519,22 +763,24 @@
         "story_ref": "E-4",
         "section": "E",
         "candidate_ids": [
-          "c0235"
+          "c0226"
         ],
-        "priority": "P2",
-        "tags": [],
-        "headline": "Indian Oil Corporation sets record date for interim dividend of ₹3 per share",
-        "what_happened": "Indian Oil Corporation declared an interim dividend of ₹3 per share for the financial year 2026–27. December 30, 2026, has been established as the record date, with payments slated within 30 days of declaration.",
-        "why_it_matters": "Regular interim dividend distributions by Maharatna public sector undertakings offer steady cash flow yields to institutional and retail equity holders, heavily influencing valuation floors for oil marketing majors.",
-        "impact": "Neutral to positive for Indian Oil Corporation share price stability and income-focused investor segments within energy equities.",
-        "event_time_ist": "27 Dec 2026, 16:57 IST",
-        "published_ist": "27 Dec 2026, 16:57 IST",
+        "priority": "P1",
+        "tags": [
+          "MARKET-MOVING"
+        ],
+        "headline": "Olectra Greentech Secures ₹800 Crore Order for 700 Electric Buses from BMTC",
+        "what_happened": "Olectra Greentech shares surged over 8% after winning an institutional order valued at ₹800 crore to supply 700 electric buses to the Bangalore Metropolitan Transport Corporation (BMTC).",
+        "why_it_matters": "The massive commercial vehicle order provides tangible operational growth for the green transport firm, helping offset a nearly 15% decline in the stock's value earlier in the year.",
+        "impact": "Positive for Olectra Greentech and the electric vehicle manufacturing sector. [Single source / unverified]",
+        "event_time_ist": "28 Dec 2026, 10:42 IST",
+        "published_ist": "28 Dec 2026, 10:42 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html"
+            "url": "https://www.livemint.com/market/stock-market-news/olectra-greentech-share-price-surges-over-8-after-bagging-rs-800-cr-order-win-buy-sell-or-hold-key-levels-for-investors-11798430452612.html"
           }
         ],
         "validation_notes": []
@@ -543,22 +789,70 @@
         "story_ref": "E-5",
         "section": "E",
         "candidate_ids": [
-          "c0227"
+          "c0245"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "YES Bank board to evaluate preferential allotment fundraising proposal",
-        "what_happened": "YES Bank announced that its board of directors will convene on December 30, 2026, to consider a fundraising proposal involving preferential allotment of funds, following a more than 11 percent share price gain over the preceding month.",
-        "why_it_matters": "Capital-raising initiatives by private lenders directly alter equity dilution levels, capital adequacy ratios, and lending capacity, making upcoming board decisions critical for banking sector sentiment.",
-        "impact": "Neutral market implication for YES Bank and private banking equities pending specific pricing and allotment structure disclosures.",
-        "event_time_ist": "27 Dec 2026, 20:04 IST",
-        "published_ist": "27 Dec 2026, 20:04 IST",
+        "headline": "Indian Government Bonds Trade Mixed Amid Year-End Lull and Elevated Oil Prices",
+        "what_happened": "Indian government bonds witnessed subdued trading as year-end activity slowed down. The 2036 bond yield fell to 7.2616%, while traders forecasted a weekly range between 7.22% and 7.30%.",
+        "why_it_matters": "Appetite was constrained by oil prices staying above $90, a 3.3 trillion rupee banking liquidity deficit, and retail inflation figures for November breaching the central bank's tolerance limit at 6%.",
+        "impact": "Neutral to cautious for Indian fixed income assets and debt markets.",
+        "event_time_ist": "28 Dec 2026, 11:22 IST",
+        "published_ist": "28 Dec 2026, 11:22 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Economic Times Markets",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "E-6",
+        "section": "E",
+        "candidate_ids": [
+          "c0193"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "Reserve Bank of India Announces ₹23,000 Crore Treasury Bill Auction Schedule",
+        "what_happened": "The Reserve Bank of India announced an upcoming auction for Government of India Treasury Bills totaling ₹23,000 crore. The tranche includes ₹8,000 crore in 91-Day T-Bills, ₹8,000 crore in 182-Day T-Bills, and ₹7,000 crore in 364-Day T-Bills.",
+        "why_it_matters": "The auction scheduled for December 30, 2026, with settlement on December 31, 2026, forms part of regular government short-term debt management and liquidity absorption operations.",
+        "impact": "Neutral for short-term debt yields and banking system liquidity.",
+        "event_time_ist": "28 Dec 2026, 12:22 IST",
+        "published_ist": "28 Dec 2026, 12:22 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "RBI Press Releases",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "E-7",
+        "section": "E",
+        "candidate_ids": [
+          "c0233"
+        ],
+        "priority": "P2",
+        "tags": [],
+        "headline": "MCX Gold and Silver Prices Retreat as Global Sentiment and Dollar Index Shift",
+        "what_happened": "Precious metals traded lower on domestic exchanges, with the MCX gold rate declining nearly 1% to ₹1.24 lakh per 10 grams, and silver prices dropping 1.3% to ₹1.48 lakh per kilogram.",
+        "why_it_matters": "The drop in bullion followed international trends where gold dipped alongside equities due to a strengthening US dollar and shifting investor sentiment regarding Middle Eastern clashes and chip trade tensions.",
+        "impact": "Negative for domestic bullion assets and precious metal traders.",
+        "event_time_ist": "28 Dec 2026, 09:36 IST",
+        "published_ist": "28 Dec 2026, 09:36 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html"
+            "url": "https://www.livemint.com/market/commodities/mcx-gold-rate-today-falls-1-to-rs-1-24-lakh-10-grams-silver-price-at-rs-1-48-lakh-kg-check-support-resistance-levels-11798430169358.html"
           }
         ],
         "validation_notes": []
@@ -569,22 +863,22 @@
         "story_ref": "F-1",
         "section": "F",
         "candidate_ids": [
-          "c0267"
+          "c0275"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "India and Sri Lanka make crucial team changes in cricket encounter",
-        "what_happened": "During a cricket fixture against Sri Lanka, India brought in players Brar and Siraj, while Sri Lanka made two tactical adjustments by introducing Pathum Nissanka and seam-bowling allrounder Chamindu Wickramasinghe.",
-        "why_it_matters": "Squad rotations and tactical player selections are critical in international cricket series, directly influencing team balance, bowling depth, and overall match outcomes under competitive pressure.",
-        "impact": "The roster adjustments altered the dynamics of the match, testing the depth and adaptability of both national squads.",
-        "event_time_ist": "27 Dec 2026, 19:01 IST",
-        "published_ist": "27 Dec 2026, 19:01 IST",
+        "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "what_happened": "Astronauts Anil Menon and Joshua Kutryk successfully completed a grueling six-hour spacewalk outside the International Space Station to repair and replace a critical faulty coolant pump.",
+        "why_it_matters": "Maintaining the thermal control and life support systems of the orbital laboratory is vital for the continuous safety of the resident crew and the operational integrity of the station.",
+        "impact": "The successful maintenance work ensures that vital station equipment remains fully functional, avoiding potential system shutdowns and keeping ongoing scientific experiments running smoothly in low Earth orbit.",
+        "event_time_ist": "28 Dec 2026, 03:14 IST",
+        "published_ist": "28 Dec 2026, 03:14 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568539.html?ex_cid=OTC-RSS"
+            "source": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -593,22 +887,22 @@
         "story_ref": "F-2",
         "section": "F",
         "candidate_ids": [
-          "c0266"
+          "c0281"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Atkinson leads England lower-order resistance against South Africa",
-        "what_happened": "England's lower-middle order batted resiliently to rescue their innings after early breakthroughs by South African fast bowlers Kagiso Rabada and Anrich Nortje.",
-        "why_it_matters": "Test matches frequently swing on lower-order partnerships, which can transform a precarious batting collapse into a competitive total against a hostile pace attack.",
-        "impact": "The resilient partnership shifted momentum back toward equilibrium, keeping England competitive in the high-stakes test match.",
-        "event_time_ist": "27 Dec 2026, 19:35 IST",
-        "published_ist": "27 Dec 2026, 19:35 IST",
+        "headline": "India defeats Sri Lanka in a high-scoring thriller with 39 sixes",
+        "what_happened": "In a chaotic and explosive end to the year in Pune, India narrowly survived a massive sixer shower against Sri Lanka, sealing victory in a match featuring 501 total runs across just 40 overs.",
+        "why_it_matters": "Matches with such extreme boundary-hitting rates highlight the evolving aggressive strategies in modern limited-overs cricket, entertaining crowds while stretching bowling attacks to their absolute limits.",
+        "impact": "The narrow win gives India crucial momentum and closes out their calendar year fixtures with a memorable high-scoring spectacle, keeping fans thrilled by the sheer firepower of contemporary batting lineups.",
+        "event_time_ist": "28 Dec 2026, 09:03 IST",
+        "published_ist": "28 Dec 2026, 09:03 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -617,22 +911,22 @@
         "story_ref": "F-3",
         "section": "F",
         "candidate_ids": [
-          "c0270"
+          "c0279"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [],
-        "headline": "Sri Lanka rules out Chameera and Fernando ahead of final T20I against India",
-        "what_happened": "Sri Lanka Cricket confirmed that fast bowler Dushmantha Chameera and player Fernando have been ruled out of the final T20I against India due to left ankle pain and chronic lower back pain, respectively.",
-        "why_it_matters": "Player injuries disrupt team strategies and deprive squads of vital experience and frontline bowling options during crucial international series fixtures.",
-        "impact": "Sri Lanka was forced to rely on alternative squad members, altering their bowling attack configuration for the final match.",
-        "event_time_ist": "27 Dec 2026, 13:41 IST",
-        "published_ist": "27 Dec 2026, 13:41 IST",
+        "headline": "Exploring AI tools to tackle India's 50 million pending court cases",
+        "what_happened": "Government-funded and private start-ups in India are increasingly testing artificial intelligence tools to automate mountains of administrative paperwork and help clear a backlog of over 50 million pending cases.",
+        "why_it_matters": "India's overburdened judicial system faces immense delays, leaving millions of litigants waiting for justice and keeping a high percentage of prisoners awaiting trial behind bars indefinitely due to severe judge shortages.",
+        "impact": "Integrating automation could eventually streamline case management and reduce processing times, potentially offering a technological lifeline to an overwhelmed judicial framework and improving access to speedy justice.",
+        "event_time_ist": "28 Dec 2026, 05:50 IST",
+        "published_ist": "28 Dec 2026, 05:50 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568512.html?ex_cid=OTC-RSS"
+            "source": "BBC Technology",
+            "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -643,20 +937,20 @@
         "candidate_ids": [
           "c0265"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [],
-        "headline": "Historic Scottish primary school transformed following community buyout",
-        "what_happened": "The historic Johnston Primary School in Kirkcudbright, which originally served its community for over 160 years, was bought by locals for £1 and underwent a multi-million pound regeneration project.",
-        "why_it_matters": "Community asset transfers can rescue heritage buildings from dereliction, turning neglected civic architecture into functional hubs for local development and funding.",
-        "impact": "The project breathes new life into an iconic local landmark, providing a renewed community and funding space managed by the Kirkcudbright Development Trust.",
-        "event_time_ist": "27 Dec 2026, 14:52 IST",
-        "published_ist": "27 Dec 2026, 14:52 IST",
+        "headline": "Human skin inspires a novel fire-fighting and waterproof coating",
+        "what_happened": "Researchers have engineered a durable, spray-on protective coating inspired by the natural barrier properties of human skin, capable of repelling water and dramatically slowing down the growth of fires.",
+        "why_it_matters": "Conventional fire retardants can be toxic or less adaptable, whereas a flexible, multi-functional material modeled after biological tissue offers superior safety properties for delicate items.",
+        "impact": "This new biomimetic material could transform fire protection standards across industries, providing lightweight, durable flame retardation for ordinary textiles, corrugated cardboard packaging, and flexible electronics.",
+        "event_time_ist": "27 Dec 2026, 16:34 IST",
+        "published_ist": "27 Dec 2026, 16:34 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss"
+            "source": "ScienceDaily Top Science",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
           }
         ],
         "validation_notes": []
@@ -665,22 +959,22 @@
         "story_ref": "F-5",
         "section": "F",
         "candidate_ids": [
-          "c0269"
+          "c0287"
         ],
-        "priority": "P2",
+        "priority": "P3",
         "tags": [],
-        "headline": "Ravindra stars with four wickets to put New Zealand ahead against Australia",
-        "what_happened": "Allrounder Rachin Ravindra claimed 4 wickets for 14 runs at the Melbourne Cricket Ground (MCG), restricting Australia and putting New Zealand ahead on day two of the test.",
-        "why_it_matters": "Unconventional or part-time bowling options who deliver game-changing spells can dramatically alter the course of a major test match away from home.",
-        "impact": "Ravindra's unexpected bowling performance established a commanding position for New Zealand in the ongoing trans-Tasman series.",
-        "event_time_ist": "27 Dec 2026, 14:34 IST",
-        "published_ist": "27 Dec 2026, 14:34 IST",
+        "headline": "Uday Saharan breaks record for most sixes in a Vijay Hazare Trophy innings",
+        "what_happened": "Punjab captain Uday Saharan smashed a staggering 18 sixes during a brilliant knock of 196 runs off 107 balls against Goa, setting a new tournament record for maximum hits over the boundary.",
+        "why_it_matters": "",
+        "impact": "Saharan's record-breaking performance highlights his explosive capability as a leader and batsman, drawing strong attention from selectors and fans tracking premier domestic white-ball tournaments.",
+        "event_time_ist": "27 Dec 2026, 21:09 IST",
+        "published_ist": "27 Dec 2026, 21:09 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1568549.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -693,18 +987,18 @@
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Rise in rare bird sightings linked to changing climate patterns",
-        "what_happened": "Ornithological observations in the North East have recorded an increased frequency of rare bird species sightings, including egrets, waxwings, and spoonbills.",
-        "why_it_matters": "Shifts in animal distribution and migration ranges serve as visible ecological indicators of broader environmental and climate shifts affecting natural habitats.",
-        "impact": "These occurrences offer researchers further empirical data on how wildlife adapts and migrates in response to changing regional weather systems.",
-        "event_time_ist": "27 Dec 2026, 12:38 IST",
-        "published_ist": "27 Dec 2026, 12:38 IST",
+        "headline": "Low adoption of simple salt substitutes noted despite cardiovascular benefits",
+        "what_happened": "A public health review highlighted that despite clear cardiovascular benefits, the use of simple salt substitutes in place of regular table salt remains extremely low among adults.",
+        "why_it_matters": "Dietary sodium reduction is a cornerstone of preventing high blood pressure and related heart conditions, yet consumer dietary habits change very slowly without targeted awareness.",
+        "impact": "Increased promotion of accessible dietary swaps could significantly help millions of people better manage their blood pressure levels and lower long-term population-wide cardiovascular disease risks.",
+        "event_time_ist": "27 Dec 2026, 21:33 IST",
+        "published_ist": "27 Dec 2026, 21:33 IST",
         "corroborated": false,
-        "evidence_stage": null,
+        "evidence_stage": "established evidence",
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss"
+            "source": "ScienceDaily Top Science",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
           }
         ],
         "validation_notes": []
@@ -713,22 +1007,22 @@
         "story_ref": "F-7",
         "section": "F",
         "candidate_ids": [
-          "c0262"
+          "c0280"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "New Manx scheme proposes carbon credits for landowner conservation",
-        "what_happened": "Proposed environmental regulations on the Isle of Man outline a scheme allowing landowners to run nature restoration projects that generate sellable carbon credits for businesses.",
-        "why_it_matters": "Market-based conservation frameworks incentivize private landowners to invest in biodiversity and land restoration by creating direct financial returns through carbon offsetting.",
-        "impact": "The proposed rules could mobilize private sector capital toward local environmental restoration and habitat expansion efforts.",
-        "event_time_ist": "27 Dec 2026, 12:47 IST",
-        "published_ist": "27 Dec 2026, 12:47 IST",
+        "headline": "Mitchell and Blundell guide New Zealand into the lead on day three",
+        "what_happened": "Daryl Mitchell and Tom Blundell anchored New Zealand's batting lineup solidly through the second session on day three, adding an unbeaten partnership of 85 runs to secure a vital team lead.",
+        "why_it_matters": "Partnerships in Test cricket are essential for shifting momentum away from bowling attacks, requiring immense technical patience and discipline under pressure.",
+        "impact": "Their resilient stand ensures New Zealand builds a strong competitive position in the ongoing red-ball fixture, putting pressure on the opposing team heading into the later stages of the match.",
+        "event_time_ist": "28 Dec 2026, 10:05 IST",
+        "published_ist": "28 Dec 2026, 10:05 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -737,70 +1031,22 @@
         "story_ref": "F-8",
         "section": "F",
         "candidate_ids": [
-          "c0263"
+          "c0266"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Beaver family establishes new wetland habitat in Lincolnshire",
-        "what_happened": "A family of beavers, including a newborn kit, has constructed a wetland habitat in Lincolnshire aimed at natural landscape management.",
-        "why_it_matters": "Reintroducing keystone species like beavers helps restore natural water retention systems, which play a vital role in mitigating local flood risks and drought impacts.",
-        "impact": "The newly engineered wetland improves regional biodiversity and provides a natural buffer against extreme weather fluctuations in the area.",
-        "event_time_ist": "27 Dec 2026, 12:44 IST",
-        "published_ist": "27 Dec 2026, 12:44 IST",
+        "headline": "NASA highlights rare atmospheric optics creating complex lunar halos",
+        "what_happened": "NASA featured a striking astronomical photograph capturing complex atmospheric phenomena—including a lunar corona, a 22-degree halo, and moon dogs—formed by light interacting with falling ice crystals.",
+        "why_it_matters": "Explaining atmospheric optics helps the public appreciate how basic physical interactions like refraction and diffraction produce elaborate, beautiful patterns in the night sky.",
+        "impact": "Public features of rare optical displays inspire general interest in Earth science and meteorology, illustrating the intricate physics occurring within our upper atmosphere.",
+        "event_time_ist": "28 Dec 2026, 10:35 IST",
+        "published_ist": "28 Dec 2026, 10:35 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "F-9",
-        "section": "F",
-        "candidate_ids": [
-          "c0260"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Examining the impact of digital screen reduction on daily well-being",
-        "what_happened": "Public health discussions focus on heavy digital consumption, noting that many adults spend more than four hours online daily, prompting questions about lifestyle adjustments.",
-        "why_it_matters": "Excessive screen time is frequently correlated with sedentary habits and mental fatigue, prompting behavioral research into offline alternatives for improved quality of life.",
-        "impact": "Heightened awareness encourages individuals to reallocate daily leisure time toward physical activity and face-to-face social engagement.",
-        "event_time_ist": "27 Dec 2026, 12:08 IST",
-        "published_ist": "27 Dec 2026, 12:08 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "F-10",
-        "section": "F",
-        "candidate_ids": [
-          "c0261"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Severe US winter storm continues to disrupt holiday travel logistics",
-        "what_happened": "A severe winter storm that heavily impacted the United States Northeast over Christmas continued to cause widespread flight delays and cancellations into Saturday morning.",
-        "why_it_matters": "Extreme weather events during peak holiday periods expose vulnerabilities in transportation infrastructure, affecting millions of travelers and supply chains.",
-        "impact": "Airlines and transportation hubs faced extensive backlogs, stranding passengers and requiring prolonged logistical recovery operations.",
-        "event_time_ist": "26 Dec 2026, 20:42 IST",
-        "published_ist": "26 Dec 2026, 20:42 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            "source": "NASA Breaking News",
+            "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba"
           }
         ],
         "validation_notes": []
@@ -809,23 +1055,23 @@
   },
   "what_to_watch": {
     "developments": [
-      "Monitor geopolitical fallout and security responses following the fatal Houthi missile debris incident in Riyadh.",
-      "Observe cross-border military developments and political reactions following Israel's heavy airstrikes in Lebanon's Bekaa Valley.",
-      "Track corporate and market movements around Vedanta Aluminium's share buyback record date and YES Bank's preferential fundraising evaluation."
+      "Cross-border security management and diplomatic sensitivities as former Bangladesh PM Sheikh Hasina approaches the border for a planned return.",
+      "Implementation of the Reserve Bank of India's scheduled ₹23,000 crore Treasury Bill auction with settlement on December 31, 2026.",
+      "Ongoing rescue operations entering the 15th day at the West Bengal coal mine following the mid-December explosion."
     ],
     "scheduled_events": [],
-    "market_watch": "In previous closes, Indian benchmark indices finished lower, with the Nifty 50 dropping 0.96% to 25,280.4 and the Sensex declining 0.95% to 82,179.2, while Bank Nifty remained relatively flat at 62,977.1. Globally, US equities advanced with the S&P 500 up 0.71% to 7,430.93 and Nasdaq rising 0.63% to 25,187.15, whereas Brent Crude fell 2.99% to $87.94/bbl and Gold gained 0.91% to $3,651.5/oz. The Nikkei 225 and India 10Y Yield figures remain unavailable.",
+    "market_watch": "At the previous market close, Indian indices showed mixed movement with the Nifty 50 at 25271.35 (-0.04%), Sensex at 82291.51 (+0.14%), and Bank Nifty at 62911.8 (-0.1%), while USD/INR traded at 93.36 (+0.55%). Globally, S&P 500 closed at 7430.93 (+0.71%) and Nasdaq at 25187.15 (+0.63%), while Brent Crude stood at 88.33 USD/bbl (-2.72%) and Gold at 3620.7 USD/oz (-0.71%); Nikkei 225 and India 10Y Yield data are unavailable.",
     "uncertainties": [
-      "Verification of uncorroborated reports regarding the displacement scale in Sudan's Gallabat region.",
-      "Legal and regulatory risk hurdles regarding the UK's push to unlock immobilised Russian assets.",
-      "Unconfirmed details surrounding ongoing diplomatic and domestic military posture adjustments involving the US and Cuba."
+      "Verification of border developments and official security status concerning the former Bangladesh Prime Minister's return attempt.",
+      "Verification of cyberattack impact on Indian financial institutions following reported incidents at Saraswat Bank and Axis Bank.",
+      "Confirmation of the actual status and safety of workers trapped in the West Bengal coal mine rescue operation."
     ]
   },
   "feed_health": {
     "ok": [
       {
         "name": "BBC World",
-        "items": 19
+        "items": 16
       },
       {
         "name": "Al Jazeera",
@@ -833,11 +1079,11 @@
       },
       {
         "name": "The Guardian World",
-        "items": 10
+        "items": 14
       },
       {
         "name": "DW Top Stories",
-        "items": 19
+        "items": 14
       },
       {
         "name": "The Hindu National",
@@ -849,11 +1095,11 @@
       },
       {
         "name": "Scroll.in",
-        "items": 23
+        "items": 22
       },
       {
         "name": "The Hindu Tamil Nadu",
-        "items": 25
+        "items": 23
       },
       {
         "name": "Times of India Chennai",
@@ -873,7 +1119,7 @@
       },
       {
         "name": "Economic Times Markets",
-        "items": 4
+        "items": 19
       },
       {
         "name": "Moneycontrol Latest",
@@ -885,7 +1131,7 @@
       },
       {
         "name": "NASA Breaking News",
-        "items": 1
+        "items": 3
       },
       {
         "name": "WHO News",
@@ -893,15 +1139,15 @@
       },
       {
         "name": "BBC Science & Environment",
-        "items": 7
+        "items": 9
       },
       {
         "name": "BBC Technology",
-        "items": 0
+        "items": 2
       },
       {
         "name": "ESPN Cricinfo",
-        "items": 15
+        "items": 14
       }
     ],
     "failed": [
