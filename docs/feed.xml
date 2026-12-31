@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-30T01:30:00Z</updated>
+  <updated>2026-12-31T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P0] US faces international condemnation at UN Security Council over military strikes on Cuba</title>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-30.html#B-1</id>
-    <updated>2026-12-30T01:30:00Z</updated>
-    <summary>The military action and subsequent diplomatic fallout strain relations between Washington and traditional European allies, while escalating geopolitical tensions involving Latin America and the Middle East.</summary>
+    <title>[P1] Copper Stocks and MCX Futures Rally Following New US Tariffs</title>
+    <link href="https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#E-2</id>
+    <updated>2026-12-31T01:30:00Z</updated>
+    <summary>The imposition of new US trade tariffs directly alters international supply dynamics and pricing for industrial metals, prompting an immediate surge in domestic commodity futures and strong buying interest in metal producers.</summary>
   </entry>
   <entry>
-    <title>[P0] Tamil Nadu Declares Statewide Drought, Allocates Rs 6,000 Crore for Relief and Rural Employment</title>
-    <link href="https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-30.html#D-1</id>
-    <updated>2026-12-30T01:30:00Z</updated>
-    <summary>A statewide drought declaration triggers emergency financial flows, agricultural relief measures, and employment generation schemes that directly affect millions of rural households and farming communities struggling with water scarcity and crop loss.</summary>
+    <title>[P1] Yes Bank Shares Face Profit Booking Despite Strategic Investment Deal</title>
+    <link href="https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#E-1</id>
+    <updated>2026-12-31T01:30:00Z</updated>
+    <summary>Yes Bank shares faced profit booking after a strong recent run-up, even as a landmark majority-stake acquisition by a foreign banking group cleared the board, highlighting shifting sentiment around valuations and integration risks.</summary>
   </entry>
   <entry>
-    <title>[P1] Google confirms cutting-edge AI code and Gemini model data stolen in Christmas cyber-attack</title>
-    <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-30.html#B-2</id>
-    <updated>2026-12-30T01:30:00Z</updated>
-    <summary>The breach highlights ongoing cybersecurity vulnerabilities within major tech infrastructure, particularly surrounding proprietary artificial intelligence systems that represent significant commercial and strategic value.</summary>
+    <title>[P0] Ukraine-Russia new year ceasefire holds following major pre-truce strikes and prisoner exchange</title>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#B-2</id>
+    <updated>2026-12-31T01:30:00Z</updated>
+    <summary>Civilians and infrastructure in Ukraine face relentless hostilities, while diplomatic channels attempt fragile holiday halts amidst ongoing conflict despite a newly declared ceasefire holding following major pre-truce strikes.</summary>
   </entry>
   <entry>
-    <title>[P1] Lok Sabha passes anti-doping legislation with criminal penalties for substance suppliers</title>
-    <link href="https://www.hindustantimes.com/india-news/lok-sabha-passes-anti-doping-bill-adds-criminal-penalties-for-suppliers-101798598496692.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-30.html#C-1</id>
-    <updated>2026-12-30T01:30:00Z</updated>
-    <summary>This legislation strengthens India&#x27;s regulatory framework regarding sports integrity by moving beyond athlete penalties to prosecute the illicit supply chain. It aligns domestic standards with international anti-doping expectations.</summary>
+    <title>[P1] Tamil Nadu approaches Supreme Court challenging Madras High Court ruling on BC quota</title>
+    <link href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#D-5</id>
+    <updated>2026-12-31T01:30:00Z</updated>
+    <summary>Tamil Nadu approached the Supreme Court to challenge a Madras High Court ruling on backward classes reservation quotas, addressing a significant judicial rollback of state-level affirmative action.</summary>
   </entry>
   <entry>
-    <title>[P1] Laboratory Research Links Popular Sugar Substitute to Blood Vessel and Clotting Concerns</title>
-    <link href="https://www.sciencedaily.com/releases/2026/12/261220230338.htm"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-30.html#F-3</id>
-    <updated>2026-12-30T01:30:00Z</updated>
-    <summary>Erythritol is widely used as a low-calorie sweetener in many commercial foods and drinks. Understanding its physiological effects on cardiovascular pathways is critical for population-level dietary safety.</summary>
+    <title>[P2] Vedanta Shares Gain on Ambitious Medium-Term Financial Targets</title>
+    <link href="https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#E-4</id>
+    <updated>2026-12-31T01:30:00Z</updated>
+    <summary>Vedanta shares gained following the announcement of ambitious medium-term financial targets, signaling management&#x27;s intent to scale operations rapidly across its diversified metals and mining portfolio post-demerger.</summary>
   </entry>
 </feed>
