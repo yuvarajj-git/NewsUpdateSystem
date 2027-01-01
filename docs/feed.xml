@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2026-12-31T01:30:00Z</updated>
+  <updated>2027-01-01T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P1] Copper Stocks and MCX Futures Rally Following New US Tariffs</title>
-    <link href="https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#E-2</id>
-    <updated>2026-12-31T01:30:00Z</updated>
-    <summary>The imposition of new US trade tariffs directly alters international supply dynamics and pricing for industrial metals, prompting an immediate surge in domestic commodity futures and strong buying interest in metal producers.</summary>
+    <title>[P0] Deadly Avalanche in J&amp;K&#x27;s Gurez Valley Kills Dozens as Multi-Agency Rescue Operations Continue</title>
+    <link href="https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#C-1</id>
+    <updated>2027-01-01T01:30:00Z</updated>
+    <summary>The deadly avalanche in J&amp;K&#x27;s Gurez Valley has resulted in dozens of deaths, drawing urgent attention to extreme winter vulnerabilities and multi-agency rescue hurdles in remote terrain.</summary>
   </entry>
   <entry>
-    <title>[P1] Yes Bank Shares Face Profit Booking Despite Strategic Investment Deal</title>
-    <link href="https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#E-1</id>
-    <updated>2026-12-31T01:30:00Z</updated>
-    <summary>Yes Bank shares faced profit booking after a strong recent run-up, even as a landmark majority-stake acquisition by a foreign banking group cleared the board, highlighting shifting sentiment around valuations and integration risks.</summary>
+    <title>[P0] Indian Rupee Slips as Middle East Tensions Push Brent Crude Above $90</title>
+    <link href="https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#E-1</id>
+    <updated>2027-01-01T01:30:00Z</updated>
+    <summary>Rising Brent crude prices driven by Middle East tensions place severe pressure on India&#x27;s import bill, current account deficit, and domestic currency stability.</summary>
   </entry>
   <entry>
-    <title>[P0] Ukraine-Russia new year ceasefire holds following major pre-truce strikes and prisoner exchange</title>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#B-2</id>
-    <updated>2026-12-31T01:30:00Z</updated>
-    <summary>Civilians and infrastructure in Ukraine face relentless hostilities, while diplomatic channels attempt fragile holiday halts amidst ongoing conflict despite a newly declared ceasefire holding following major pre-truce strikes.</summary>
+    <title>[P2] US Escalates Trade War by Raising Tariffs on Canadian Vehicles and Auto Parts to 35%</title>
+    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#B-2</id>
+    <updated>2027-01-01T01:30:00Z</updated>
+    <summary>The US escalation of tariffs on Canadian vehicles and auto parts to 35% threatens major supply chain disruptions across the highly integrated North American automotive sector.</summary>
   </entry>
   <entry>
-    <title>[P1] Tamil Nadu approaches Supreme Court challenging Madras High Court ruling on BC quota</title>
-    <link href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#D-5</id>
-    <updated>2026-12-31T01:30:00Z</updated>
-    <summary>Tamil Nadu approached the Supreme Court to challenge a Madras High Court ruling on backward classes reservation quotas, addressing a significant judicial rollback of state-level affirmative action.</summary>
+    <title>[P1] President Assents to GST Amendments, Scrapping Tax Officers&#x27; Arrest Powers</title>
+    <link href="https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#C-2</id>
+    <updated>2027-01-01T01:30:00Z</updated>
+    <summary>The presidential assent to GST amendments scrapping tax officers&#x27; arrest powers aims to reduce business harassment and curb aggressive punitive measures by authorities.</summary>
   </entry>
   <entry>
-    <title>[P2] Vedanta Shares Gain on Ambitious Medium-Term Financial Targets</title>
-    <link href="https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2026-12-31.html#E-4</id>
-    <updated>2026-12-31T01:30:00Z</updated>
-    <summary>Vedanta shares gained following the announcement of ambitious medium-term financial targets, signaling management&#x27;s intent to scale operations rapidly across its diversified metals and mining portfolio post-demerger.</summary>
+    <title>[P1] Indian Government Bonds Extend Losses, 2036 Yield Reaches 7.3376%</title>
+    <link href="https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#E-3</id>
+    <updated>2027-01-01T01:30:00Z</updated>
+    <summary>Extended losses in Indian government bonds, with the 2036 yield reaching 7.3376%, reflect tightening financial conditions and persistent headwinds from global yields.</summary>
   </entry>
 </feed>
