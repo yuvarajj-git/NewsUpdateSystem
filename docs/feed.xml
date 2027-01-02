@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily News Briefing</title>
   <link href="https://yuvarajj-git.github.io/NewsUpdateSystem/"/>
-  <updated>2027-01-01T01:30:00Z</updated>
+  <updated>2027-01-02T01:30:00Z</updated>
   <id>https://yuvarajj-git.github.io/NewsUpdateSystem/feed.xml</id>
   <entry>
-    <title>[P0] Deadly Avalanche in J&amp;K&#x27;s Gurez Valley Kills Dozens as Multi-Agency Rescue Operations Continue</title>
-    <link href="https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#C-1</id>
-    <updated>2027-01-01T01:30:00Z</updated>
-    <summary>The deadly avalanche in J&amp;K&#x27;s Gurez Valley has resulted in dozens of deaths, drawing urgent attention to extreme winter vulnerabilities and multi-agency rescue hurdles in remote terrain.</summary>
+    <title>[P0] US and Israel launch renewed military strikes on Iran</title>
+    <link href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-02.html#B-1</id>
+    <updated>2027-01-02T01:30:00Z</updated>
+    <summary>Renewed military strikes by the US and Israel on Iran mark a severe escalation in the Middle East after months of failed diplomacy, threatening regional stability and global economic security.</summary>
   </entry>
   <entry>
-    <title>[P0] Indian Rupee Slips as Middle East Tensions Push Brent Crude Above $90</title>
-    <link href="https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#E-1</id>
-    <updated>2027-01-01T01:30:00Z</updated>
-    <summary>Rising Brent crude prices driven by Middle East tensions place severe pressure on India&#x27;s import bill, current account deficit, and domestic currency stability.</summary>
+    <title>[P0] Jammu and Kashmir and Ladakh Avalanche Death Toll Rises to 72</title>
+    <link href="https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-02.html#C-1</id>
+    <updated>2027-01-02T01:30:00Z</updated>
+    <summary>The avalanche death toll rising to 72 in Jammu and Kashmir and Ladakh underscores extreme weather vulnerabilities in Himalayan border regions alongside critical infrastructure gaps that delayed rescue responses.</summary>
   </entry>
   <entry>
-    <title>[P2] US Escalates Trade War by Raising Tariffs on Canadian Vehicles and Auto Parts to 35%</title>
-    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#B-2</id>
-    <updated>2027-01-01T01:30:00Z</updated>
-    <summary>The US escalation of tariffs on Canadian vehicles and auto parts to 35% threatens major supply chain disruptions across the highly integrated North American automotive sector.</summary>
+    <title>[P1] Petronet LNG invokes force majeure amid Qatar supply and Strait of Hormuz disruptions</title>
+    <link href="https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-02.html#E-2</id>
+    <updated>2027-01-02T01:30:00Z</updated>
+    <summary>Petronet LNG invoking force majeure due to Qatar supply and Strait of Hormuz disruptions threatens domestic gas availability and risks driving up input costs for downstream consumers.</summary>
   </entry>
   <entry>
-    <title>[P1] President Assents to GST Amendments, Scrapping Tax Officers&#x27; Arrest Powers</title>
-    <link href="https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#C-2</id>
-    <updated>2027-01-01T01:30:00Z</updated>
-    <summary>The presidential assent to GST amendments scrapping tax officers&#x27; arrest powers aims to reduce business harassment and curb aggressive punitive measures by authorities.</summary>
+    <title>[P1] US Treasury selloff and rising oil drag India bonds to a two-month low</title>
+    <link href="https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-02.html#E-1</id>
+    <updated>2027-01-02T01:30:00Z</updated>
+    <summary>Rising oil and a US Treasury selloff dragging India bonds to a two-month low reflect tightening financial conditions and heightened inflation concerns, increasing borrowing costs for governments and corporates.</summary>
   </entry>
   <entry>
-    <title>[P1] Indian Government Bonds Extend Losses, 2036 Yield Reaches 7.3376%</title>
-    <link href="https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"/>
-    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-01.html#E-3</id>
-    <updated>2027-01-01T01:30:00Z</updated>
-    <summary>Extended losses in Indian government bonds, with the 2036 yield reaching 7.3376%, reflect tightening financial conditions and persistent headwinds from global yields.</summary>
+    <title>[P0] Indian National Killed by Debris in Dubai Amid Escalating West Asia Conflict</title>
+    <link href="https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"/>
+    <id>https://yuvarajj-git.github.io/NewsUpdateSystem/archive/2027-01-02.html#C-2</id>
+    <updated>2027-01-02T01:30:00Z</updated>
+    <summary>An Indian national killed by debris in Dubai amid the escalating West Asia conflict highlights direct threats to the safety of the massive Indian diaspora and international civil aviation corridors.</summary>
   </entry>
 </feed>

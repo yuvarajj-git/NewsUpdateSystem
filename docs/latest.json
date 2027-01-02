@@ -1,39 +1,39 @@
 {
-  "date_ist": "2027-01-01",
-  "generated_at_ist": "01 Jan 2027, 12:45 IST",
-  "data_as_of_ist": "12:45 IST",
+  "date_ist": "2027-01-02",
+  "generated_at_ist": "02 Jan 2027, 12:16 IST",
+  "data_as_of_ist": "12:16 IST",
   "provider_used": "gemini",
   "fallback_banner": null,
   "market_data": {
-    "fetched_at_ist": "01 Jan 2027, 12:45 IST",
+    "fetched_at_ist": "02 Jan 2027, 12:16 IST",
     "note": "Indian indices reflect previous market close; missing feeds remain unavailable (null).",
     "indicators": {
       "nifty_50": {
         "label": "NIFTY 50",
-        "price": 25316.9,
-        "change_pct": 0.03,
+        "price": 25275.5,
+        "change_pct": -0.14,
         "as_of": "2027-01-01",
         "status": "ok"
       },
       "sensex": {
         "label": "SENSEX",
-        "price": 82302.2,
-        "change_pct": 0.06,
+        "price": 82154.55,
+        "change_pct": -0.12,
         "as_of": "2027-01-01",
         "status": "ok"
       },
       "bank_nifty": {
         "label": "Bank Nifty",
-        "price": 62909.35,
-        "change_pct": -0.08,
-        "as_of": "2027-01-01",
+        "price": 62959.55,
+        "change_pct": 0.49,
+        "as_of": "2026-12-31",
         "status": "ok"
       },
       "usd_inr": {
         "label": "USD/INR",
-        "price": 93.66,
-        "change_pct": -0.03,
-        "as_of": "2027-01-01",
+        "price": 93.55,
+        "change_pct": -0.14,
+        "as_of": "2027-01-02",
         "status": "ok"
       },
       "brent_crude": {
@@ -96,44 +96,44 @@
   },
   "top_5": [
     {
-      "story_ref": "C-1",
+      "story_ref": "B-1",
       "priority": "P0",
-      "headline": "Deadly Avalanche in J&K's Gurez Valley Kills Dozens as Multi-Agency Rescue Operations Continue",
-      "why_it_matters": "The deadly avalanche in J&K's Gurez Valley has resulted in dozens of deaths, drawing urgent attention to extreme winter vulnerabilities and multi-agency rescue hurdles in remote terrain.",
-      "primary_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-      "source": "The Hindu National"
-    },
-    {
-      "story_ref": "E-1",
-      "priority": "P0",
-      "headline": "Indian Rupee Slips as Middle East Tensions Push Brent Crude Above $90",
-      "why_it_matters": "Rising Brent crude prices driven by Middle East tensions place severe pressure on India's import bill, current account deficit, and domestic currency stability.",
-      "primary_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms",
-      "source": "Economic Times Markets"
-    },
-    {
-      "story_ref": "B-2",
-      "priority": "P2",
-      "headline": "US Escalates Trade War by Raising Tariffs on Canadian Vehicles and Auto Parts to 35%",
-      "why_it_matters": "The US escalation of tariffs on Canadian vehicles and auto parts to 35% threatens major supply chain disruptions across the highly integrated North American automotive sector.",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "headline": "US and Israel launch renewed military strikes on Iran",
+      "why_it_matters": "Renewed military strikes by the US and Israel on Iran mark a severe escalation in the Middle East after months of failed diplomacy, threatening regional stability and global economic security.",
+      "primary_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World"
     },
     {
-      "story_ref": "C-2",
-      "priority": "P1",
-      "headline": "President Assents to GST Amendments, Scrapping Tax Officers' Arrest Powers",
-      "why_it_matters": "The presidential assent to GST amendments scrapping tax officers' arrest powers aims to reduce business harassment and curb aggressive punitive measures by authorities.",
-      "primary_url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+      "story_ref": "C-1",
+      "priority": "P0",
+      "headline": "Jammu and Kashmir and Ladakh Avalanche Death Toll Rises to 72",
+      "why_it_matters": "The avalanche death toll rising to 72 in Jammu and Kashmir and Ladakh underscores extreme weather vulnerabilities in Himalayan border regions alongside critical infrastructure gaps that delayed rescue responses.",
+      "primary_url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
       "source": "The Hindu National"
     },
     {
-      "story_ref": "E-3",
+      "story_ref": "E-2",
       "priority": "P1",
-      "headline": "Indian Government Bonds Extend Losses, 2036 Yield Reaches 7.3376%",
-      "why_it_matters": "Extended losses in Indian government bonds, with the 2036 yield reaching 7.3376%, reflect tightening financial conditions and persistent headwinds from global yields.",
-      "primary_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+      "headline": "Petronet LNG invokes force majeure amid Qatar supply and Strait of Hormuz disruptions",
+      "why_it_matters": "Petronet LNG invoking force majeure due to Qatar supply and Strait of Hormuz disruptions threatens domestic gas availability and risks driving up input costs for downstream consumers.",
+      "primary_url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
+      "source": "Livemint Markets"
+    },
+    {
+      "story_ref": "E-1",
+      "priority": "P1",
+      "headline": "US Treasury selloff and rising oil drag India bonds to a two-month low",
+      "why_it_matters": "Rising oil and a US Treasury selloff dragging India bonds to a two-month low reflect tightening financial conditions and heightened inflation concerns, increasing borrowing costs for governments and corporates.",
+      "primary_url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
       "source": "Economic Times Markets"
+    },
+    {
+      "story_ref": "C-2",
+      "priority": "P0",
+      "headline": "Indian National Killed by Debris in Dubai Amid Escalating West Asia Conflict",
+      "why_it_matters": "An Indian national killed by debris in Dubai amid the escalating West Asia conflict highlights direct threats to the safety of the massive Indian diaspora and international civil aviation corridors.",
+      "primary_url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+      "source": "The Hindu National"
     }
   ],
   "sections": {
@@ -143,28 +143,29 @@
         "section": "B",
         "candidate_ids": [
           "c0001",
-          "c0064"
+          "c0028",
+          "c0051"
         ],
-        "priority": "P1",
+        "priority": "P0",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Massive Avalanche in Indian-Administered Kashmir Kills at Least 60 People",
-        "what_happened": "A massive avalanche struck the remote village of GG Sheikh in the Gurez valley of Indian-administered Kashmir, resulting in at least 60 deaths, with federal minister Jitendra Singh putting the toll at 65. Rescue and body recovery operations are severely hampered by heavy snowfall, blocked roads, and poor weather preventing helicopters from landing.",
-        "why_it_matters": "The disaster has devastated a vulnerable Himalayan mountain community near the Line of Control, leaving residents isolated and posing acute challenges for regional emergency responders seeking to evacuate survivors and deliver aid.",
-        "impact": "At least 60 fatalities have been confirmed, with dozens more missing under the snow. Authorities plan to relocate remaining inhabitants to safer areas once weather conditions improve.",
-        "event_time_ist": "01 Jan 2027, 07:13 IST",
-        "published_ist": "01 Jan 2027, 10:52 IST",
+        "headline": "US and Israel launch renewed military strikes on Iran",
+        "what_happened": "US President Donald Trump and the Israel Defense Forces confirmed a series of missile, aerial, and drone attacks targeting Iran, including military commanders and missile launch sites. Explosions were reported in Tehran and across Iran, prompting retaliatory missile fire from Iran toward Israel and air raid sirens across the Middle East.",
+        "why_it_matters": "The strikes mark a major escalation and resumption of hostilities in the Middle East after months of failed diplomacy, directly threatening regional stability and global economic security.",
+        "impact": "Explosions and missile threats have caused widespread disruption across the Middle East, including Jordan, Dubai, and Israel, with Iranian leadership vowing a crushing response.",
+        "event_time_ist": "02 Jan 2027, 05:12 IST",
+        "published_ist": "02 Jan 2027, 11:51 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
           },
           {
             "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"
+            "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -173,30 +174,24 @@
         "story_ref": "B-2",
         "section": "B",
         "candidate_ids": [
-          "c0002",
-          "c0044",
-          "c0033"
+          "c0012"
         ],
-        "priority": "P2",
+        "priority": "P1",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "US Escalates Trade War by Raising Tariffs on Canadian Vehicles and Auto Parts to 35%",
-        "what_happened": "US President Donald Trump signed a proclamation raising tariffs on Canadian passenger vehicles and core automotive parts from 25% to 35%, taking effect in one week. The White House stated the move addresses alleged long-standing trade imbalances, stopping short of a previously threatened total doubling of the levies.",
-        "why_it_matters": "North America's automotive sector is the second-largest globally and highly integrated across Canada, the US, and Mexico. The tariff hikes threaten significant supply chain disruptions for motor manufacturers operating across borders.",
-        "impact": "Tariffs will increase by 10 percentage points in a week, escalating cross-border economic tensions while officials suggest a future trade deal remains possible.",
-        "event_time_ist": "01 Jan 2027, 04:50 IST",
-        "published_ist": "01 Jan 2027, 09:40 IST",
-        "corroborated": true,
+        "headline": "US Democratic lawmakers pledge congressional push to halt new attacks on Iran",
+        "what_happened": "Democratic members of the United States Congress, including Representatives Ro Khanna and Angela Gonzales-Torres, pledged to introduce impeachment articles and leverage congressional control over government funding to block new war financing and halt the Trump administration's renewed military campaign against Iran.",
+        "why_it_matters": "It highlights a sharp constitutional and political battle within Washington between the executive branch and incoming congressional majorities over war powers.",
+        "impact": "Legislators intend to utilize oversight mechanisms to force an end to the conflict, setting up a major legislative fight. [Single source / unverified]",
+        "event_time_ist": "02 Jan 2027, 11:31 IST",
+        "published_ist": "02 Jan 2027, 11:31 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -205,30 +200,29 @@
         "story_ref": "B-3",
         "section": "B",
         "candidate_ids": [
-          "c0004",
-          "c0046",
-          "c0025"
+          "c0021",
+          "c0054"
         ],
         "priority": "P2",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "US Directs Efforts to Evacuate Stranded Americans From Cuba Following Military Strike",
-        "what_happened": "Following a US military strike in Cuba targeting alleged drones and missiles, President Donald Trump stated his administration is working to evacuate stranded Americans from the island. Meanwhile, Cuban authorities released prominent dissident Manuel Cuesta Morúa under house arrest after a brief detention.",
-        "why_it_matters": "The military strike and subsequent diplomatic fallout have heightened geopolitical tensions in the Caribbean, drawing international reactions and concerns over internal security and dissident treatment within Cuba.",
-        "impact": "Americans remain stranded pending evacuation efforts, and Cuban opposition figures face continued legal constraints despite the release of Cuesta Morúa.",
-        "event_time_ist": "01 Jan 2027, 03:16 IST",
-        "published_ist": "01 Jan 2027, 03:16 IST",
+        "headline": "Storm Eric leaves 550,000 French households without power and disrupts travel",
+        "what_happened": "An unprecedented winter storm named Storm Eric lashed France with strong winds, heavy rain, and snow, leaving approximately 550,000 households without electricity, severely disrupting train services, and injuring three people, two seriously.",
+        "why_it_matters": "The severe weather event has severely impacted local infrastructure, transportation networks, and public safety at the start of the new year.",
+        "impact": "Mass power outages and travel cancellations disrupted daily life across large parts of France.",
+        "event_time_ist": "02 Jan 2027, 01:34 IST",
+        "published_ist": "02 Jan 2027, 07:36 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
           },
           {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+            "source": "DW Top Stories",
+            "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -237,29 +231,30 @@
         "story_ref": "B-4",
         "section": "B",
         "candidate_ids": [
-          "c0043",
-          "c0061"
+          "c0011",
+          "c0024",
+          "c0052"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Trump Directs Federal Agencies to Enforce Cold War-Era Law Against Cuba Supporters",
-        "what_happened": "US President Donald Trump directed federal agencies and the attorney general to prioritize enforcement of the 1954 Communist Control Act against individuals and organizations supporting Cuba's communist government, drawing immediate pushback from free speech advocates.",
-        "why_it_matters": "The 1954 statute is a rarely used anti-communist law. Legal experts warn that applying it against contemporary political supporters of Cuba violates constitutional free speech protections and will face heavy judicial challenges.",
-        "impact": "Federal law enforcement has been instructed to investigate and prosecute targeted groups, though the legal durability of the memorandum remains highly contested.",
-        "event_time_ist": "01 Jan 2027, 06:32 IST",
-        "published_ist": "01 Jan 2027, 11:40 IST",
+        "headline": "Powerful winter storm causes historic postponement of Rose Bowl Game in California",
+        "what_happened": "A powerful winter storm battered southern California, bringing flash floods, mudslides, power outages, heavy snowfall, and a tornado threat. The extreme weather forced the unprecedented postponement of the Rose Bowl Game and its annual parade for the first time in its over 100-year history.",
+        "why_it_matters": "The severe weather caused significant disruption to major public events, infrastructure, and local communities across Los Angeles and southern California.",
+        "impact": "Widespread flooding and emergency evacuations occurred, alongside the historic cancellation of New Year traditions.",
+        "event_time_ist": "02 Jan 2027, 03:18 IST",
+        "published_ist": "02 Jan 2027, 04:08 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf"
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -268,50 +263,50 @@
         "story_ref": "B-5",
         "section": "B",
         "candidate_ids": [
-          "c0028"
+          "c0032"
         ],
-        "priority": "P3",
-        "tags": [
-          "DEVELOPING"
-        ],
-        "headline": "US Announces 15 Percent Tariff on Copper Imports Starting Friday",
-        "what_happened": "The White House announced a 15 percent tariff on copper imports entering the United States, set to take effect immediately on Friday. According to administration plans, the levy is scheduled to double to 30 percent in January 2028.",
-        "why_it_matters": "Copper is a vital industrial metal utilized heavily in construction, electronics, and green energy infrastructure. The tariff could increase domestic manufacturing costs and impact global supply chains.",
-        "impact": "The initial 15 percent tariff takes effect immediately, with a pre-announced doubling scheduled for early 2028.",
-        "event_time_ist": "01 Jan 2027, 07:11 IST",
-        "published_ist": "01 Jan 2027, 07:11 IST",
+        "priority": "P2",
+        "tags": [],
+        "headline": "UK small boat migrant crossings fall by 38 percent in 2026",
+        "what_happened": "Official data showed that approximately 25,600 people crossed into the UK via small boats in 2026, marking a 38 percent decrease compared to 2025 and hitting the lowest level in six years.",
+        "why_it_matters": "The drop points to shifts in smuggling patterns, with traffickers utilizing larger boats and alternative routes amidst heightened security measures.",
+        "impact": "Lower overall arrival numbers for the year, though criminal syndicates adapted their smuggling methods.",
+        "event_time_ist": "02 Jan 2027, 04:22 IST",
+        "published_ist": "02 Jan 2027, 04:22 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
           }
         ],
-        "validation_notes": []
+        "validation_notes": [
+          "Stripped OFFICIAL tag (non-official domain)"
+        ]
       },
       {
         "story_ref": "B-6",
         "section": "B",
         "candidate_ids": [
-          "c0065"
+          "c0056"
         ],
-        "priority": "P2",
+        "priority": "P3",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Dozens Killed as Baloch Rebels Target Army Post in Pakistan",
-        "what_happened": "Pakistan's military reported that 45 militants and 23 soldiers were killed during two separate armed clashes in Balochistan and another province bordering Afghanistan, following an attack by Baloch rebels on an army post.",
-        "why_it_matters": "The heavy death toll underscores ongoing, violent security challenges along Pakistan's western border regions, threatening regional stability and military logistics.",
-        "impact": "A total of 68 fatalities across military and insurgent ranks were confirmed by the armed forces following the border clashes.",
-        "event_time_ist": "01 Jan 2027, 02:31 IST",
-        "published_ist": "01 Jan 2027, 02:31 IST",
+        "headline": "UN peacekeeping force begins phased withdrawal from Lebanon",
+        "what_happened": "The United Nations peacekeeping force in Lebanon initiated its phased withdrawal after nearly five decades of operation, with some tactical operations scheduled to continue until the end of 2027 to manage the security transition.",
+        "why_it_matters": "The drawdown marks the end of a decades-long international monitoring presence amid heightened regional tensions and changing security dynamics.",
+        "impact": "A gradual transfer of responsibilities and a reduction of international military presence in Lebanon over the next year.",
+        "event_time_ist": "02 Jan 2027, 00:14 IST",
+        "published_ist": "02 Jan 2027, 00:14 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "DW Top Stories",
-            "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
+            "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "validation_notes": []
@@ -320,106 +315,24 @@
         "story_ref": "B-7",
         "section": "B",
         "candidate_ids": [
-          "c0056",
-          "c0019",
-          "c0021"
-        ],
-        "priority": "P2",
-        "tags": [
-          "DEVELOPING"
-        ],
-        "headline": "Ukrainians Face New Year Power Outages and Attacks as Holiday Ceasefire Ends",
-        "what_happened": "Ukrainians marked the New Year amid widespread power outages and renewed threats of attacks as a temporary 48-hour holiday ceasefire concluded. Ukraine reported Russian drone strikes in Kharkiv during the pause, while leaders Vladimir Putin and Volodymyr Zelenskyy delivered contrasting New Year addresses regarding the war.",
-        "why_it_matters": "Entering its fifth year of conflict, civilian infrastructure continues to suffer heavy damage, compounding humanitarian hardships during the winter season.",
-        "impact": "Power outages and security threats persist across Ukrainian cities as active combat resumes following the brief holiday lull.",
-        "event_time_ist": "01 Jan 2027, 04:15 IST",
-        "published_ist": "01 Jan 2027, 11:31 IST",
-        "corroborated": true,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
-          },
-          {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "B-8",
-        "section": "B",
-        "candidate_ids": [
-          "c0032"
+          "c0034"
         ],
         "priority": "P3",
         "tags": [
           "DEVELOPING"
         ],
-        "headline": "Funding Shortages Threaten Food Assistance for Over 625,000 Refugees in Kenya",
-        "what_happened": "Severe aid cuts in Kenya have left more than 625,000 refugees at risk of losing essential food assistance as international funding continues to run short.",
-        "why_it_matters": "The reduction in humanitarian aid severely exacerbates hunger and destitution among large refugee populations dependent on international food support.",
-        "impact": "Hundreds of thousands of individuals face immediate food insecurity unless emergency funding gaps are filled by donor nations and agencies.",
-        "event_time_ist": "01 Jan 2027, 06:02 IST",
-        "published_ist": "01 Jan 2027, 06:02 IST",
+        "headline": "Box truck explosion in Manhattan injures at least eight people",
+        "what_happened": "A box truck exploded in Manhattan on New Year's Day, injuring at least eight people, including two who sustained serious injuries.",
+        "why_it_matters": "Emergency services responded immediately to the blast site in a densely populated urban center, raising initial security concerns.",
+        "impact": "At least eight individuals received medical treatment for injuries sustained during the holiday explosion.",
+        "event_time_ist": "02 Jan 2027, 03:19 IST",
+        "published_ist": "02 Jan 2027, 03:19 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "B-9",
-        "section": "B",
-        "candidate_ids": [
-          "c0038"
-        ],
-        "priority": "P3",
-        "tags": [
-          "DEVELOPING"
-        ],
-        "headline": "DR Congo and Rebel Alliance Announce Humanitarian Pause in Fighting",
-        "what_happened": "Democratic Republic of Congo authorities and a rebel alliance agreed to a localized 'humanitarian pause' in combat operations to facilitate aid access.",
-        "why_it_matters": "The cessation of hostilities is critical for delivering medical and food supplies to areas severely affected by violence and an ongoing Ebola virus outbreak.",
-        "impact": "Humanitarian organizations gain temporary access to conflict-zones, though the long-term stability of the ceasefire remains uncertain.",
-        "event_time_ist": "01 Jan 2027, 05:15 IST",
-        "published_ist": "01 Jan 2027, 05:15 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "B-10",
-        "section": "B",
-        "candidate_ids": [
-          "c0057"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Spain Expands Solar Capacity and Tax Breaks to Keep Electricity Prices Low",
-        "what_happened": "Spain significantly expanded its national solar capacity to 41.7 gigawatts by 2025—up from 6.3 gigawatts in 2018—by offering innovative tax breaks for residential renewable installations, with solar now outpacing wind power.",
-        "why_it_matters": "Amid broader European energy price volatility driven by ongoing conflicts, Spain's strategic pivot to domestic solar generation has successfully stabilized household electricity costs.",
-        "impact": "Renewable energy now accounts for 60 percent of Spain's electricity mix, protecting consumers from external fossil fuel market shocks.",
-        "event_time_ist": "31 Dec 2026, 21:08 IST",
-        "published_ist": "31 Dec 2026, 21:08 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "The Guardian World",
-            "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low"
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
           }
         ],
         "validation_notes": []
@@ -430,29 +343,29 @@
         "story_ref": "C-1",
         "section": "C",
         "candidate_ids": [
-          "c0091",
-          "c0115",
-          "c0123",
-          "c0122"
+          "c0074",
+          "c0086",
+          "c0105",
+          "c0112"
         ],
         "priority": "P0",
         "tags": [],
-        "headline": "Deadly Avalanche in J&K's Gurez Valley Kills Dozens as Multi-Agency Rescue Operations Continue",
-        "what_happened": "A massive avalanche struck a remote hamlet in the Gurez Valley of Jammu and Kashmir, resulting in at least 30 to 31 deaths and leaving over 20 people missing. Army teams, Air Force choppers, and SDRF personnel navigated heavy snowfall and difficult terrain to rescue 107 survivors, including a 7-year-old boy found alive days later.",
-        "why_it_matters": "The disaster is one of the most severe weather-related tragedies to hit the region recently, drawing urgent attention to extreme winter vulnerabilities, severe weather warnings across twelve districts, and logistical hurdles in remote Himalayan terrain.",
-        "impact": "The tragedy prompted the cancellation of New Year celebrations across Kashmir, mobilized intensive high-altitude military rescue operations, and highlighted the critical need for advanced early-warning infrastructure in vulnerable mountain settlements.",
-        "event_time_ist": "01 Jan 2027, 09:39 IST",
-        "published_ist": "01 Jan 2027, 12:22 IST",
+        "headline": "Jammu and Kashmir and Ladakh Avalanche Death Toll Rises to 72",
+        "what_happened": "A series of severe avalanches across Jammu and Kashmir and Ladakh led to a rising death toll of 72, with 10 individuals still missing. Rescue operations by the Army, Indian Air Force, and disaster teams are facing severe bottlenecks due to heavy snow, blocked terrain, and previous communication failures in remote regions like the Gurez Valley.",
+        "why_it_matters": "The tragedy highlights extreme weather vulnerabilities in Himalayan border regions and exposes critical gaps in remote communication infrastructure that delayed emergency rescue responses by up to three days.",
+        "impact": "Intensified multi-agency rescue efforts are ongoing to reach isolated hamlets, while authorities have issued urgent advisories for residents in vulnerable sectors like Kargil and Drass to relocate to safer designated shelters.",
+        "event_time_ist": "02 Jan 2027, 11:35 IST",
+        "published_ist": "02 Jan 2027, 11:35 IST",
         "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+            "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece"
           },
           {
             "source": "Hindustan Times India",
-            "url": "https://www.hindustantimes.com/india-news/gurez-avalanche-army-teams-air-force-choppers-join-rescue-efforts-30-bodies-recovered-26-missing-101798781746552.html"
+            "url": "https://www.hindustantimes.com/india-news/local-jammu-and-kashmir-villagers-continue-their-protests-101798856400766.html"
           }
         ],
         "validation_notes": []
@@ -461,22 +374,30 @@
         "story_ref": "C-2",
         "section": "C",
         "candidate_ids": [
-          "c0102"
+          "c0072",
+          "c0093",
+          "c0098",
+          "c0101",
+          "c0125"
         ],
-        "priority": "P1",
+        "priority": "P0",
         "tags": [],
-        "headline": "President Assents to GST Amendments, Scrapping Tax Officers' Arrest Powers",
-        "what_happened": "President Droupadi Murmu gave her assent to three Goods and Services Tax amendment bills passed by Parliament during the Winter Session. The enacted changes eliminate the arrest powers previously granted to tax officers, raise the prosecution threshold to ₹5 crore, and mandate a minimum cap of ₹10,000 for issuing show-cause notices.",
-        "why_it_matters": "This legislative update significantly alters indirect tax enforcement mechanisms in India, aiming to reduce harassment for businesses and curb aggressive punitive measures by authorities while streamlining legal compliance thresholds.",
-        "impact": "Businesses and taxpayers will experience a higher threshold for legal prosecution under GST, with CGST and UTGST modifications taking effect from April 1, 2027, and IGST amendments taking effect immediately. [Single source / unverified]",
-        "event_time_ist": "31 Dec 2026, 00:00 IST",
-        "published_ist": "01 Jan 2027, 11:41 IST",
-        "corroborated": false,
+        "headline": "Indian National Killed by Debris in Dubai Amid Escalating West Asia Conflict",
+        "what_happened": "An Indian national was killed in Dubai after debris from an air defence interception struck a building during retaliatory Iranian strikes following U.S.-Israel attacks. Consequently, Indian carriers Air India, Air India Express, and IndiGo faced severe international flight cancellations and diversions, prompting the Indian government to issue strict travel advisories.",
+        "why_it_matters": "The escalation directly threatens the safety of the massive Indian diaspora in the Gulf region and disrupts crucial international civil aviation corridors.",
+        "impact": "Prime Minister Narendra Modi scheduled a high-level Cabinet Committee meeting to evaluate security contingencies, while embassies urged Indian nationals across Gulf countries to remain indoors and avoid non-essential travel.",
+        "event_time_ist": "02 Jan 2027, 10:35 IST",
+        "published_ist": "02 Jan 2027, 10:35 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"
+            "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"
+          },
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/pm-modi-to-chair-high-level-cabinet-committee-meet-amid-escalating-west-asia-conflict-today-101798871458175.html"
           }
         ],
         "validation_notes": []
@@ -485,22 +406,22 @@
         "story_ref": "C-3",
         "section": "C",
         "candidate_ids": [
-          "c0119"
+          "c0109"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "NIA Initiates Trial in Absentia Against Hafiz Saeed and Handlers over Pahalgam Terror Attack",
-        "what_happened": "The National Investigation Agency (NIA) has commenced a trial in absentia against Pakistan-based handlers, including Lashkar-e-Taiba founder Hafiz Saeed. The legal proceeding follows the fatal April 2025 terrorist attack in Pahalgam, which claimed the lives of 25 tourists and a pony operator.",
-        "why_it_matters": "The case marks a critical enforcement step by Indian counter-terrorism agencies seeking accountability for cross-border attacks targeting civilians and tourism in Jammu and Kashmir.",
-        "impact": "The legal action underscores India's stringent judicial pursuit of cross-border conspirators through designated anti-terror courts, reinforcing accountability measures despite accused individuals residing outside national jurisdiction.",
-        "event_time_ist": "01 Jan 2027, 10:18 IST",
-        "published_ist": "01 Jan 2027, 10:18 IST",
+        "headline": "Centre Proposes Linking Third-Party Vehicle Insurance Premiums to Traffic Violations",
+        "what_happened": "The central government published draft amendments to the motor insurance framework proposing a 1% to 2% increase in third-party vehicle insurance premiums for vehicles with recorded traffic violations, alongside potential premium discounts for drivers maintaining clean compliance records.",
+        "why_it_matters": "The policy shift aims to leverage financial deterrence to improve road safety compliance across national roadways by directly penalizing habitual traffic offenders.",
+        "impact": "Vehicle owners across the country will face adjusted insurance rating structures tied directly to their traffic infraction histories once the draft framework is formally enacted.",
+        "event_time_ist": "02 Jan 2027, 07:43 IST",
+        "published_ist": "02 Jan 2027, 07:43 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Hindustan Times India",
-            "url": "https://www.hindustantimes.com/india-news/pahalgam-terror-attack-trial-in-absentia-begins-against-hafiz-saeed-other-pakistan-based-handlers-101798778909390.html"
+            "url": "https://www.hindustantimes.com/india-news/vehicle-insurance-premiums-may-rise-1-2-for-traffic-violations-fall-for-clean-records-101798829978910.html"
           }
         ],
         "validation_notes": []
@@ -509,22 +430,22 @@
         "story_ref": "C-4",
         "section": "C",
         "candidate_ids": [
-          "c0098"
+          "c0106"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Families of Indians Trapped in Russian Military Service Stage Protest at Delhi's Ramlila Maidan",
-        "what_happened": "Family members of Indian nationals caught up in the Russia-Ukraine war or missing after traveling to Russia for employment gathered at New Delhi's Ramlila Maidan. The three-day protest demands urgent Central intervention and safe repatriation.",
-        "why_it_matters": "The demonstration highlights the plight of citizens inadvertently or under false pretenses inducted into foreign military service zones, bringing diplomatic pressure on the Indian government.",
-        "impact": "The public appeal increases pressure on the Ministry of External Affairs to secure the release and safe return of affected citizens through diplomatic channels with Moscow.",
-        "event_time_ist": "01 Jan 2027, 11:55 IST",
-        "published_ist": "01 Jan 2027, 11:55 IST",
+        "headline": "Asia's Largest Semiconductor Packaging Plant Set for Inauguration in Assam",
+        "what_happened": "Union Electronics and IT Minister Ashwini Vaishnaw announced that Asia’s biggest semiconductor packaging plant, established in Assam, is scheduled for inauguration in the first half of 2027.",
+        "why_it_matters": "The facility marks a major milestone in India's strategic push to integrate itself into the global semiconductor supply chain and enhance domestic electronics manufacturing capabilities.",
+        "impact": "The plant is expected to boost high-tech industrial development and employment opportunities in Northeast India upon becoming operational.",
+        "event_time_ist": "02 Jan 2027, 07:50 IST",
+        "published_ist": "02 Jan 2027, 07:50 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/asias-biggest-semiconductor-packaging-plant-to-be-inaugurated-in-assam-in-2027-101798831778062.html"
           }
         ],
         "validation_notes": []
@@ -533,27 +454,22 @@
         "story_ref": "C-5",
         "section": "C",
         "candidate_ids": [
-          "c0107",
-          "c0117"
+          "c0108"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Tamil Nadu CM Urges Centre for ₹8,000 Crore Drought Relief and Inter-Ministerial Team Deployment",
-        "what_happened": "Tamil Nadu Chief Minister Vijay wrote to Prime Minister Narendra Modi seeking an initial ₹8,000 crore in central financial assistance for drought relief. The state government also requested an additional 50 days of employment under job schemes and the immediate dispatch of an Inter-Ministerial Central Team.",
-        "why_it_matters": "Severe agricultural stress and dry conditions across Tamil Nadu have heightened rural distress, prompting state leadership to demand urgent central fiscal intervention to support affected farmers and agrarian workers.",
-        "impact": "The request puts focus on central disaster relief allocation mechanisms and highlights the ongoing challenge of mitigating climate-induced agricultural drought in southern India.",
-        "event_time_ist": "01 Jan 2027, 11:01 IST",
-        "published_ist": "01 Jan 2027, 11:25 IST",
-        "corroborated": true,
+        "headline": "Government Exempts Electric Vehicles from Blanket Noise Limits",
+        "what_happened": "The central government introduced category and sub-category-specific noise standards for electric vehicles, removing the previous blanket noise limit requirement that applied the lowest permissible thresholds uniformly across all vehicle classes.",
+        "why_it_matters": "Because electric vehicles operate much more quietly than internal combustion engines, standardized blanket thresholds posed compliance challenges tailored to distinct EV designs.",
+        "impact": "Manufacturers of battery-operated vehicles will now design noise parameters according to specific sub-category standards, aiding the rollout of diverse electric models.",
+        "event_time_ist": "02 Jan 2027, 07:43 IST",
+        "published_ist": "02 Jan 2027, 07:43 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "The Hindu National",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece"
-          },
-          {
             "source": "Hindustan Times India",
-            "url": "https://www.hindustantimes.com/india-news/tamil-nadu-chief-minister-c-joseph-vijay-rupees-8000-crore-financial-from-centre-as-assistance-for-drought-relief-pm-narendra-modi-101798780267511.html"
+            "url": "https://www.hindustantimes.com/india-news/blanket-noise-limit-will-no-longer-apply-to-battery-powered-evs-101798830167926.html"
           }
         ],
         "validation_notes": []
@@ -562,22 +478,22 @@
         "story_ref": "C-6",
         "section": "C",
         "candidate_ids": [
-          "c0099"
+          "c0078"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [],
-        "headline": "Union Petroleum Ministry Imposes ₹750 Penalty on City Gas Distributors for Target Shortfalls",
-        "what_happened": "The Union Petroleum Ministry issued a gazette notification stipulating that City Gas Distributors (CGDs) must pay a ₹750 penalty for every domestic piped natural gas connection falling short of pro-rated targets over a six-month period, starting January 1, 2027.",
-        "why_it_matters": "The regulatory enforcement aims to accelerate the buildout of domestic piped natural gas networks and reduce household reliance on liquefied petroleum gas (LPG) cylinders.",
-        "impact": "Gas distributors face strict oversight by the Petroleum and Natural Gas Regulatory Board, compelling them to accelerate household connection targets or incur direct financial penalties.",
-        "event_time_ist": "31 Dec 2026, 00:00 IST",
-        "published_ist": "01 Jan 2027, 11:45 IST",
+        "headline": "Rajya Sabha Passes Geographical Indications Amendment Bill Amid EU Trade Talks",
+        "what_happened": "The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026, updating the 1999 legislation to tighten anti-counterfeiting measures, extend registration validity terms, and clarify infringement procedures.",
+        "why_it_matters": "The legislative update aligns domestic intellectual property standards ahead of a specialized bilateral agreement on reciprocal GI recognition being negotiated alongside the India-EU Free Trade Agreement.",
+        "impact": "The changes strengthen legal protections for indigenous Indian products in domestic and international markets while facilitating trade compliance with European partners.",
+        "event_time_ist": "02 Jan 2027, 10:37 IST",
+        "published_ist": "02 Jan 2027, 10:37 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu National",
-            "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece"
+            "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece"
           }
         ],
         "validation_notes": []
@@ -590,18 +506,95 @@
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Law Commission Proposes 35 Sentencing Guidelines and National Council for Uniform Judicial Punishments",
-        "what_happened": "The Law Commission of India has proposed 35 sentencing guidelines alongside the creation of a National Sentencing Council to establish uniformity in court punishments across the country, drawing from existing statutory laws and judicial rulings.",
-        "why_it_matters": "Disparities in criminal sentencing across various jurisdictions have long challenged the Indian judicial system; a unified framework seeks to enhance predictability and fairness in penal outcomes.",
-        "impact": "The recommendations serve as a structured guide for judicial authorities and legislators considering comprehensive criminal justice reforms.",
-        "event_time_ist": "01 Jan 2027, 12:00 IST",
-        "published_ist": "01 Jan 2027, 12:00 IST",
+        "headline": "NTA Expands Biometric and Face-Authentication Trials for National Examinations",
+        "what_happened": "The National Testing Agency announced plans to scale up its biometric and face-authentication trials across examination centers, introducing AI-assisted comparison frameworks to match live candidate photographs with registered application images.",
+        "why_it_matters": "The measure is designed to combat impersonation fraud and secure the integrity of large-scale national competitive testing processes.",
+        "impact": "Test-takers will undergo enhanced identity verification protocols at exam centers, reducing identity-based malpractices.",
+        "event_time_ist": "02 Jan 2027, 07:03 IST",
+        "published_ist": "02 Jan 2027, 07:03 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Hindustan Times India",
-            "url": "https://www.hindustantimes.com/india-news/law-commission-proposes-35-sentencing-guidelines-national-sentencing-council-for-uniformity-in-court-punishments-101798783182919.html"
+            "url": "https://www.hindustantimes.com/india-news/nta-to-expand-biometric-face-authentication-trials-101798853235048.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-8",
+        "section": "C",
+        "candidate_ids": [
+          "c0095"
+        ],
+        "priority": "P3",
+        "tags": [],
+        "headline": "Tripura Government Establishes High-Level Committee to Study Uniform Civil Code",
+        "what_happened": "The Tripura government formed a high-level committee tasked with conducting an in-depth constitutional, legal, social, and administrative review regarding the potential implementation of a Uniform Civil Code within the state.",
+        "why_it_matters": "The move reflects ongoing regional administrative steps following central debates over harmonizing personal civil laws across diverse demographic jurisdictions.",
+        "impact": "The committee will draft findings and recommendations addressing the socio-legal implications of adopting a Uniform Civil Code locally.",
+        "event_time_ist": "02 Jan 2027, 11:49 IST",
+        "published_ist": "02 Jan 2027, 11:49 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/highlevel-committee-formed-in-tripura-for-uniform-civil-code-101798867579834.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-9",
+        "section": "C",
+        "candidate_ids": [
+          "c0075"
+        ],
+        "priority": "P3",
+        "tags": [],
+        "headline": "Enforcement Directorate Attaches Assets Worth ₹37 Crore in Arunachal Pradesh Scam",
+        "what_happened": "The Enforcement Directorate provisionally attached properties worth ₹36.98 crore under the Prevention of Money Laundering Act in connection with an alleged ₹183.13 crore misappropriation scandal within Arunachal Pradesh's fisheries department.",
+        "why_it_matters": "The asset seizure targets funds allegedly diverted to private proprietors and intermediaries, marking a major step in unearthing public fund corruption.",
+        "impact": "The attached immovable land holdings, buildings, and bank balances are frozen pending further judicial proceedings under anti-money laundering laws.",
+        "event_time_ist": "02 Jan 2027, 11:34 IST",
+        "published_ist": "02 Jan 2027, 11:34 IST",
+        "corroborated": true,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "The Hindu National",
+            "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece"
+          },
+          {
+            "source": "Hindustan Times India",
+            "url": "https://www.hindustantimes.com/india-news/arunachal-ed-attaches-nearly-rs-37-cr-assets-in-fisheries-department-fund-scam-101798863184910.html"
+          }
+        ],
+        "validation_notes": []
+      },
+      {
+        "story_ref": "C-10",
+        "section": "C",
+        "candidate_ids": [
+          "c0080",
+          "c0083"
+        ],
+        "priority": "P3",
+        "tags": [],
+        "headline": "Karnataka Caps Cab Surge Pricing at 20% and Relaxes Bengaluru Metropolitan Regulations",
+        "what_happened": "The Karnataka government capped app-based cab surge pricing at 20% above base fares and revised minimum fares across vehicle categories in Bengaluru and surrounding districts. Concurrently, authorities relaxed zoning regulations across the Bengaluru Metropolitan Region by increasing permitted building heights and lowering setback requirements.",
+        "why_it_matters": "The twin policy adjustments aim to balance consumer commuter protections against predatory surge pricing while encouraging urban real estate development flexibility.",
+        "impact": "Aggregator-operated taxis must strictly adhere to the new pricing caps, while urban developers face modified spatial planning and FAR frameworks across the metropolitan region.",
+        "event_time_ist": "02 Jan 2027, 09:45 IST",
+        "published_ist": "02 Jan 2027, 09:45 IST",
+        "corroborated": false,
+        "evidence_stage": null,
+        "links": [
+          {
+            "source": "The Hindu National",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece"
           }
         ],
         "validation_notes": []
@@ -614,20 +607,20 @@
         "candidate_ids": [
           "c0166"
         ],
-        "priority": "P0",
+        "priority": "P1",
         "tags": [],
-        "headline": "Clashes and Police Firing Leave Two Prisoners Injured in Madurai Central Prison",
-        "what_happened": "A riot broke out inside the Madurai Central Prison for the second consecutive day when a group of prisoners visiting the jail hospital picked a quarrel with medical officers and attacked prison staff and police personnel with stones and bricks. In response to the violence, police opened fire, resulting in bullet injuries to two prisoners, Sivakumar and Ajithkumar. Around 25 police personnel were also injured in the clashes.",
-        "why_it_matters": "The incident highlights serious security and administrative challenges within major correctional facilities in Tamil Nadu, raising concerns about inmate management, safety of prison staff, and protocol enforcement during medical visits inside prisons.",
-        "impact": "The injured prisoners and police personnel were rushed to the Government Rajaji Hospital in Madurai for treatment, while medical teams treated other injured inmates on the jail premises. The escalation points to severe tensions within the prison system requiring immediate administrative review. [Single source / unverified]",
-        "event_time_ist": "31 Dec 2026, 21:17 IST",
-        "published_ist": "31 Dec 2026, 21:17 IST",
+        "headline": "Tamil Nadu Government Announces Pongal Bonus for Employees and Teachers",
+        "what_happened": "The Tamil Nadu government announced a Pongal festival bonus for state government employees, teachers, and pensioners, capping the bonus at ₹3,000 specifically for Group C and D employees and teachers.",
+        "why_it_matters": "This recurring seasonal payout provides financial support to government employees and pensioners ahead of the state's major harvest festival, directly benefiting lower-income state personnel.",
+        "impact": "State public sector workers in eligible categories will receive the festival bonus ahead of Pongal celebrations, easing short-term household expenses. [Single source / unverified]",
+        "event_time_ist": "01 Jan 2027, 15:15 IST",
+        "published_ist": "01 Jan 2027, 15:15 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/fresh-rioting-inside-madurai-central-prison-two-prisoners-injured-as-police-open-fire/article71876362.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-pongal-bonus-for-employees-teachers-and-pensioners/article71879656.ece"
           }
         ],
         "validation_notes": []
@@ -636,23 +629,22 @@
         "story_ref": "D-2",
         "section": "D",
         "candidate_ids": [
-          "c0176",
-          "c0180"
+          "c0146"
         ],
-        "priority": "P1",
+        "priority": "P2",
         "tags": [],
-        "headline": "Chief Minister Urges Centre to Secure Release of 26 Tamil Nadu Fishermen Arrested by Sri Lankan Navy",
-        "what_happened": "Following the arrest of 16 Indian fishermen from Rameswaram by the Sri Lankan Navy near the Neduntheevu islet, Chief Minister Vijay wrote to External Affairs Minister S. Jaishankar. The Chief Minister noted that a total of 59 fishermen from Tamil Nadu were apprehended across six separate incidents in December 2026 alone, prompting strong condemnation from political leaders over the ongoing arrests.",
-        "why_it_matters": "The repeated apprehension of Indian fishermen by the Sri Lankan Navy threatens the livelihoods of coastal communities in Tamil Nadu and Puducherry, making federal diplomatic intervention a recurring flashpoint in state-centre relations.",
-        "impact": "Families of the detained fishermen face severe economic distress, while local fishermen associations demand direct talks and stronger diplomatic pressure from the Union government to prevent further seizures of boats and arrests. [Single source / unverified]",
-        "event_time_ist": "31 Dec 2026, 18:08 IST",
-        "published_ist": "31 Dec 2026, 15:56 IST",
+        "headline": "Tamil Nadu Records Surge in Dog Bite Cases with Salem Ranking Highest",
+        "what_happened": "Data from the Directorate of Public Health and Preventive Medicine showed that reported dog bite cases in Tamil Nadu rose 26% to 7,88,469 in 2026, averaging roughly 65,000 cases per month, while rabies-related deaths dropped to 29.",
+        "why_it_matters": "The high volume of animal bites points to an escalating stray animal management challenge across urban and rural civic bodies, even though rabies mortality rates declined.",
+        "impact": "District administrations and local health centres face increased pressure to stock anti-rabies vaccines and implement animal birth control measures, especially in top districts like Salem, Tiruchi, and Cuddalore.",
+        "event_time_ist": "02 Jan 2027, 00:49 IST",
+        "published_ist": "02 Jan 2027, 00:49 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/16-indian-fishermen-from-rameswaram-arrested-by-sri-lankan-navy/article71875315.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece"
           }
         ],
         "validation_notes": []
@@ -661,22 +653,22 @@
         "story_ref": "D-3",
         "section": "D",
         "candidate_ids": [
-          "c0163"
+          "c0148"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Union Minister Reports 32 Delayed National Highway Projects in Tamil Nadu Worth Over ₹30,000 Crore",
-        "what_happened": "Union Minister of Road Transport and Highways Nitin Gadkari informed the Rajya Sabha that 32 National Highway projects spanning 542 km and costing ₹30,326 crore in Tamil Nadu have been delayed beyond their original timelines. Responding to MP P. Wilson, the Minister cited pending land acquisition, utility shifting, and forest clearances from the state government as primary reasons, noting specific delays such as the Kancheepuram-Sriperumbudur stretch awaiting utility clearance.",
-        "why_it_matters": "Delays in crucial national highway infrastructure increase project costs and impede regional connectivity and economic growth across industrial and transit corridors in Tamil Nadu.",
-        "impact": "Commuters and freight operators continue to face congestion and extended transit times while central and state agencies coordinate to resolve clearance bottlenecks.",
-        "event_time_ist": "31 Dec 2026, 23:26 IST",
-        "published_ist": "31 Dec 2026, 23:26 IST",
+        "headline": "Greater Chennai Corporation Approves ₹42 Crore Redevelopment for Perambur and Vyasarpadi Streets",
+        "what_happened": "The Greater Chennai Corporation has initiated tenders to redevelop 22 streets spanning 18.75 km in Perambur and Vyasarpadi at an estimated cost of ₹42.45 crore under the Chief Minister's Integrated Urban Development Mission.",
+        "why_it_matters": "The project aims to upgrade neighborhood infrastructure, featuring specialized spaces like a sports and fitness street with a canal-front promenade and a dedicated food street.",
+        "impact": "Residents in Perambur and Vyasarpadi will see improved pedestrian pathways, local commercial spaces, and recreational infrastructure upon completion within six months.",
+        "event_time_ist": "02 Jan 2027, 00:46 IST",
+        "published_ist": "02 Jan 2027, 00:46 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/cities/chennai/32-nh-projects-delayed-in-tamil-nadu-due-to-various-reasons-gadkari/article71877654.ece"
+            "url": "https://www.thehindu.com/news/cities/chennai/22-streets-in-tamil-nadu-cm-joseph-vijays-perambur-constituency-to-get-42-crore-makeover-with-new-footpaths-parking-zones/article71878017.ece"
           }
         ],
         "validation_notes": []
@@ -685,22 +677,22 @@
         "story_ref": "D-4",
         "section": "D",
         "candidate_ids": [
-          "c0178"
+          "c0151"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Former MLA Selva Mohandas Pandian Expelled From AIADMK Amid Switching Rumours",
-        "what_happened": "The All India Anna Dravida Kazhagam (AIADMK) announced the expulsion of former MLA Selva Mohandas Pandian from the party. The disciplinary action came amid circulating reports that he was preparing to join the newly formed political party, Tamilaga Vettri Kazhagam (TVK).",
-        "why_it_matters": "Internal realignments and defections among mid-level and senior political figures highlight shifting political equations in Tamil Nadu ahead of future electoral contests.",
-        "impact": "The expulsion alters local political dynamics in southern districts where Pandian held influence, potentially affecting party cadres and future alliance calculations.",
-        "event_time_ist": "31 Dec 2026, 17:04 IST",
-        "published_ist": "31 Dec 2026, 17:04 IST",
+        "headline": "Tamil Nadu Sanctions Four Regional Directorates of Medical Education",
+        "what_happened": "The Tamil Nadu government sanctioned the establishment of four Regional Directorates of Medical Education, creating 44 posts through the reallocation of 74 non-essential positions.",
+        "why_it_matters": "Decentralizing medical education administration aims to improve oversight, coordination, and operational efficiency across government medical institutions in the state.",
+        "impact": "Regional medical colleges and hospitals will experience streamlined administrative handling and localized governance under the new directorates.",
+        "event_time_ist": "01 Jan 2027, 23:13 IST",
+        "published_ist": "01 Jan 2027, 23:13 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/former-mla-selva-mohandas-pandian-expelled-from-aiadmk/article71875929.ece"
+            "url": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece"
           }
         ],
         "validation_notes": []
@@ -709,22 +701,22 @@
         "story_ref": "D-5",
         "section": "D",
         "candidate_ids": [
-          "c0179"
+          "c0152"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Villupuram Police Shoot Murder Accused in Leg During Weapon Recovery Operation",
-        "what_happened": "Villupuram police shot a murder accused, identified as Bharath, in the leg during an operation in Vettappur. According to police, Bharath—the sixth accused in the murder of Kaviyarasan—was taken by a special team to recover a machete allegedly used in the crime when he attacked a sub-inspector, prompting police retaliatory firing.",
-        "why_it_matters": "Encounter-style arrests during weapon recoveries draw scrutiny regarding standard operating procedures for suspect handling and self-defense protocols by law enforcement agencies.",
-        "impact": "The wounded suspect was hospitalized for treatment of his bullet injury, and an inquiry is underway regarding the circumstances of the attack on the police officer.",
-        "event_time_ist": "31 Dec 2026, 16:58 IST",
-        "published_ist": "31 Dec 2026, 16:58 IST",
+        "headline": "TNPSC and MRB to Handle Recruitment for Select Urban Local Body Posts",
+        "what_happened": "The Tamil Nadu government transferred recruitment responsibilities for various urban local body positions to the Tamil Nadu Public Service Commission and the Medical Services Recruitment Board, excluding drivers and Group D roles.",
+        "why_it_matters": "This administrative shift standardizes recruitment procedures for municipal bodies through established state agencies, promoting transparency and centralized selection.",
+        "impact": "Job aspirants targeting urban local governance positions will follow centralized TNPSC and MRB examination and recruitment workflows.",
+        "event_time_ist": "01 Jan 2027, 21:44 IST",
+        "published_ist": "01 Jan 2027, 21:44 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/villupuram-police-shoot-murder-accused-in-leg-after-attack-on-sub-inspector/article71875495.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tnpsc-mrb-to-handle-recruitment-for-some-posts-in-urban-local-bodies-across-tn/article71878815.ece"
           }
         ],
         "validation_notes": []
@@ -733,22 +725,22 @@
         "story_ref": "D-6",
         "section": "D",
         "candidate_ids": [
-          "c0164"
+          "c0163"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Government Hospital Toilet Block Repainted After Controversy Over Political Flag Colors",
-        "what_happened": "A government hospital toilet block in Tirukkoyilur, Kallakurichi district, was repainted in blue and white after sparking local controversy for featuring the colors of the Tamilaga Vettri Kazhagam (TVK) party flag. Kallakurichi Collector J.E. Padmaja stated that an formal inquiry has been ordered into the incident.",
-        "why_it_matters": "The use of political color schemes on public government property raises questions regarding administrative neutrality and the unauthorized use of public infrastructure for political messaging.",
-        "impact": "The immediate repainting defused local tensions, while the administrative inquiry aims to determine accountability for the unauthorized painting scheme.",
-        "event_time_ist": "31 Dec 2026, 22:23 IST",
-        "published_ist": "31 Dec 2026, 22:23 IST",
+        "headline": "Ex-Servicemen and Retired Police to Operate Lifts in TNUHDB Tenements",
+        "what_happened": "The Tamil Nadu Urban Habitat Development Board announced plans to appoint ex-servicemen and retired police personnel as lift operators in multi-storey tenements.",
+        "why_it_matters": "The initiative ensures proper mechanical operation of elevators while enhancing building security and assisting senior citizens, persons with disabilities, women, and children.",
+        "impact": "Residents of TNUHDB housing blocks will benefit from safer, better-maintained elevator services operated by disciplined personnel.",
+        "event_time_ist": "01 Jan 2027, 16:02 IST",
+        "published_ist": "01 Jan 2027, 16:02 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-flag-colours-on-public-toilet-block-repainted-at-tirukkoyilur-govt-hospital-after-controversy/article71875408.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/ex-servicemen-retired-police-personnel-to-be-appointed-as-lift-operators-in-tnuhdb-tenements/article71879633.ece"
           }
         ],
         "validation_notes": []
@@ -757,22 +749,22 @@
         "story_ref": "D-7",
         "section": "D",
         "candidate_ids": [
-          "c0162"
+          "c0161"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Tirupattur District Crime Branch Sub-Inspector Arrested and Suspended for Bribery",
-        "what_happened": "A 57-year-old Sub-Inspector attached to the District Crime Branch in Tirupattur, Rani, was arrested by the Directorate of Vigilance and Anti-Corruption (DVAC) and subsequently suspended by Superintendent of Police Akshay Anil Wakhare. The officer allegedly demanded and accepted a bribe of ₹7,000 from a complainant named Jayakumar to complete an inquiry related to a financial dispute.",
-        "why_it_matters": "The arrest underscores ongoing state efforts to curb corruption within local law enforcement agencies and penalize officials engaging in extortion during civil disputes.",
-        "impact": "The accused officer faces criminal proceedings under anti-corruption laws, reinforcing administrative deterrence against bribery within police departments.",
-        "event_time_ist": "01 Jan 2027, 00:27 IST",
-        "published_ist": "01 Jan 2027, 00:27 IST",
+        "headline": "Malaysia-Bound Flight Returns to Tiruchi Airport Due to Technical Snag",
+        "what_happened": "A Kuala Lumpur-bound international flight carrying 146 passengers and crew returned to Tiruchi airport shortly after takeoff following crew reports of a vibrating noise from the engine.",
+        "why_it_matters": "Prompt airmanship prevented potential in-flight hazards, ensuring passenger safety by returning the aircraft for immediate technical inspection.",
+        "impact": "Passengers faced travel delays while awaiting alternative arrangements or aircraft clearance at Tiruchi airport.",
+        "event_time_ist": "01 Jan 2027, 16:21 IST",
+        "published_ist": "01 Jan 2027, 16:21 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "The Hindu Tamil Nadu",
-            "url": "https://www.thehindu.com/news/national/tamil-nadu/sub-inspector-suspended-in-tirupattur-on-bribery-charges/article71876556.ece"
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/malaysia-bound-flight-returns-to-tiruchi-airport-due-to-technical-snag/article71879901.ece"
           }
         ],
         "validation_notes": []
@@ -783,30 +775,24 @@
         "story_ref": "E-1",
         "section": "E",
         "candidate_ids": [
-          "c0257",
-          "c0242",
-          "c0263"
+          "c0246"
         ],
-        "priority": "P0",
+        "priority": "P1",
         "tags": [
           "MARKET-MOVING"
         ],
-        "headline": "Indian Rupee Slips as Middle East Tensions Push Brent Crude Above $90",
-        "what_happened": "The Indian rupee weakened 44 paise, starting 2027 at 93.90 against the US dollar. This depreciation was driven by surging Brent crude prices (crossing $90.2 a barrel, up 7%) and reports of possible strikes on Iran, which heightened concerns regarding oil shipments through the Strait of Hormuz.",
-        "why_it_matters": "Higher crude oil prices directly inflate India's import bill and widen the current account deficit, while increasing dollar demand and triggering capital flight concerns. This places severe pressure on domestic currency stability and domestic bond yields.",
-        "impact": "Negative for the Indian rupee (USD/INR at 93.66), domestic bond yields, and oil-importing corporate sectors. Neutral to positive for upstream energy and oil exploration companies.",
-        "event_time_ist": "01 Jan 2027, 10:10 IST",
-        "published_ist": "01 Jan 2027, 10:10 IST",
-        "corroborated": true,
+        "headline": "US Treasury selloff and rising oil drag India bonds to a two-month low",
+        "what_happened": "Indian government bonds came under selling pressure at the start of 2027 as higher US Treasury yields and surging crude prices pushed the benchmark 2036 bond yield up to 7.3418%, marking a two-month high compared to the previous close of 7.3040%.",
+        "why_it_matters": "Rising domestic bond yields reflect tightening financial conditions and heightened inflation concerns driven by higher imported energy costs for India. This upward movement increases borrowing costs for the government and corporate issuers alike.",
+        "impact": "Negative for Indian sovereign debt and rate-sensitive sectors, as higher yields reduce bond prices and increase overall debt servicing costs. [Single source / unverified]",
+        "event_time_ist": "01 Jan 2027, 17:57 IST",
+        "published_ist": "01 Jan 2027, 17:57 IST",
+        "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Economic Times Markets",
-            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"
-          },
-          {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html"
+            "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
           }
         ],
         "validation_notes": []
@@ -815,24 +801,24 @@
         "story_ref": "E-2",
         "section": "E",
         "candidate_ids": [
-          "c0230"
+          "c0227"
         ],
         "priority": "P1",
         "tags": [
           "MARKET-MOVING"
         ],
-        "headline": "NSE Market Capitalisation Rises 6% to ₹501 Lakh Crore in 2026 Despite Nifty's 3% Decline",
-        "what_happened": "Total market capitalisation on the National Stock Exchange (NSE) increased by 5.9% in 2026, reaching ₹501 lakh crore compared to ₹474 lakh crore in 2025. This expansion occurred despite the benchmark Nifty 50 posting a 3.1% decline over the same annual period.",
-        "why_it_matters": "The divergence between headline index performance and aggregate market capitalisation underscores robust broad-market participation, strong primary issuance activity, and continued wealth creation in broader segments beyond the top large-cap index constituents.",
-        "impact": "Positive for the Indian primary market ecosystem, exchanges (BSE/NSE), and broad-based equity sentiment across mid-caps and small-caps. [Single source / unverified]",
-        "event_time_ist": "01 Jan 2027, 11:26 IST",
-        "published_ist": "01 Jan 2027, 11:26 IST",
+        "headline": "Petronet LNG invokes force majeure amid Qatar supply and Strait of Hormuz disruptions",
+        "what_happened": "Petronet LNG invoked force majeure following shipping disruptions through the Strait of Hormuz and damage to Qatar's LNG production infrastructure, impacting cargo movements from the Gulf to India.",
+        "why_it_matters": "India relies heavily on liquefied natural gas imports from West Asia. Supply interruptions and formal force majeure declarations threaten domestic gas availability and could drive up input costs for downstream gas consumers.",
+        "impact": "Negative for energy importers, city gas distributors, and power generators dependent on stable LNG supplies. [Single source / unverified]",
+        "event_time_ist": "01 Jan 2027, 17:46 IST",
+        "published_ist": "01 Jan 2027, 17:46 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html"
+            "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"
           }
         ],
         "validation_notes": []
@@ -841,24 +827,26 @@
         "story_ref": "E-3",
         "section": "E",
         "candidate_ids": [
-          "c0258"
+          "c0223"
         ],
-        "priority": "P1",
-        "tags": [
-          "MARKET-MOVING"
-        ],
-        "headline": "Indian Government Bonds Extend Losses, 2036 Yield Reaches 7.3376%",
-        "what_happened": "Indian government bonds extended losses into 2027, tracking climbing US Treasury yields and surging crude oil prices. Consequently, the yield on the 2036 bond reached 7.3376%, while New Delhi prepared for a scheduled debt auction of 360 billion rupees.",
-        "why_it_matters": "Rising global yields and higher domestic borrowing costs tighten overall financial conditions. Fixed-income investors face persistent headwinds as imported inflation risks force central banks to maintain tighter monetary stances.",
-        "impact": "Negative for Indian fixed-income markets, bond prices, and interest-rate-sensitive sectors such as banking and non-banking financial companies. [Single source / unverified]",
-        "event_time_ist": "01 Jan 2027, 10:09 IST",
-        "published_ist": "01 Jan 2027, 10:09 IST",
-        "corroborated": false,
+        "priority": "P2",
+        "tags": [],
+        "headline": "SEBI grants approval for Royal Chain and Shreejikrupa Project to raise ₹1,500 crore via IPOs",
+        "what_happened": "Securities and Exchange Board of India issued observations allowing jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project to proceed with initial public offerings worth a combined ₹1,500 crore, with shares proposed for listing on BSE and NSE.",
+        "why_it_matters": "The approvals add to the pipeline of upcoming public offerings, signaling continued primary market activity for jewellery and infrastructure segments.",
+        "impact": "Neutral for broader markets, but positive for the primary capital market segment and the specific companies involved.",
+        "event_time_ist": "01 Jan 2027, 20:23 IST",
+        "published_ist": "01 Jan 2027, 20:23 IST",
+        "corroborated": true,
         "evidence_stage": null,
         "links": [
           {
+            "source": "Livemint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html"
+          },
+          {
             "source": "Economic Times Markets",
-            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"
+            "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms"
           }
         ],
         "validation_notes": []
@@ -867,22 +855,22 @@
         "story_ref": "E-4",
         "section": "E",
         "candidate_ids": [
-          "c0239"
+          "c0232"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "China Reduces Provisional Import Tariffs on 936 Product Categories Effective January 1",
-        "what_happened": "China implemented new trade rules effective January 1, reducing provisional import tariffs across 936 product categories. The policy shift is projected to create export opportunities for various overseas suppliers, including Indian firms.",
-        "why_it_matters": "Lower tariff barriers in China alter global trade dynamics, opening up direct avenues for foreign producers in specific sectors to boost shipment volumes and expand market share in the region.",
-        "impact": "Positive for Indian exporters operating in pharmaceutical, specialty chemical, steel, and shrimp sectors.",
-        "event_time_ist": "01 Jan 2027, 08:48 IST",
-        "published_ist": "01 Jan 2027, 08:48 IST",
+        "headline": "Sai Silks Kalamandir shares surge nearly 19% following strong third-quarter turnover update",
+        "what_happened": "Sai Silks (Kalamandir) shares rallied nearly 18.9% intraday after reporting a third-quarter turnover of ₹586 crore, representing a 42% increase compared to the same period in the previous year.",
+        "why_it_matters": "Strong quarterly top-line growth and aggressive retail expansion—including opening three new stores during the quarter—demonstrate robust consumer demand in the regional ethnic wear segment.",
+        "impact": "Positive for Sai Silks Kalamandir and indicative of healthy retail consumer spending trends in targeted markets.",
+        "event_time_ist": "01 Jan 2027, 15:50 IST",
+        "published_ist": "01 Jan 2027, 15:50 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html"
+            "url": "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html"
           }
         ],
         "validation_notes": []
@@ -891,22 +879,22 @@
         "story_ref": "E-5",
         "section": "E",
         "candidate_ids": [
-          "c0238"
+          "c0224"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "IRCTC and Kama Holdings Set Record Date for Dividends and Buybacks",
-        "what_happened": "January 1, 2027, marked the record date for corporate actions by select listed entities. IRCTC established the date for an interim dividend payout of ₹6 per share, while Kama Holdings set the record date for its ₹350 crore share buyback program.",
-        "why_it_matters": "Record dates determine shareholder eligibility for corporate payouts. Buybacks and dividend distributions serve as mechanisms for capital allocation and returning surplus cash to equity holders.",
-        "impact": "Neutral to positive for shareholders of IRCTC and Kama Holdings.",
-        "event_time_ist": "01 Jan 2027, 08:56 IST",
-        "published_ist": "01 Jan 2027, 08:56 IST",
+        "headline": "IRCON International joint venture secures ₹920 crore Ahmedabad Metro construction order",
+        "what_happened": "IRCON International's 51%-owned joint venture with Patel Infra Engineering bagged a ₹919.62 crore construction contract for the Ahmedabad Metro project.",
+        "why_it_matters": "The major infrastructure order provides revenue visibility for the joint venture partners, coming at a time when the stock has faced headwinds and traded down from prior peaks due to broader sector slowdowns in railway orders.",
+        "impact": "Positive for IRCON International and Patel Infra Engineering by bolstering order books in the infrastructure and transportation sector.",
+        "event_time_ist": "01 Jan 2027, 19:28 IST",
+        "published_ist": "01 Jan 2027, 19:28 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html"
+            "url": "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html"
           }
         ],
         "validation_notes": []
@@ -915,46 +903,22 @@
         "story_ref": "E-6",
         "section": "E",
         "candidate_ids": [
-          "c0229"
+          "c0221"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Waaree Renewable Technologies Surges 13% Amid Reports of Rooftop Solar Scheme",
-        "what_happened": "Shares of Waaree Renewable Technologies jumped more than 13% in intraday trading, staging a partial recovery following a 40% decline over the preceding six months. The rally was sparked by reports that the government may launch a second phase of its rooftop solar scheme backed by an allocation of around ₹1.2 trillion.",
-        "why_it_matters": "Policy support and capital outlays for clean energy infrastructure directly benefit renewable equipment manufacturers and engineering firms by driving order book visibility and revenue growth expectations.",
-        "impact": "Positive for Waaree Renewable Technologies and the renewable energy infrastructure sector.",
-        "event_time_ist": "01 Jan 2027, 11:34 IST",
-        "published_ist": "01 Jan 2027, 11:34 IST",
+        "headline": "US copper tariff triggers global price rally, raising margin concerns for Indian cable makers",
+        "what_happened": "A 15% copper tariff implemented in the United States triggered a sharp global price rally for the metal, placing cable and wire manufacturers like Polycab, KEI Industries, and RR Kabel under close market scrutiny.",
+        "why_it_matters": "While higher copper prices can increase revenue realisations and distributor restocking, they also elevate input costs, creating potential margin pressure and demand risks for domestic electrical cable producers.",
+        "impact": "Mixed to negative for electrical cable and wire manufacturing companies due to input cost pressures.",
+        "event_time_ist": "01 Jan 2027, 21:38 IST",
+        "published_ist": "01 Jan 2027, 21:38 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html"
-          }
-        ],
-        "validation_notes": []
-      },
-      {
-        "story_ref": "E-7",
-        "section": "E",
-        "candidate_ids": [
-          "c0237"
-        ],
-        "priority": "P3",
-        "tags": [],
-        "headline": "Cupid Shares Face Sharp Correction Despite Forecast for Record Q3",
-        "what_happened": "Cupid shares tumbled another 15% in trading, extending their post-F&O debut crash to 53% over three sessions despite management issuing a record Q3 business forecast. The counter had previously rallied nearly 7,600% over a five-year period.",
-        "why_it_matters": "Sudden price corrections in high-flying multibagger stocks highlight volatility risks and valuation pressures that can overshadow strong operational guidance.",
-        "impact": "Negative for short-term sentiment in Cupid shares.",
-        "event_time_ist": "01 Jan 2027, 09:43 IST",
-        "published_ist": "01 Jan 2027, 09:43 IST",
-        "corroborated": false,
-        "evidence_stage": null,
-        "links": [
-          {
-            "source": "Livemint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html"
+            "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
           }
         ],
         "validation_notes": []
@@ -965,22 +929,22 @@
         "story_ref": "F-1",
         "section": "F",
         "candidate_ids": [
-          "c0277"
+          "c0256"
         ],
-        "priority": "P1",
+        "priority": "P0",
         "tags": [],
-        "headline": "Scientists Unlock Production Recipe for Cancer-Fighting Plant Compound",
-        "what_happened": "Researchers successfully decoded the biological pathway that plants use to synthesize mitraphylline, a rare natural compound noted for its promising anti-inflammatory and anticancer properties.",
-        "why_it_matters": "Obtaining sufficient quantities of complex plant-derived compounds has historically been difficult and expensive, limiting extensive pharmacological study and therapeutic development.",
-        "impact": "Unlocking this biosynthetic recipe paves the way for sustainable, scalable laboratory production of valuable natural compounds, accelerating future pharmaceutical research. [Single source / unverified]",
-        "event_time_ist": "31 Dec 2026, 15:57 IST",
-        "published_ist": "31 Dec 2026, 15:57 IST",
+        "headline": "Scientists Pinpoint Two Brain Cell Types Linked to Depression",
+        "what_happened": "Scientists have identified two specific types of brain cells exhibiting altered gene activity in individuals suffering from depression, revealing significant disruptions in biological systems that manage mood, stress, and inflammation.",
+        "why_it_matters": "This discovery targets the fundamental cellular mechanisms underlying clinical depression rather than just treating overarching symptoms, illuminating pathways that have long remained obscure to researchers.",
+        "impact": "The findings could pave the way for an entirely novel class of targeted treatments for mood disorders, potentially revolutionizing psychiatric care. [Single source / unverified]",
+        "event_time_ist": "01 Jan 2027, 18:23 IST",
+        "published_ist": "01 Jan 2027, 18:23 IST",
         "corroborated": false,
         "evidence_stage": "early research",
         "links": [
           {
             "source": "ScienceDaily Top Science",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm"
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
           }
         ],
         "validation_notes": []
@@ -989,22 +953,22 @@
         "story_ref": "F-2",
         "section": "F",
         "candidate_ids": [
-          "c0282"
+          "c0277"
         ],
         "priority": "P1",
         "tags": [],
-        "headline": "NASA Rolls Out Artemis III SLS Rocket Short Stack for Testing",
-        "what_happened": "NASA moved the Space Launch System (SLS) rocket for the Artemis III mission out of the Vehicle Assembly Building to Launch Complex 39B in its short stack configuration, consisting of the core stage and twin solid rocket boosters.",
-        "why_it_matters": "This rollout represents a key physical milestone in ground processing operations and integration testing as NASA prepares for future crewed lunar missions.",
-        "impact": "The successful transport and placement at the launch complex allow engineers to proceed with critical integrated testing of hardware systems ahead of flight readiness. [Single source / unverified]",
-        "event_time_ist": "31 Dec 2026, 21:08 IST",
-        "published_ist": "31 Dec 2026, 21:08 IST",
+        "headline": "Ayub Registers Highest Pakistan List A Score with Unbeaten 264",
+        "what_happened": "Playing for the Hyderabad Kingsmen Academy, Ayub scored an extraordinary 264 not out, registering the joint-third highest individual score in the history of 50-overs cricket and driving his team to a massive 335-run victory.",
+        "why_it_matters": "Individual double centuries in limited-overs cricket are exceptionally rare milestones, and this destructive knock places Ayub among the elite record-holders of the domestic sport.",
+        "impact": "The monumental innings seals a dominant team win while dramatically elevating Ayub's profile and statistical standing in List A cricket history. [Single source / unverified]",
+        "event_time_ist": "01 Jan 2027, 19:32 IST",
+        "published_ist": "01 Jan 2027, 19:32 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "NASA Breaking News",
-            "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1570030.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1013,22 +977,22 @@
         "story_ref": "F-3",
         "section": "F",
         "candidate_ids": [
-          "c0280"
+          "c0257"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "President Trump Signs Bipartisan NASA Authorization Act of 2026",
-        "what_happened": "President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and funding authorization levels for the space agency for fiscal year 2027.",
-        "why_it_matters": "The legislation formally supports national space policy goals, including returning American astronauts to the lunar surface and establishing a sustained Moon base.",
-        "impact": "It ensures stable funding and legal backing for ongoing aeronautics, science, and exploration initiatives led by NASA and its commercial partners.",
-        "event_time_ist": "30 Dec 2026, appx IST",
-        "published_ist": "01 Jan 2027, 08:32 IST",
+        "headline": "Astronaut Captures Stunning View of Milky Way and Satellite Galaxies",
+        "what_happened": "Astronaut Don Pettit captured a long-exposure photograph from a Dragon crew spacecraft docked at the International Space Station, showcasing the Milky Way alongside its satellite galaxies, the Magellanic Clouds.",
+        "why_it_matters": "Orbital photography provides unique, unobstructed perspectives of our cosmic neighborhood, serving both scientific documentation and public inspiration regarding human spaceflight capabilities.",
+        "impact": "The imagery highlights the visual splendor of low Earth orbit operations while enhancing public engagement with astronomy through NASA's continuous archives.",
+        "event_time_ist": "02 Jan 2027, 10:35 IST",
+        "published_ist": "02 Jan 2027, 10:35 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "NASA Breaking News",
-            "url": "https://www.nasa.gov/news-release/nasa"
+            "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space"
           }
         ],
         "validation_notes": []
@@ -1037,22 +1001,22 @@
         "story_ref": "F-4",
         "section": "F",
         "candidate_ids": [
-          "c0293"
+          "c0260"
         ],
-        "priority": "P2",
+        "priority": "P1",
         "tags": [],
-        "headline": "Critically Endangered Wildcats Breed in England for First Time in a Century",
-        "what_happened": "Wildcats have successfully reproduced in England for the first time in a century, following conservation releases in Somerset beginning in 2025.",
-        "why_it_matters": "Wildcats are a critically endangered native species that vanished from the English wild due to habitat loss and historic persecution.",
-        "impact": "Successful breeding offers a major boost to rewilding efforts and ecological restoration projects striving to re-establish stable predator populations in Britain.",
-        "event_time_ist": "31 Dec 2026, 22:00 IST",
-        "published_ist": "31 Dec 2026, 22:00 IST",
+        "headline": "Storm Eric Brings Severe Snow and Ice Warnings Across the UK",
+        "what_happened": "Storm Eric brought strong winds, snow, and ice to parts of the UK, with temperatures plunging to minus six degrees Celsius in rural Scotland and northern England, prompting official weather and health warnings.",
+        "why_it_matters": "Sudden extreme winter weather creates hazardous travel conditions and severe health risks, particularly for vulnerable and elderly populations during the winter season.",
+        "impact": "The UK Health Security Agency issued cold health alerts to ensure local authorities and vulnerable individuals take precautions against the freezing conditions. [Single source / unverified]",
+        "event_time_ist": "02 Jan 2027, 12:08 IST",
+        "published_ist": "02 Jan 2027, 12:08 IST",
         "corroborated": false,
-        "evidence_stage": null,
+        "evidence_stage": "established evidence",
         "links": [
           {
             "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -1061,22 +1025,22 @@
         "story_ref": "F-5",
         "section": "F",
         "candidate_ids": [
-          "c0292"
+          "c0279"
         ],
         "priority": "P2",
         "tags": [],
-        "headline": "Wildlife Trust Plans Wild Beaver Reintroduction in Nottinghamshire",
-        "what_happened": "The Nottinghamshire Wildlife Trust announced plans to release wild beavers back into the Humber River Basin by the end of 2027.",
-        "why_it_matters": "Beavers are classified as keystone species and ecosystem engineers whose natural dam-building and foraging behaviors radically improve local biodiversity and watershed health.",
-        "impact": "Their return is expected to restore natural wetland habitats, enhance water retention, and benefit numerous other native plant and animal species.",
-        "event_time_ist": "01 Jan 2027, 12:44 IST",
-        "published_ist": "01 Jan 2027, 12:44 IST",
+        "headline": "Sydney Sixers Edge Melbourne Renegades by One Run in Thriller",
+        "what_happened": "Despite a dramatic lower-order collapse that saw the Melbourne Renegades recover from a strong start to fall just short, the Sydney Sixers secured a tense one-run victory in a low-scoring domestic cricket match.",
+        "why_it_matters": "Close finishes in franchise cricket test the nerves of both bowling and batting lineups under pressure, providing high drama for spectators.",
+        "impact": "The narrow result significantly alters tournament standings and highlights the unpredictable nature of T20 and limited-overs league matches.",
+        "event_time_ist": "01 Jan 2027, 16:09 IST",
+        "published_ist": "01 Jan 2027, 16:09 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1570017.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1085,22 +1049,22 @@
         "story_ref": "F-6",
         "section": "F",
         "candidate_ids": [
-          "c0276"
+          "c0278"
         ],
-        "priority": "P3",
+        "priority": "P2",
         "tags": [],
-        "headline": "Study Examines Ancient Australian Crocodilians and Extinction Factors",
-        "what_happened": "Recent archaeological and fossil evidence indicates that a bizarre family of prehistoric crocodilians—which included land-stalking hunters and dwarf island species—may have been driven to extinction by human interaction.",
-        "why_it_matters": "These unique predators dominated Australasia for 50 million years, providing crucial insights into ancient ecosystems and prehistoric faunal evolution.",
-        "impact": "The findings clarify the timeline of Australian megafauna decline and highlight the historical ecological impact of early human arrival in the region.",
-        "event_time_ist": "31 Dec 2026, 14:37 IST",
-        "published_ist": "31 Dec 2026, 14:37 IST",
+        "headline": "Ashley de Silva Steps Down as Sri Lanka Cricket CEO After 14 Years",
+        "what_happened": "Ashley de Silva has resigned from his long-standing position as the Chief Executive Officer of Sri Lanka Cricket, with Chinthaka Edirimanne appointed as the acting CEO amid ongoing organizational reforms.",
+        "why_it_matters": "Leadership transitions at national cricket boards often signal shifts in administrative strategy, financial governance, and the overall development direction of the sport.",
+        "impact": "The appointment of an interim executive sets the stage for broader structural changes within Sri Lanka's cricketing administration.",
+        "event_time_ist": "01 Jan 2027, 18:08 IST",
+        "published_ist": "01 Jan 2027, 18:08 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "ScienceDaily Top Science",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1109,22 +1073,22 @@
         "story_ref": "F-7",
         "section": "F",
         "candidate_ids": [
-          "c0301"
+          "c0273"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Nations Secure Direct Qualification for 2028 LA Olympics Field Hockey",
-        "what_happened": "India, Australia, South Africa, Great Britain, and the USA have secured direct qualification berths for the men's field hockey tournament at the 2028 Los Angeles Olympic Games.",
-        "why_it_matters": "Securing direct entry removes the pressure of late qualification tournaments, allowing national teams to plan their multi-year training cycles effectively.",
-        "impact": "The remaining sixth qualification spot will be decided at dedicated Olympic qualifier tournaments scheduled for 2028.",
-        "event_time_ist": "31 Dec 2026, 20:09 IST",
-        "published_ist": "31 Dec 2026, 20:09 IST",
+        "headline": "Pathirana Included in Sri Lanka T20I Squad Subject to Fitness",
+        "what_happened": "Fast bowler Matheesha Pathirana has earned a recall to Sri Lanka's T20I squad for the first time since February 2026, though his inclusion remains contingent on passing final fitness assessments.",
+        "why_it_matters": "The return of a specialized fast bowler adds crucial depth and wicket-taking potency to the national team's bowling attack ahead of upcoming international fixtures.",
+        "impact": "If cleared, his presence will significantly strengthen Sri Lanka's bowling options in the shortest format of the game.",
+        "event_time_ist": "02 Jan 2027, 08:54 IST",
+        "published_ist": "02 Jan 2027, 08:54 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1133,22 +1097,22 @@
         "story_ref": "F-8",
         "section": "F",
         "candidate_ids": [
-          "c0289"
+          "c0262"
         ],
-        "priority": "P2",
+        "priority": "P3",
         "tags": [],
-        "headline": "Massive Avalanche Buries Remote Kashmir Village Leaving Dozens Dead",
-        "what_happened": "A massive avalanche struck a remote Kashmir valley, resulting in at least 31 fatalities and leaving dozens of residents missing.",
-        "why_it_matters": "Severe winter weather and unstable snowpacks create extreme hazards in high-altitude mountain settlements, frequently triggering deadly localized disasters.",
-        "impact": "Emergency search and rescue teams continue ongoing operations in difficult terrain to locate survivors despite adverse weather conditions.",
-        "event_time_ist": "31 Dec 2026, 23:23 IST",
-        "published_ist": "31 Dec 2026, 23:23 IST",
+        "headline": "Kashmir Locals Aid Tourists Stranded by Heavy Snowfall",
+        "what_happened": "Tourists stranded by heavy snowfall in Indian-administered Kashmir reported receiving extensive kindness, shelter, and logistical support from local residents during the severe weather disruption.",
+        "why_it_matters": "Such community-driven humanitarian responses highlight local resilience and hospitality in the face of unexpected environmental hazards and transport blockages.",
+        "impact": "The support ensured the safety and comfort of visitors trapped by the harsh winter conditions, easing the burden on emergency services.",
+        "event_time_ist": "02 Jan 2027, 03:53 IST",
+        "published_ist": "02 Jan 2027, 03:53 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "validation_notes": []
@@ -1157,22 +1121,22 @@
         "story_ref": "F-9",
         "section": "F",
         "candidate_ids": [
-          "c0288"
+          "c0271"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Rose Parade Postponed for First Time in 137-Year History Due to Weather",
-        "what_happened": "Officials in California postponed the iconic nationally televised Rose Parade due to severe weather conditions.",
-        "why_it_matters": "This marks the first postponement in the 137-year history of the New Year's Day tradition, which draws millions of television viewers.",
-        "impact": "Organizers prioritized public safety and floral float preservation, rescheduling event activities as severe winter storms impacted the region.",
-        "event_time_ist": "01 Jan 2027, 00:41 IST",
-        "published_ist": "01 Jan 2027, 00:41 IST",
+        "headline": "Travis Head Focuses on Balance Rather Than Test Captaincy",
+        "what_happened": "Australian cricketer Travis Head has publicly stated that he holds no ambition to become the next Test captain, emphasizing the importance of maintaining personal life balance while maximizing his playing career.",
+        "why_it_matters": "Player availability and leadership intentions shape team succession planning and long-term strategy for national cricket squads.",
+        "impact": "The clarification allows selectors to focus on other candidates for future leadership roles while Head continues to concentrate on his batting performances.",
+        "event_time_ist": "02 Jan 2027, 10:04 IST",
+        "published_ist": "02 Jan 2027, 10:04 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
-            "source": "BBC Science & Environment",
-            "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
+            "source": "ESPN Cricinfo",
+            "url": "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1181,22 +1145,22 @@
         "story_ref": "F-10",
         "section": "F",
         "candidate_ids": [
-          "c0299"
+          "c0276"
         ],
         "priority": "P3",
         "tags": [],
-        "headline": "Mitchell Starc Weighs Future of Career Beyond 2027 World Cup",
-        "what_happened": "Australian fast bowler Mitchell Starc stated his desire to continue playing Test cricket for as long as possible while indicating he does not expect to play white-ball international cricket past the 2027 World Cup.",
-        "why_it_matters": "Starc remains a cornerstone of Australia's bowling attack across multiple formats, and his remarks offer a glimpse into upcoming generational transitions in international cricket squads.",
-        "impact": "Selectors and coaching staff will begin planning long-term pace-bowling depth strategies for limited-overs formats ahead of the 2027 tournament cycle.",
-        "event_time_ist": "01 Jan 2027, 10:46 IST",
-        "published_ist": "01 Jan 2027, 10:46 IST",
+        "headline": "South Africa Prepares Spin Options for Test Series Finale",
+        "what_happened": "The South African cricket team is evaluating its spin bowling options and aiming to hit peak form ahead of the series-deciding Test match against England at Newlands in Cape Town.",
+        "why_it_matters": "Series deciders at iconic venues draw intense global sporting interest, requiring teams to optimize their playing XI and tactical approaches.",
+        "impact": "The final selection decisions will dictate how South Africa handles pitch conditions as they attempt to secure a memorable series victory.",
+        "event_time_ist": "01 Jan 2027, 21:03 IST",
+        "published_ist": "01 Jan 2027, 21:03 IST",
         "corroborated": false,
         "evidence_stage": null,
         "links": [
           {
             "source": "ESPN Cricinfo",
-            "url": "https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS"
+            "url": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS"
           }
         ],
         "validation_notes": []
@@ -1205,23 +1169,22 @@
   },
   "what_to_watch": {
     "developments": [
-      "Multi-agency rescue and evacuation operations in Jammu and Kashmir following the Gurez Valley avalanches.",
-      "Implementation and compliance responses to the newly enacted GST amendments removing tax officers' arrest powers.",
-      "Market and currency reactions to domestic bond yield movements and international energy pricing pressures."
+      "Monitor further diplomatic and military developments surrounding the US and Israeli strikes on Iran and potential legislative pushback by US lawmakers.",
+      "Track updates on search, rescue, and relief operations in Jammu and Kashmir and Ladakh following the severe weather and avalanche fatalities.",
+      "Observe domestic energy markets and downstream industrial reactions following Petronet LNG's force majeure declaration."
     ],
     "scheduled_events": [],
-    "market_watch": "At the previous market close, Indian indices showed muted movement with the Nifty 50 at 25,316.90 (+0.03%), Sensex at 82,302.20 (+0.06%), and Bank Nifty at 62,909.35 (-0.08%), while USD/INR stood at 93.66 (-0.03%). Overnight global markets saw declines in the US with the S&P 500 at 7,265.61 (-0.9%) and Nasdaq at 24,493.17 (-0.96%), alongside a rise in the US 10Y Yield to 5.2% (+2.85%), while Brent crude, gold, Nikkei 225, and India 10Y yield data remain unavailable.",
+    "market_watch": "At the previous market close, Indian indices settled slightly lower with the NIFTY 50 at 25,275.5 (-0.14%) and the SENSEX at 82,154.55 (-0.12%), while USD/INR stood at 93.55. Globally, the S&P 500 closed down 0.9% at 7,265.61 and the Nasdaq dropped 0.96% to 24,493.17, alongside a rise in the US 10Y yield to 5.2%. Brent Crude, Gold, Nikkei 225, and India 10Y yield data remain unavailable.",
     "uncertainties": [
-      "Verification of total casualty figures and missing persons from the multi-agency rescue operations in Gurez Valley.",
-      "Official confirmation of the operational impact and timeline for the newly enacted US tariff hikes on Canadian auto parts and copper.",
-      "Verification of the ground-level economic transmission of rising bond yields on domestic corporate borrowing costs."
+      "Verification of the full extent of supply chain and shipping disruptions through the Strait of Hormuz following the Petronet LNG force majeure.",
+      "Confirmation of the total scope of infrastructural damage and communication recovery timelines in avalanche-hit Himalayan regions."
     ]
   },
   "feed_health": {
     "ok": [
       {
         "name": "BBC World",
-        "items": 16
+        "items": 11
       },
       {
         "name": "Al Jazeera",
@@ -1229,11 +1192,11 @@
       },
       {
         "name": "The Guardian World",
-        "items": 19
+        "items": 12
       },
       {
         "name": "DW Top Stories",
-        "items": 22
+        "items": 19
       },
       {
         "name": "The Hindu National",
@@ -1245,7 +1208,7 @@
       },
       {
         "name": "Scroll.in",
-        "items": 23
+        "items": 25
       },
       {
         "name": "The Hindu Tamil Nadu",
@@ -1254,6 +1217,10 @@
       {
         "name": "Times of India Chennai",
         "items": 20
+      },
+      {
+        "name": "RBI Press Releases",
+        "items": 0
       },
       {
         "name": "SEBI Press Releases / Circulars",
@@ -1265,7 +1232,7 @@
       },
       {
         "name": "Economic Times Markets",
-        "items": 25
+        "items": 18
       },
       {
         "name": "Moneycontrol Latest",
@@ -1277,11 +1244,11 @@
       },
       {
         "name": "ScienceDaily Top Science",
-        "items": 2
+        "items": 1
       },
       {
         "name": "NASA Breaking News",
-        "items": 5
+        "items": 3
       },
       {
         "name": "WHO News",
@@ -1289,23 +1256,17 @@
       },
       {
         "name": "BBC Science & Environment",
-        "items": 15
+        "items": 11
       },
       {
         "name": "BBC Technology",
-        "items": 1
+        "items": 0
       },
       {
         "name": "ESPN Cricinfo",
-        "items": 6
+        "items": 12
       }
     ],
-    "failed": [
-      {
-        "name": "RBI Press Releases",
-        "url": "https://rbi.org.in/pressreleases_rss.xml",
-        "error": "Client error '404 Not Found' for url 'https://rbi.org.in/pressreleases_rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-      }
-    ]
+    "failed": []
   }
 }
